@@ -1,1 +1,9 @@
-Matplotlib is building the font cache; this may take a moment.
+2025-09-04 18:30:42.211404: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_loss_fn] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2025-09-04 18:31:59.412934: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 3m17.201727387s
+
+********************************
+[Compiling module jit_loss_fn] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************

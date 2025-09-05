@@ -173,7 +173,7 @@ def train_model():
                     tmp.append(jnp.linalg.norm(lss))
                 f.write(f"{jnp.mean(jnp.array(tmp))}, {jnp.std(jnp.array(tmp))}\n")
 
-    opt = optax.adam(learning_rate=1e-3)
+    opt = optax.adam(learning_rate=3e-3)
     opt_state = opt.init(params)
 
     loss_history = []
@@ -183,15 +183,18 @@ def train_model():
         "bias": []
     }
 
+    value_and_grad_function = jax.value_and_grad(loss_fn)
+
     print("Begin training loop...")
-    for epoch in range(1500):  # 1500
+    for epoch in range(1000):  # 1500
         loss_history.append([])
         for key in grad_history.keys():
             grad_history[key].append([])
 
-        for branch_input, trunk_input, target in deeponet_dataloader(branch_inputs_train, trunk_inputs_query, outputs_train, batchsize=32, epoch=epoch):
+        for branch_input, trunk_input, target in deeponet_dataloader(branch_inputs_train, trunk_inputs_query, outputs_train, batchsize=10, epoch=epoch):
             # params, opt_state, loss_val = update_step(branch_input, trunk_input, target, params, opt, opt_state)
-            loss_val, grads = jax.value_and_grad(loss_fn)(params, branch_input, trunk_input, target)
+            # loss_val, grads = jax.value_and_grad(loss_fn)(params, branch_input, trunk_input, target)
+            loss_val, grads = value_and_grad_function(params, branch_input, trunk_input, target)
             updates, opt_state = opt.update(grads, opt_state)
             params = optax.apply_updates(params, updates)
             loss_history[epoch].append(loss_val)
@@ -251,9 +254,10 @@ def train_model():
     viz(13)
     viz(32)
     viz(42)
+    viz(55)
     viz(67)
-    viz(99)
-    viz(117)
+    viz(80)
+    viz(81)
 
     plt.figure()
     qml.draw_mpl(branch_circuit, style="pennylane", decimals=2)(params["branch"], branch_inputs_test[0,:])

@@ -1,0 +1,20 @@
+JOB START
+Tue Sep  2 10:56:49 PM EDT 2025
+WORKING DIRECTORY
+/ihome/pgivi/jow243/code/qml4pde/QMLmodels
+Modules loaded.
+Python env loaded.
+/ihome/pgivi/jow243/.conda/envs/mlenv/bin/python
+Calling training script...
+importing python packages
+Input detected for number of grid points.
+==> NQUBITS has been set to 9
+Diff method selected: backprop
+==> NQUBITS has been set to 9
+Data paths: mesh_81.npy tmesh_81.npy solution_trajectories_81.npy
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+Training dataset: burgers
+shape_of_branch_params=(9, 9, 3), shape_of_trunk_params=(9, 9)
+Begin training loop...
+End of epoch 0, avg loss: 0.30867
+End of epoch 10, avg loss: 0.08658

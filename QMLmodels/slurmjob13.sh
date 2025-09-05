@@ -34,3 +34,5 @@ python -u train_pqoc_burgers.py 13
 
 echo "JOB END"
 echo "$(date)"
+
+crc-job-stats

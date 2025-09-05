@@ -6,7 +6,7 @@
 #SBATCH --partition=smp
 #SBATCH --nodes=1
 #SBATCH --ntasks-per-node=1
-#SBATCH --cpus-per-task=12
+#SBATCH --cpus-per-task=8
 #SBATCH --mem=50G
 #SBATCH --time=04:00:00
 #SBATCH --mail-user=jow243@pitt.edu    
@@ -34,3 +34,5 @@ python -u train_pqoc_burgers.py 9
 
 echo "JOB END"
 echo "$(date)"
+
+crc-job-stats

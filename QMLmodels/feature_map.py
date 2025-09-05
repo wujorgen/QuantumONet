@@ -22,20 +22,22 @@ def SinusoidalPositionEmbedding(input, nqubits:int=4, rotation:str="Y", offset_a
                 qml.RY(jnp.pi/2*offset_and_invert + (-1 * offset_and_invert) * jnp.sin((2**wire) * input / nqubits), wires=wire)
 
 
-def CosineScalarEmbedding(input, nqubits:int=4, rotation:str="Y", offset_and_invert:bool=False):
+def CosineScalarEmbedding(input, wires, rotation:str="Y"):
     """Cosine Scalar Embedding
     Expectation values of PauliZ should represent a Fourier (cosine) series
-    If offset_and_invert, sine series(?)
     """
-    for wire in range(nqubits):
+    for wire in wires:
+        coef = jnp.pi * ((wire - wires[0] + 1) * 2 - 1)
+        # coef = jnp.pi * 2**(wire - wires[0]) / len(wires)
         match rotation.upper():
             case "X":
-                qml.RX(jnp.pi/2*offset_and_invert + (-1 * offset_and_invert) * (2**wire) * input, wires=wire)
+                qml.RX(coef * input, wires=wire)
             case _:  # default to RY
                 #print(wire)
                 #print(jnp.pi/2*offset_and_invert + (-1 * offset_and_invert + 1 - offset_and_invert) * (2**wire) * input)
                 # qml.RY(jnp.pi/2*offset_and_invert + (-1 * offset_and_invert + 1 - offset_and_invert) * (wire+1) * input * jnp.pi, wires=wire)
-                qml.RY(jnp.pi/2*offset_and_invert + (-1 * offset_and_invert + 1 - offset_and_invert) * input * ((wire+1)*2-1) * jnp.pi, wires=wire)
+                # qml.RY(jnp.pi/2*offset_and_invert + (-1 * offset_and_invert + 1 - offset_and_invert) * input * ((wire+1)*2-1) * jnp.pi, wires=wire)
+                qml.RY(coef * input, wires=wire)
 
 
 def DataReuploadEmbedding(input, nqubits:int=4, n_layers:int=2, rotation:str="Y"):
@@ -103,22 +105,25 @@ def RZZ_Layer(inputs, nqubits:int=4, mode:str="full"):
             for i in range(0, nqubits-1):
                 j = i + 1
                 qml.CNOT(wires=[i,j])
+                qml.RZ(inputs[i] * inputs[j], wires=j)
                 # qml.RZ((jnp.pi - inputs[i]) * (jnp.pi - inputs[j]), wires=j)
-                qml.RZ((inputs[i]) * (inputs[j]), wires=j)
+                # qml.RZ((inputs[i]) + (inputs[j]), wires=j)
                 qml.CNOT(wires=[i,j])
         case "circular":
             for i in range(0, nqubits):
                 j = i + 1
                 qml.CNOT(wires=[i,j%nqubits])
-                # qml.RZ((jnp.pi - inputs[i]) * (jnp.pi - inputs[j%nqubits]), wires=j%nqubits)  # TODO is pi - input the best way? does that even matter?
-                qml.RZ((inputs[i]) * (inputs[j%nqubits]), wires=j%nqubits)
+                qml.RZ(inputs[i] * inputs[j%nqubits], wires=j%nqubits)
+                # qml.RZ((jnp.pi - inputs[i]) * (jnp.pi - inputs[j%nqubits]), wires=j%nqubits)
+                # qml.RZ((inputs[i]) + (inputs[j%nqubits]), wires=j%nqubits)
                 qml.CNOT(wires=[i,j%nqubits])
         case _:  # default to full
             for i in range(0, nqubits-1):
                 for j in range(i+1, nqubits):
                     qml.CNOT(wires=[i,j])
+                    qml.RZ(inputs[i] * inputs[j], wires=j)
                     # qml.RZ((jnp.pi - inputs[i]) * (jnp.pi - inputs[j]), wires=j)
-                    qml.RZ((inputs[i]) * (inputs[j]), wires=j)
+                    # qml.RZ((inputs[i]) + (inputs[j]), wires=j)
                     qml.CNOT(wires=[i,j])
 
 
@@ -129,8 +134,8 @@ if __name__ == "__main__":
     @qml.qnode(qml.device("default.qubit", wires=NQUBITS))
     def test_circuit(x):
         #RZZ_FeatureMap([1,2,3,4,5], mode="circular", nqubits=NQUBITS)
-        #CosineScalarEmbedding(x, nqubits=NQUBITS, rotation="Y", offset_and_invert=False)
-        ChebyshevFeatureMap(x, wires=range(NQUBITS))
+        CosineScalarEmbedding(x, wires=range(NQUBITS))
+        #ChebyshevFeatureMap(x, wires=range(NQUBITS))
         return [qml.expval(qml.PauliZ(n)) for n in range(NQUBITS)]
     
     output = test_circuit(1)
@@ -138,7 +143,7 @@ if __name__ == "__main__":
     plt.savefig("feature_map.png")
     plt.close()
     
-    x_domain = jnp.linspace(0, 1, NQUBITS)
+    x_domain = jnp.linspace(0, 1, 21)
     asdf = [test_circuit(x) for x in x_domain]
     plt.figure()
     for i in range(NQUBITS):
