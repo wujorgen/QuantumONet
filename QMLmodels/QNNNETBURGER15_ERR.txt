@@ -1,0 +1,2 @@
+/var/spool/slurmd/job21061409/slurm_script: line 33: 2787220 Killed                  python -u train_qnnnet_burgers.py 15
+slurmstepd: error: Detected 1 oom_kill event in StepId=21061409.batch. Some of the step tasks have been OOM Killed.

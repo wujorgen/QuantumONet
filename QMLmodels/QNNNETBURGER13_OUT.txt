@@ -1,0 +1,23 @@
+JOB START
+Sun Oct  5 11:54:26 PM EDT 2025
+WORKING DIRECTORY
+/ihome/pgivi/jow243/code/qml4pde/QMLmodels
+Modules loaded.
+Python env loaded.
+/ihome/pgivi/jow243/.conda/envs/mlenv/bin/python
+Calling training script...
+importing python packages
+Input detected for number of grid points.
+==> NQUBITS has been set to 13
+Diff method selected: backprop
+==> NQUBITS has been set to 13
+Data paths: mesh_121.npy tmesh_121.npy solution_trajectories_121.npy
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+Training QNNNET
+qnn_block_shape=(2, 13), num_blocks=7
+a_val=np.float64(0.21031876762302837), a_val*jnp.pi=np.float64(0.6607358952765647)
+Begin training loop...
+End of epoch 0, avg loss: 0.42474
+End of epoch 10, avg loss: 0.23562
+End of epoch 20, avg loss: 0.17251
+End of epoch 30, avg loss: 0.15853

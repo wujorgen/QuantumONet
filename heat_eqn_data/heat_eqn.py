@@ -47,6 +47,7 @@
 # %%
 import matplotlib.pyplot as plt
 import numpy as np
+np.random.seed(32)
 
 # %%
 NX = 101  # number of grid points along X
@@ -148,14 +149,7 @@ plt.close()
 
 sol_list = []
 
-for i in range(121):
-    # generate initial conditoins from step responses
-    # u = np.zeros((NT, NX))
-    # start = int(np.random.rand() * NX)
-    # end   = int(np.random.rand() * NX)
-    # if start > end:
-    #     start, end = end, start
-    # u[0, start:end] = 1
+for i in range(800):
     # generate initial conditions from chebyshev polynomials
     c = np.random.rand(5) * 2 - 1  # coefficients of polynomial, limited to between -1 and 1
     f = np.polynomial.chebyshev.chebval(mesh, c)  # evaluate polynomial
@@ -169,11 +163,26 @@ sols = np.stack(sol_list, axis=0)
 sols.shape
 
 # %%
+print(f"{sols.max()=}, {sols.min()=}")
+
+# %%
 sols.max(), sols.min()
 
 # %%
 visualize(sols[32, :, :], dt=dt, mesh=mesh)
-plt.savefig("solution_trajectory_sample.png")
+plt.savefig("traj32.png")
+plt.close()
+
+visualize(sols[42, :, :], dt=dt, mesh=mesh)
+plt.savefig("traj42.png")
+plt.close()
+
+visualize(sols[69, :, :], dt=dt, mesh=mesh)
+plt.savefig("traj69.png")
+plt.close()
+
+visualize(sols[117, :, :], dt=dt, mesh=mesh)
+plt.savefig("traj117.png")
 plt.close()
 
 # %%

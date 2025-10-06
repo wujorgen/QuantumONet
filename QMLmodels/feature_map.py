@@ -2,14 +2,38 @@ import pennylane as qml
 import jax.numpy as jnp
 
 
-def AngleVectorEmbedding(inputs, nqubits:int=4, rotation:str="Y", offset_and_invert:bool=True):
-    """Sinusoidal Positional Embedding"""
-    for wire in range(nqubits):
+def AngleVectorEmbedding(inputs, wires, rotation:str="Y", offset_and_invert:bool=True):
+    """Angle Vector Embedding"""
+    for wire in wires:
+        if offset_and_invert:
+            value = jnp.pi / 2 - inputs[wire - wires[0]]
+        else:
+            value = inputs[wire - wires[0]]
+        # value = jnp.pi / 2 * offset_and_invert + (-1 * offset_and_invert + 1 - offset_and_invert) * inputs[wire-wires[0]]
         match rotation.upper():
             case "X":
-                qml.RX(jnp.pi/2*offset_and_invert + (-1 * offset_and_invert) * inputs[wire], wires=wire)
+                qml.RX(value, wires=wire)
+            case "Z":
+                qml.RZ(value, wires=wire)
             case _:  # default to RY
-                qml.RY(jnp.pi/2*offset_and_invert + (-1 * offset_and_invert) * inputs[wire], wires=wire)
+                qml.RY(value, wires=wire)
+
+
+def AngleScalarEmbedding(input, wires, rotation:str="Y", offset_and_invert:bool=True):
+    """Angle Vector Embedding"""
+    if offset_and_invert:
+         value = jnp.pi / 2 - input
+    else:
+        value = input
+    for wire in wires:
+        # value = jnp.pi / 2 * offset_and_invert + (-1 * offset_and_invert + 1 - offset_and_invert) * inputs[wire-wires[0]]
+        match rotation.upper():
+            case "X":
+                qml.RX(value, wires=wire)
+            case "Z":
+                qml.RZ(value, wires=wire)
+            case _:  # default to RY
+                qml.RY(value, wires=wire)
 
 
 def SinusoidalPositionEmbedding(input, nqubits:int=4, rotation:str="Y", offset_and_invert:bool=True):
@@ -77,7 +101,7 @@ def ChebyshevFeatureMap(input, wires):
         qml.RY(coef * jnp.arccos(input), wires=wire)
 
 
-def RZZ_FeatureMap(inputs, nqubits:int=4, mode:str="full"):
+def RZZ_FeatureMap(inputs, wires, mode:str="full"):
     """Feature Map for a vector using RZ and RZZ gates. See A.1 in: [The power of quantum neural networks](https://arxiv.org/pdf/2011.00027) 
 
     First, the feature map applies Hadamard gates on each of the S := s_in qubits, 
@@ -90,41 +114,47 @@ def RZZ_FeatureMap(inputs, nqubits:int=4, mode:str="full"):
 
     Args:
         inputs (array):
-        nqubits (int):
+        wires (array/range):
         mode (str): full (default), next, circular
     """
-    for wire in range(nqubits):
+    for wire in wires:
         qml.Hadamard(wire)
-        qml.RZ(inputs[wire], wires=wire)
-    RZZ_Layer(inputs, nqubits=nqubits, mode=mode)
+        qml.RZ(inputs[wire-wires[0]], wires=wire)
+    RZZ_Layer(inputs, wires=wires, mode=mode)
 
 
-def RZZ_Layer(inputs, nqubits:int=4, mode:str="full"):
+def RZZ_Layer(inputs, wires, mode:str="full"):
     match mode.lower():
         case "linear":
-            for i in range(0, nqubits-1):
+            for i in range(0, len(wires)-1):
                 j = i + 1
-                qml.CNOT(wires=[i,j])
-                qml.RZ(inputs[i] * inputs[j], wires=j)
+                iwire = wires[i]
+                jwire = wires[j]
+                qml.CNOT(wires=[iwire,jwire])
+                qml.RZ(inputs[iwire] * inputs[jwire], wires=jwire)
                 # qml.RZ((jnp.pi - inputs[i]) * (jnp.pi - inputs[j]), wires=j)
                 # qml.RZ((inputs[i]) + (inputs[j]), wires=j)
-                qml.CNOT(wires=[i,j])
+                qml.CNOT(wires=[iwire,jwire])
         case "circular":
-            for i in range(0, nqubits):
+            for i in range(0, len(wires)):
                 j = i + 1
-                qml.CNOT(wires=[i,j%nqubits])
-                qml.RZ(inputs[i] * inputs[j%nqubits], wires=j%nqubits)
+                iwire = wires[i]
+                jwire = wires[j%len(wires)]
+                qml.CNOT(wires=[iwire,jwire])
+                qml.RZ(inputs[iwire] * inputs[jwire], wires=jwire)
                 # qml.RZ((jnp.pi - inputs[i]) * (jnp.pi - inputs[j%nqubits]), wires=j%nqubits)
                 # qml.RZ((inputs[i]) + (inputs[j%nqubits]), wires=j%nqubits)
-                qml.CNOT(wires=[i,j%nqubits])
+                qml.CNOT(wires=[iwire,jwire])
         case _:  # default to full
-            for i in range(0, nqubits-1):
-                for j in range(i+1, nqubits):
-                    qml.CNOT(wires=[i,j])
-                    qml.RZ(inputs[i] * inputs[j], wires=j)
+            for i in range(0, len(wires)-1):
+                for j in range(i+1, len(wires)):
+                    iwire = wires[i]
+                    jwire = wires[j]
+                    qml.CNOT(wires=[iwire,jwire])
+                    qml.RZ(inputs[iwire] * inputs[jwire], wires=jwire)
                     # qml.RZ((jnp.pi - inputs[i]) * (jnp.pi - inputs[j]), wires=j)
                     # qml.RZ((inputs[i]) + (inputs[j]), wires=j)
-                    qml.CNOT(wires=[i,j])
+                    qml.CNOT(wires=[iwire,jwire])
 
 
 if __name__ == "__main__":
@@ -133,9 +163,9 @@ if __name__ == "__main__":
 
     @qml.qnode(qml.device("default.qubit", wires=NQUBITS))
     def test_circuit(x):
-        #RZZ_FeatureMap([1,2,3,4,5], mode="circular", nqubits=NQUBITS)
-        CosineScalarEmbedding(x, wires=range(NQUBITS))
-        #ChebyshevFeatureMap(x, wires=range(NQUBITS))
+        #RZZ_Layer(range(1, NQUBITS+1), wires=range(NQUBITS), mode="circular")
+        #CosineScalarEmbedding(x, wires=range(NQUBITS))
+        ChebyshevFeatureMap(x, wires=range(NQUBITS))
         return [qml.expval(qml.PauliZ(n)) for n in range(NQUBITS)]
     
     output = test_circuit(1)

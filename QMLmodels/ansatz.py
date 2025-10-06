@@ -25,20 +25,30 @@ def entanglement_layer(wires, structure:str="linear", gate:str="Z"):
                 cgate([0, wires[w]])
             for w in range(0, len(wires)-1):
                 cgate([wires[w], wires[-1]])
+        case "triangle":
+            for w in range(0, len(wires)//2):
+                #print(w, -1-w)
+                #print(wires[w])
+                #print(wires[-1 - w])
+                cgate([wires[w], wires[w+1]])
+                cgate([wires[-1 - w], wires[-1 - w - 1]])
+            #if len(wires) % 2 != 0:
+            #    cgate([len(wires)//2 - 1, len(wires)//2])
         case _:  # default to linear
             for w in range(len(wires)-1):
                 cgate([wires[w], wires[w+1]])
 
 
-def SU3Ansatz(theta, wires, entanglement_structure:str="circular", entanglement_gate:str="Z"):
+def SU3Ansatz(theta, wires, entanglement_structure:str="circular", entanglement_gate:str="Z", last_layer:bool=True):
     """Defines ansatz using SU(2) group of RZ & RY.
     Args:
         theta (array-like): parameters, shape (R+1, NQUBITS, 3)
         wires (list[int]): numbered wires to apply ansatz to
         entanglement_structure (int|str): structure for entanglement. numeric means nearest n qubits.
         entanglement_gate (str): which controlled-operation gate to use in entanglement operations
+        last_layer (bool): True (default) the last layer of rotation gates is NOT followed by an entanglement layer
     """
-    for r in range(theta.shape[0] - 1):
+    for r in range(theta.shape[0] - 1 * int(last_layer)):
         for w in wires:
             qml.RZ(theta[r,w,0], wires=w)
             qml.RY(theta[r,w,1], wires=w)
@@ -46,48 +56,75 @@ def SU3Ansatz(theta, wires, entanglement_structure:str="circular", entanglement_
         qml.Barrier()
         entanglement_layer(wires, structure=entanglement_structure, gate=entanglement_gate)
         qml.Barrier()
-    for w in wires:
-        qml.RZ(theta[-1,w,0], wires=w)
-        qml.RY(theta[-1,w,1], wires=w)
-        qml.RZ(theta[-1,w,2], wires=w)
+    if last_layer:
+        for w in wires:
+            qml.RZ(theta[-1,w,0], wires=w)
+            qml.RY(theta[-1,w,1], wires=w)
+            qml.RZ(theta[-1,w,2], wires=w)
 
 
-def SU2Ansatz(theta, wires, entanglement_structure:str="circular", entanglement_gate:str="Z"):
+def SU2Ansatz(theta, wires, entanglement_structure:str="circular", entanglement_gate:str="Z", last_layer:bool=True):
     """Defines ansatz using SU(2) group of RZ & RY.
     Args:
         theta (array-like): parameters, shape (R+1, NQUBITS, 2)
         wires (list[int]): numbered wires to apply ansatz to
         entanglement_structure (int|str): structure for entanglement. numeric means nearest n qubits.
         entanglement_gate (str): which controlled-operation gate to use in entanglement operations
+        last_layer (bool): True (default) the last layer of rotation gates is NOT followed by an entanglement layer
     """
-    for r in range(theta.shape[0] - 1):
+    for r in range(theta.shape[0] - 1 * int(last_layer)):
         for w in wires:
             qml.RZ(theta[r,w,0], wires=w)
             qml.RY(theta[r,w,1], wires=w)
         qml.Barrier()
         entanglement_layer(wires, structure=entanglement_structure, gate=entanglement_gate)
         qml.Barrier()
-    for w in wires:
-        qml.RZ(theta[-1,w,0], wires=w)
-        qml.RY(theta[-1,w,1], wires=w)
+    if last_layer:
+        for w in wires:
+            qml.RZ(theta[-1,w,0], wires=w)
+            qml.RY(theta[-1,w,1], wires=w)
 
 
-def SU1Ansatz(theta, wires, entanglement_structure:str="circular", entanglement_gate:str="Z"):
+def SU1Ansatz(theta, wires, entanglement_structure:str="circular", entanglement_gate:str="Z", last_layer:bool=True):
     """Defines ansatz using SU(1) group of RY.
     Args:
         theta (array-like): parameters, shape (R+1, NQUBITS)
         wires (list[int]): numbered wires to apply ansatz to
         entanglement_structure (int|str): structure for entanglement. numeric means nearest n qubits.
         entanglement_gate (str): which controlled-operation gate to use in entanglement operations
+        last_layer (bool): True (default) the last layer of rotation gates is NOT followed by an entanglement layer
     """
-    for r in range(theta.shape[0] - 1):
+    for r in range(theta.shape[0] - 1 * int(last_layer)):
         for w in wires:
             qml.RY(theta[r,w], wires=w)
         qml.Barrier()
         entanglement_layer(wires, structure=entanglement_structure, gate=entanglement_gate)
         qml.Barrier()
-    for w in wires:
-        qml.RY(theta[-1,w], wires=w)
+    if last_layer:
+        for w in wires:
+            qml.RY(theta[-1,w], wires=w)
+
+
+def WhyNotCascade(theta, wires, entanglement_gate:str="X"):
+    """Why should be Not Cascade the ansatz?
+    Args:
+        theta (array-like): parameters, shape (R, NQUBITS)
+        wires (list[int]): numbered wires to apply ansatz to
+        entanglement_gate (str): X (default) or Z
+    """
+    match entanglement_gate.upper():
+        case "Z":
+            cgate = qml.CZ
+        case _:
+            cgate = qml.CNOT
+    for r in range(theta.shape[0]):
+        qml.RY(theta[r, 0], wires=wires[0])
+        for wdx in range(1, len(wires)):
+            wp = wires[wdx - 1]
+            w = wires[wdx]
+            cgate(wires=[wp, w])
+            qml.RY(theta[r, w], wires=w)
+        qml.Barrier()
 
 
 def SU1CRYAnsatz(theta, cry_theta, repeats:int=1, nqubits:int=4, entanglement_structure:str="linear"):
@@ -200,11 +237,11 @@ if __name__ == "__main__":
 
     @qml.qnode(qml.device("default.qubit", wires=NQUBITS))
     def test_circuit():
-        #SU1CRYAnsatz(range(15), range(10), repeats=2, nqubits=NQUBITS, entanglement_structure="circular")
-        SU3Ansatz(numpy.random.random((3,NQUBITS,3)), wires=range(NQUBITS), entanglement_gate="X", entanglement_structure="diamond")
-        #SU2Ansatz(numpy.random.random((3,NQUBITS,2)), wires=range(NQUBITS))
-        #RXXAnsatz(numpy.random.random((2,NQUBITS,3)), wires=range(NQUBITS))
-        #entanglement_layer(range(NQUBITS), ["linear", "circular", "full", "diamond"][3])
+        # SU1CRYAnsatz(range(15), range(10), repeats=2, nqubits=NQUBITS, entanglement_structure="circular")
+        # SU3Ansatz(numpy.random.random((3,NQUBITS,3)), wires=range(NQUBITS), entanglement_gate="X", entanglement_structure="diamond")
+        # SU2Ansatz(numpy.random.random((3,NQUBITS,2)), wires=range(NQUBITS))
+        # RXXAnsatz(numpy.random.random((2,NQUBITS,3)), wires=range(NQUBITS))
+        entanglement_layer(range(NQUBITS), ["linear", "circular", "full", "diamond", "triangle"][4], "X")
         return qml.state()  # , [qml.expval(qml.PauliZ(n)) for n in range(NQUBITS)]
     
     #state = test_circuit()

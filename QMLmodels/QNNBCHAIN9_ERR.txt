@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_burgers_chainopt.py", line 352, in <module>
+    train_model()
+  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_burgers_chainopt.py", line 336, in train_model
+    qml.draw_mpl(qnn_wb, style="pennylane", decimals=3)(params["branch"], branch_inputs_test[0,:], params["branch_w"], params["branch_b"])
+                                                        ~~~~~~^^^^^^^^^^
+KeyError: 'branch'
