@@ -22,13 +22,21 @@ from param_init_range import calc_a
 
 # jax.config.update('jax_enable_x64', True)
 
-if len(sys.argv) == 2:
+if len(sys.argv) >= 2:
     NQUBITS = int(sys.argv[1])
+    assert NQUBITS == 11, "unsupported number of qubits"
     print("Input detected for number of grid points.")
 else:
     print("No input for number of grid points detected. Defaulting...")
     NQUBITS = 11  # 9, 11, 13, 15
+if len(sys.argv) >= 3:
+    NREPEATS = int(sys.argv[2])
+    print("Input detected for number of repeats.")
+else:
+    print("No input for number of repeats.")
+    NREPEATS = int(NQUBITS // 2) + 1
 print("==> NQUBITS has been set to", NQUBITS)
+print("==> NREPEATS has been set to", NREPEATS)
 dev = qml.device("default.qubit", wires=NQUBITS)
 
 diff_method = ["best", "adjoint", "backprop", "finite-diff"][2]
@@ -188,7 +196,7 @@ def train_model():
     # breakpoint()
 
     # set output file locations
-    resultdir = f"QNNNET_DIFFUSIONREACTION_{NQUBITS}_results"
+    resultdir = f"QNNNET_DIFFUSIONREACTION_{NQUBITS}Q_{NREPEATS}R_results"
     paramfile = f"{resultdir}/params.json"
     if not os.path.isdir(resultdir):
         os.mkdir(resultdir)
@@ -197,7 +205,7 @@ def train_model():
     qnn_block_shape = (2, NQUBITS)
     # qnn_block_shape = (2, NQUBITS, 2)
     # qnn_block_shape = (2, NQUBITS, 3)
-    num_blocks = int(NQUBITS // 2) + 1
+    num_blocks = NREPEATS
     print(f"{qnn_block_shape=}, {num_blocks=}")
 
     a_val = calc_a(L=num_blocks)

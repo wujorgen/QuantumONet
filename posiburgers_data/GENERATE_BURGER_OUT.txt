@@ -1,0 +1,30 @@
+JOB START
+Sat Sep  6 07:55:40 PM EDT 2025
+WORKING DIRECTORY
+/ihome/pgivi/jow243/code/qml4pde/posiburgers_data
+Modules loaded.
+Python env loaded.
+/ihome/pgivi/jow243/.conda/envs/mlenv/bin/python
+Calling burgers equation data script...
+Input detected => generating data for 81 grid points.
+CFL estimate is: 0.19999999999999998
+Diffusion CFL is: 0.07999999999999999
+sample max: 1.4171509742736816
+sample min: -0.48336440324783325
+Input detected => generating data for 101 grid points.
+CFL estimate is: 0.25
+Diffusion CFL is: 0.125
+sample max: 1.4173007011413574
+sample min: -0.48366817831993103
+Input detected => generating data for 121 grid points.
+CFL estimate is: 0.3
+Diffusion CFL is: 0.18000000000000002
+sample max: 1.4173911809921265
+sample min: -0.48359864950180054
+Input detected => generating data for 141 grid points.
+CFL estimate is: 0.35000000000000003
+Diffusion CFL is: 0.24500000000000002
+sample max: 1.4174275398254395
+sample min: -0.48363134264945984
+JOB END
+Sat Sep  6 07:59:09 PM EDT 2025

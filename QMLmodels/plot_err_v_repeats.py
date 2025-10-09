@@ -56,6 +56,30 @@ def plot_err_vs_repeats_heat():
     plt.close()
 
 
+def plot_err_vs_repeats_heat():
+    target_dirs = [
+        "QNNNET_DIFFUSIONREACTION_11Q_2R_results",
+        "QNNNET_DIFFUSIONREACTION_11Q_3R_results",
+        "QNNNET_DIFFUSIONREACTION_11Q_4R_results",
+        "QNNNET_DIFFUSIONREACTION_11Q_5R_results",
+        "QNNNET_DIFFUSIONREACTION_11Q_6R_results",
+        "QNNNET_DIFFUSIONREACTION_11Q_7R_results",
+    ]
+    labels = [re.findall(r"[0-9]+Q_[0-9]R", x)[0] for x in target_dirs]
+    labels = [", ".join(x.split("_")) for x in labels]
+    losses = dict.fromkeys(labels)
+    for dir, label in zip(target_dirs, labels):
+        losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
+    plt.figure(figsize=(6,4))
+    for label in losses.keys():
+        plt.semilogy(losses[label], label=label)
+    plt.legend()
+    plt.suptitle("Training Loss, Diffusion-Reaction Operator")
+    plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=8)
+    plt.savefig("loss_vs_repeats_dr.png")
+    plt.close()
+
+
 def plot_err_vs_qubits_burgers():
     target_dirs = [
         "QNNNET_BURGERS_9_results",
