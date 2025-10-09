@@ -22,13 +22,20 @@ from param_init_range import calc_a
 
 # jax.config.update('jax_enable_x64', True)
 
-if len(sys.argv) == 2:
+if len(sys.argv) >= 2:
     NQUBITS = int(sys.argv[1])
     print("Input detected for number of grid points.")
 else:
     print("No input for number of grid points detected. Defaulting...")
-    NQUBITS = 8  # 9, 11, 13, 15
+    NQUBITS = 8
+if len(sys.argv) >= 3:
+    NREPEATS = int(sys.argv[2])
+    print("Input detected for number of repeats.")
+else:
+    print("No input for number of repeats.")
+    NREPEATS = int(NQUBITS // 2)
 print("==> NQUBITS has been set to", NQUBITS)
+print("==> NREPEATS has been set to", NREPEATS)
 dev = qml.device("default.qubit", wires=NQUBITS)
 
 diff_method = ["best", "adjoint", "backprop", "finite-diff"][2]
@@ -156,7 +163,7 @@ def train_model():
     # breakpoint()
 
     # set output file locations
-    resultdir = f"QNNNET_AD_{NQUBITS}_results"
+    resultdir = f"QNNNET_AD_{NQUBITS}Q_{NREPEATS}R_results"
     paramfile = f"{resultdir}/params.json"
     if not os.path.isdir(resultdir):
         os.mkdir(resultdir)
@@ -165,16 +172,14 @@ def train_model():
     qnn_block_shape = (2, NQUBITS)
     # qnn_block_shape = (2, NQUBITS, 2)
     # qnn_block_shape = (2, NQUBITS, 3)
-    num_blocks = 4
+    num_blocks = NREPEATS
     print(f"{qnn_block_shape=}, {num_blocks=}")
 
     a_val = calc_a(L=num_blocks)
     print(f"{a_val=}, {a_val*jnp.pi=}")
 
     params = {
-        #"branch": [jr.uniform(jr.PRNGKey(nb), shape=qnn_block_shape, dtype=jnp.float32) for nb in range(num_blocks)],
         "branch": [jr.uniform(jr.PRNGKey(nb), shape=qnn_block_shape, minval=-a_val*jnp.pi, maxval=a_val*jnp.pi, dtype=jnp.float32) for nb in range(num_blocks)],
-        #"trunk": [jr.uniform(jr.PRNGKey(nb), shape=qnn_block_shape, dtype=jnp.float32) for nb in range(num_blocks, 2*num_blocks)],
         "trunk": [jr.uniform(jr.PRNGKey(nb), shape=qnn_block_shape, minval=-a_val*jnp.pi, maxval=a_val*jnp.pi, dtype=jnp.float32) for nb in range(num_blocks, 2*num_blocks)],
         "bias": jnp.array(0, dtype=jnp.float32)
     }

@@ -6,8 +6,8 @@
 #SBATCH --partition=smp
 #SBATCH --nodes=1
 #SBATCH --ntasks-per-node=1
-#SBATCH --cpus-per-task=8
-#SBATCH --mem=53G
+#SBATCH --cpus-per-task=12
+#SBATCH --mem=90G
 #SBATCH --time=3-00:00:00
 #SBATCH --mail-user=jow243@pitt.edu    
 #SBATCH --mail-type=END,FAIL

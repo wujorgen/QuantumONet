@@ -1,2 +1,13 @@
-/var/spool/slurmd/job21061409/slurm_script: line 33: 2787220 Killed                  python -u train_qnnnet_burgers.py 15
-slurmstepd: error: Detected 1 oom_kill event in StepId=21061409.batch. Some of the step tasks have been OOM Killed.
+Matplotlib is building the font cache; this may take a moment.
+Traceback (most recent call last):
+  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_burgers.py", line 337, in <module>
+    train_model()
+  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_burgers.py", line 333, in train_model
+    breakpoint()
+  File "/ihome/pgivi/jow243/.conda/envs/mlenv/lib/python3.12/bdb.py", line 104, in trace_dispatch
+    return self.dispatch_return(frame, arg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/ihome/pgivi/jow243/.conda/envs/mlenv/lib/python3.12/bdb.py", line 166, in dispatch_return
+    if self.quitting: raise BdbQuit
+                      ^^^^^^^^^^^^^
+bdb.BdbQuit

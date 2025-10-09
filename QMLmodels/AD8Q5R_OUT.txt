@@ -1,0 +1,237 @@
+JOB START
+Tue Oct  7 12:00:42 AM EDT 2025
+WORKING DIRECTORY
+/ihome/pgivi/jow243/code/qml4pde/QMLmodels
+Modules loaded.
+Python env loaded.
+/ihome/pgivi/jow243/.conda/envs/mlenv/bin/python
+Calling training script...
+importing python packages
+Input detected for number of grid points.
+Input detected for number of repeats.
+==> NQUBITS has been set to 8
+==> NREPEATS has been set to 5
+Diff method selected: backprop
+==> NQUBITS has been set to 8
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+Training QNNNET
+qnn_block_shape=(2, 8), num_blocks=5
+a_val=np.float64(0.25010057492152576), a_val*jnp.pi=np.float64(0.7857141288320489)
+Begin training loop...
+End of epoch 0, avg loss: 0.45529
+End of epoch 10, avg loss: 0.18111
+End of epoch 20, avg loss: 0.09167
+End of epoch 30, avg loss: 0.08982
+End of epoch 40, avg loss: 0.06877
+End of epoch 50, avg loss: 0.06114
+End of epoch 60, avg loss: 0.05402
+End of epoch 70, avg loss: 0.04806
+End of epoch 80, avg loss: 0.04341
+End of epoch 90, avg loss: 0.03934
+End of epoch 100, avg loss: 0.03536
+End of epoch 110, avg loss: 0.03153
+End of epoch 120, avg loss: 0.02796
+End of epoch 130, avg loss: 0.02471
+End of epoch 140, avg loss: 0.02189
+End of epoch 150, avg loss: 0.01946
+End of epoch 160, avg loss: 0.01738
+End of epoch 170, avg loss: 0.01559
+End of epoch 180, avg loss: 0.01406
+End of epoch 190, avg loss: 0.01276
+End of epoch 200, avg loss: 0.01164
+End of epoch 210, avg loss: 0.01069
+End of epoch 220, avg loss: 0.00989
+End of epoch 230, avg loss: 0.00921
+End of epoch 240, avg loss: 0.00865
+End of epoch 250, avg loss: 0.00817
+End of epoch 260, avg loss: 0.00776
+End of epoch 270, avg loss: 0.00741
+End of epoch 280, avg loss: 0.00711
+End of epoch 290, avg loss: 0.00684
+End of epoch 300, avg loss: 0.00661
+End of epoch 310, avg loss: 0.00639
+End of epoch 320, avg loss: 0.00619
+End of epoch 330, avg loss: 0.00600
+End of epoch 340, avg loss: 0.00583
+End of epoch 350, avg loss: 0.00566
+End of epoch 360, avg loss: 0.00551
+End of epoch 370, avg loss: 0.00536
+End of epoch 380, avg loss: 0.00522
+End of epoch 390, avg loss: 0.00509
+End of epoch 400, avg loss: 0.00497
+End of epoch 410, avg loss: 0.00485
+End of epoch 420, avg loss: 0.00474
+End of epoch 430, avg loss: 0.00464
+End of epoch 440, avg loss: 0.00464
+End of epoch 450, avg loss: 0.00448
+End of epoch 460, avg loss: 0.00437
+End of epoch 470, avg loss: 0.00430
+End of epoch 480, avg loss: 0.00423
+End of epoch 490, avg loss: 0.00416
+End of epoch 500, avg loss: 0.00415
+End of epoch 510, avg loss: 0.00409
+End of epoch 520, avg loss: 0.00395
+End of epoch 530, avg loss: 0.00404
+End of epoch 540, avg loss: 0.00385
+End of epoch 550, avg loss: 0.00381
+End of epoch 560, avg loss: 0.00377
+End of epoch 570, avg loss: 0.00368
+End of epoch 580, avg loss: 0.00381
+End of epoch 590, avg loss: 0.00358
+End of epoch 600, avg loss: 0.00370
+End of epoch 610, avg loss: 0.00350
+End of epoch 620, avg loss: 0.00348
+End of epoch 630, avg loss: 0.00344
+End of epoch 640, avg loss: 0.00337
+End of epoch 650, avg loss: 0.00338
+End of epoch 660, avg loss: 0.00329
+End of epoch 670, avg loss: 0.00326
+End of epoch 680, avg loss: 0.00322
+End of epoch 690, avg loss: 0.00334
+End of epoch 700, avg loss: 0.00316
+End of epoch 710, avg loss: 0.00315
+End of epoch 720, avg loss: 0.00325
+End of epoch 730, avg loss: 0.00332
+End of epoch 740, avg loss: 0.00323
+End of epoch 750, avg loss: 0.00313
+End of epoch 760, avg loss: 0.00307
+End of epoch 770, avg loss: 0.00303
+End of epoch 780, avg loss: 0.00301
+End of epoch 790, avg loss: 0.00300
+End of epoch 800, avg loss: 0.00299
+End of epoch 810, avg loss: 0.00298
+End of epoch 820, avg loss: 0.00296
+End of epoch 830, avg loss: 0.00294
+End of epoch 840, avg loss: 0.00291
+End of epoch 850, avg loss: 0.00289
+End of epoch 860, avg loss: 0.00287
+End of epoch 870, avg loss: 0.00285
+End of epoch 880, avg loss: 0.00283
+End of epoch 890, avg loss: 0.00281
+End of epoch 900, avg loss: 0.00279
+End of epoch 910, avg loss: 0.00278
+End of epoch 920, avg loss: 0.00276
+End of epoch 930, avg loss: 0.00274
+End of epoch 940, avg loss: 0.00273
+End of epoch 950, avg loss: 0.00271
+End of epoch 960, avg loss: 0.00269
+End of epoch 970, avg loss: 0.00268
+End of epoch 980, avg loss: 0.00266
+End of epoch 990, avg loss: 0.00264
+End of epoch 1000, avg loss: 0.00263
+End of epoch 1010, avg loss: 0.00261
+End of epoch 1020, avg loss: 0.00260
+End of epoch 1030, avg loss: 0.00258
+End of epoch 1040, avg loss: 0.00257
+End of epoch 1050, avg loss: 0.00255
+End of epoch 1060, avg loss: 0.00254
+End of epoch 1070, avg loss: 0.00253
+End of epoch 1080, avg loss: 0.00251
+End of epoch 1090, avg loss: 0.00250
+End of epoch 1100, avg loss: 0.00249
+End of epoch 1110, avg loss: 0.00247
+End of epoch 1120, avg loss: 0.00246
+End of epoch 1130, avg loss: 0.00245
+End of epoch 1140, avg loss: 0.00243
+End of epoch 1150, avg loss: 0.00242
+End of epoch 1160, avg loss: 0.00241
+End of epoch 1170, avg loss: 0.00240
+End of epoch 1180, avg loss: 0.00239
+End of epoch 1190, avg loss: 0.00237
+End of epoch 1200, avg loss: 0.00236
+End of epoch 1210, avg loss: 0.00235
+End of epoch 1220, avg loss: 0.00234
+End of epoch 1230, avg loss: 0.00233
+End of epoch 1240, avg loss: 0.00232
+End of epoch 1250, avg loss: 0.00231
+End of epoch 1260, avg loss: 0.00230
+End of epoch 1270, avg loss: 0.00229
+End of epoch 1280, avg loss: 0.00228
+End of epoch 1290, avg loss: 0.00227
+End of epoch 1300, avg loss: 0.00226
+End of epoch 1310, avg loss: 0.00225
+End of epoch 1320, avg loss: 0.00224
+End of epoch 1330, avg loss: 0.00223
+End of epoch 1340, avg loss: 0.00222
+End of epoch 1350, avg loss: 0.00221
+End of epoch 1360, avg loss: 0.00220
+End of epoch 1370, avg loss: 0.00219
+End of epoch 1380, avg loss: 0.00219
+End of epoch 1390, avg loss: 0.00218
+End of epoch 1400, avg loss: 0.00217
+End of epoch 1410, avg loss: 0.00216
+End of epoch 1420, avg loss: 0.00215
+End of epoch 1430, avg loss: 0.00215
+End of epoch 1440, avg loss: 0.00214
+End of epoch 1450, avg loss: 0.00213
+End of epoch 1460, avg loss: 0.00212
+End of epoch 1470, avg loss: 0.00212
+End of epoch 1480, avg loss: 0.00211
+End of epoch 1490, avg loss: 0.00210
+Last Epoch Loss: 0.0020973627
+0: ──RY(-0.233)──||─╭●──────────────||──RY(-0.056)──||──RZ(0.652)──||──RY(0.712)───||─╭●────── ···
+1: ──RY(0.197)───||─╰X─╭●───────────||──RY(0.630)───||──RZ(0.652)──||──RY(0.341)───||─╰X─╭●─── ···
+2: ──RY(-0.429)──||────╰X─╭●────────||──RY(0.361)───||──RZ(0.652)──||──RY(-0.295)──||────╰X─╭● ···
+3: ──RY(0.043)───||───────╰X─╭●─╭X──||──RY(-0.066)──||──RZ(0.652)──||──RY(-0.245)──||───────╰X ···
+4: ──RY(-0.951)──||───────╭X─╰X─╰●──||──RY(-0.915)──||──RZ(0.652)──||──RY(-0.907)──||───────╭X ···
+5: ──RY(-0.322)──||────╭X─╰●────────||──RY(-0.382)──||──RZ(0.652)──||──RY(0.225)───||────╭X─╰● ···
+6: ──RY(0.614)───||─╭X─╰●───────────||──RY(0.216)───||──RZ(0.652)──||──RY(-0.915)──||─╭X─╰●─── ···
+7: ──RY(0.594)───||─╰●──────────────||──RY(0.638)───||──RZ(0.652)──||──RY(-0.413)──||─╰●────── ···
+
+0: ··· ────────||──RY(-0.200)──||──RZ(0.652)──||──RY(0.685)───||─╭●──────────────||──RY(0.651)─ ···
+1: ··· ────────||──RY(-1.108)──||──RZ(0.652)──||──RY(0.108)───||─╰X─╭●───────────||──RY(-1.073) ···
+2: ··· ────────||──RY(-0.149)──||──RZ(0.652)──||──RY(-1.306)──||────╰X─╭●────────||──RY(-0.812) ···
+3: ··· ─╭●─╭X──||──RY(1.275)───||──RZ(0.652)──||──RY(-1.051)──||───────╰X─╭●─╭X──||──RY(0.810)─ ···
+4: ··· ─╰X─╰●──||──RY(0.336)───||──RZ(0.652)──||──RY(-0.253)──||───────╭X─╰X─╰●──||──RY(0.643)─ ···
+5: ··· ────────||──RY(-0.318)──||──RZ(0.652)──||──RY(0.206)───||────╭X─╰●────────||──RY(0.534)─ ···
+6: ··· ────────||──RY(1.046)───||──RZ(0.652)──||──RY(-0.494)──||─╭X─╰●───────────||──RY(1.031)─ ···
+7: ··· ────────||──RY(0.449)───||──RZ(0.652)──||──RY(0.660)───||─╰●──────────────||──RY(0.086)─ ···
+
+0: ··· ──||──RZ(0.652)──||──RY(-0.013)──||─╭●──────────────||──RY(-0.086)──||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(0.048)───||─╰X─╭●───────────||──RY(-0.522)──||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(0.975)───||────╰X─╭●────────||──RY(1.065)───||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(0.940)───||───────╰X─╭●─╭X──||──RY(-0.589)──||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(0.549)───||───────╭X─╰X─╰●──||──RY(0.233)───||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(-0.620)──||────╭X─╰●────────||──RY(-0.047)──||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(0.817)───||─╭X─╰●───────────||──RY(0.305)───||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(-0.060)──||─╰●──────────────||──RY(-0.583)──||──RZ(0.652)──|| ···
+
+0: ··· ──RY(0.282)───||─╭●──────────────||──RY(0.538)──┤  <Z>
+1: ··· ──RY(0.353)───||─╰X─╭●───────────||──RY(0.346)──┤  <Z>
+2: ··· ──RY(-1.322)──||────╰X─╭●────────||──RY(-1.127)─┤  <Z>
+3: ··· ──RY(-0.902)──||───────╰X─╭●─╭X──||──RY(1.302)──┤  <Z>
+4: ··· ──RY(-0.639)──||───────╭X─╰X─╰●──||──RY(0.652)──┤  <Z>
+5: ··· ──RY(-0.051)──||────╭X─╰●────────||──RY(0.212)──┤  <Z>
+6: ··· ──RY(0.430)───||─╭X─╰●───────────||──RY(-0.605)─┤  <Z>
+7: ··· ──RY(-0.072)──||─╰●──────────────||──RY(-0.370)─┤  <Z>
+--Return--
+> /ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_antiderivative.py(315)train_model()->None
+-> breakpoint()
+(Pdb) 
+JOB END
+Tue Oct  7 12:03:16 AM EDT 2025
+==============================================================================
+                                JOB STATISTICS                                
+==============================================================================
+
+           JobId: 21069008
+      SubmitTime: 2025-10-07T00:00:41
+         EndTime: 2025-10-07T01:00:42
+         RunTime: 00:02:34
+       AllocTRES: cpu=8,mem=30G,node=1,billing=6
+       Partition: smp
+        NodeList: smp-n217
+         Command: /ihome/pgivi/jow243/code/qml4pde/QMLmodels/slurmad8q5r.sh
+
+==============================================================================
+ For more information use the command:
+   - `sacct -M smp -j 21069008 -S 2025-10-07T00:00:41 -E 2025-10-07T01:00:42`
+
+ To control the output of the above command:
+   - Add `--format=<field1,field2,etc>` with fields of interest
+   - See the list of all possible fields by running: `sacct --helpformat`
+==============================================================================
