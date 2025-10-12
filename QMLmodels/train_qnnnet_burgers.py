@@ -236,15 +236,16 @@ def train_model():
 
     value_and_grad_function = jax.value_and_grad(loss_fn)
 
-    num_epochs = {
-        9: 3000,
-        11: 4000,
-        13: 5000,
-        15: 5000,
-    }
+    #num_epochs = {
+    #    9: 3000,
+    #    11: 4000,
+    #    13: 5000,
+    #    15: 5000,
+    #}
+    num_epochs = 5000
 
     print("Begin training loop...")
-    for epoch in range(num_epochs[NQUBITS]):
+    for epoch in range(num_epochs):
         loss_history.append([])
 
         for branch_input, trunk_input, target in deeponet_dataloader(branch_inputs_train, trunk_inputs_query, outputs_train, batchsize=-1, epoch=epoch):

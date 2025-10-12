@@ -8,7 +8,7 @@
 #SBATCH --ntasks-per-node=1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=30G
-#SBATCH --time=05:00:00
+#SBATCH --time=06:00:00
 #SBATCH --mail-user=jow243@pitt.edu    
 #SBATCH --mail-type=END,FAIL
 

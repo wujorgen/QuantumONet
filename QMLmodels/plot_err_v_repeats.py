@@ -28,6 +28,8 @@ def plot_err_vs_repeats_ad():
     plt.legend()
     plt.suptitle("Training Loss, Anti-Derivative Operator")
     plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=8)
+    plt.xlabel("Epoch")
+    plt.ylabel("Root Mean Square Error")
     plt.savefig("loss_vs_repeats_ad.png")
     plt.close()
 
@@ -52,11 +54,13 @@ def plot_err_vs_repeats_heat():
     plt.legend()
     plt.suptitle("Training Loss, Diffusion Operator")
     plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=8)
+    plt.xlabel("Epoch")
+    plt.ylabel("Root Mean Square Error")
     plt.savefig("loss_vs_repeats_heat.png")
     plt.close()
 
 
-def plot_err_vs_repeats_heat():
+def plot_err_vs_repeats_dr():
     target_dirs = [
         "QNNNET_DIFFUSIONREACTION_11Q_2R_results",
         "QNNNET_DIFFUSIONREACTION_11Q_3R_results",
@@ -76,6 +80,8 @@ def plot_err_vs_repeats_heat():
     plt.legend()
     plt.suptitle("Training Loss, Diffusion-Reaction Operator")
     plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=8)
+    plt.xlabel("Epoch")
+    plt.ylabel("Root Mean Square Error")
     plt.savefig("loss_vs_repeats_dr.png")
     plt.close()
 
@@ -98,6 +104,8 @@ def plot_err_vs_qubits_burgers():
     plt.legend()
     plt.suptitle("Training Loss, Non-Linear Convection-Diffusion Operator")
     plt.title("Each circuit with Q qubits has Q//2+1 trainable blocks", fontsize=8)
+    plt.xlabel("Epoch")
+    plt.ylabel("Root Mean Square Error")
     plt.savefig("loss_vs_qubits_burger.png")
     plt.close()
 
@@ -106,5 +114,6 @@ if __name__ == "__main__":
     tmp = read_loss_history("QNNNET_HEAT_11_results/loss_history.txt")
     plot_err_vs_repeats_ad()
     plot_err_vs_repeats_heat()
+    plot_err_vs_repeats_dr()
     plot_err_vs_qubits_burgers()
     breakpoint()
