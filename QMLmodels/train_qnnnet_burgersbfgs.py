@@ -188,9 +188,11 @@ def train_model():
     num_blocks = int(NQUBITS // 2) + 1
     print(f"{qnn_block_shape=}, {num_blocks=}")
 
+    master_key = jr.key(0)
+    key_list = jr.split(master_key, num_blocks * 2)
     params = {
-        "branch": [jr.uniform(jr.PRNGKey(nb), shape=qnn_block_shape, minval=-jnp.pi/2, maxval=jnp.pi/2, dtype=jnp.float32) for nb in range(num_blocks)],
-        "trunk": [jr.uniform(jr.PRNGKey(nb), shape=qnn_block_shape, minval=-jnp.pi/2, maxval=jnp.pi/2, dtype=jnp.float32) for nb in range(num_blocks)],
+        "branch": [jr.uniform(key, shape=qnn_block_shape, minval=-jnp.pi/2, maxval=jnp.pi/2, dtype=jnp.float32) for key in key_list[:num_blocks]],
+        "trunk": [jr.uniform(key, shape=qnn_block_shape, minval=-jnp.pi/2, maxval=jnp.pi/2, dtype=jnp.float32) for key in key_list[num_blocks:],
         "bias": jnp.array(0, dtype=jnp.float32),
         "branch_w": [jnp.eye(NQUBITS, dtype=jnp.float32) for nb in range(num_blocks-1)],
         "branch_b": [jnp.zeros(shape=(NQUBITS,), dtype=jnp.float32) for nb in range(num_blocks-1)],
@@ -293,7 +295,7 @@ def train_model():
         plt.plot(trunk_inputs_query[:,0], outputs_test[point, :], marker="+", label="TARGET")
         plt.plot(trunk_inputs_query[:,0], predictions_test[point, :], marker="+", label="PREDICTION")
         rmse = jnp.sqrt(jnp.mean((outputs_test[point, :] - predictions_test[point, :])**2))
-        plt.title(f"Parameterized Quantum Operator Circuit, Test Datapoint {point}, RMSE {rmse:.4f}")
+        plt.title(f"Test Datapoint {point}, RMSE {rmse:.4f}")
         plt.legend()
         plt.grid()
         plt.savefig(f"{resultdir}/test_{point}.png")

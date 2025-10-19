@@ -60,7 +60,7 @@ def qnn(params, x):
     return [qml.expval(qml.PauliZ(n)) for n in range(NQUBITS)]
 
 
-def PQOC(params, branch_input, trunk_input):
+def QONet(params, branch_input, trunk_input):
     """Parametrized Quantum Operator Circuit
     Args:
         params (dict): fields are "branch" "trunk" "bias"
@@ -91,7 +91,7 @@ def rmse_error(pred, ref):
 def loss_fn(params, branch_in, trunk_in, y):
     y_hat = jax.vmap(
         jax.vmap(
-            PQOC, in_axes=(None, None, 0)
+            QONet, in_axes=(None, None, 0)
             ), 
         in_axes=(None, 0, None)
     )(params, branch_in, trunk_in)
@@ -180,9 +180,11 @@ def train_model():
     a_val = calc_a(L=num_blocks)
     print(f"{a_val=}, {a_val*jnp.pi=}")
 
+    master_key = jr.key(0)
+    key_list = jr.split(master_key, num_blocks * 2)
     params = {
-        "branch": [jr.uniform(jr.PRNGKey(nb), shape=qnn_block_shape, minval=-a_val*jnp.pi, maxval=a_val*jnp.pi, dtype=jnp.float32) for nb in range(num_blocks)],
-        "trunk": [jr.uniform(jr.PRNGKey(nb), shape=qnn_block_shape, minval=-a_val*jnp.pi, maxval=a_val*jnp.pi, dtype=jnp.float32) for nb in range(num_blocks, 2*num_blocks)],
+        "branch": [jr.uniform(key, shape=qnn_block_shape, minval=-a_val*jnp.pi, maxval=a_val*jnp.pi, dtype=jnp.float32) for key in key_list[:num_blocks]],
+        "trunk": [jr.uniform(key, shape=qnn_block_shape, minval=-a_val*jnp.pi, maxval=a_val*jnp.pi, dtype=jnp.float32) for key in key_list[num_blocks:]],
         "bias": jnp.array(0, dtype=jnp.float32)
     }
 
@@ -253,7 +255,7 @@ def train_model():
     #for key in grad_history.keys():
     #    save_history(grad_history[key], f"{resultdir}/grad_{key}.txt")
 
-    plt.figure(figsize=(10,5))
+    plt.figure()
     plt.semilogy(epoch_avg_loss)
     plt.grid()
     plt.ylabel("Training Loss")
@@ -264,7 +266,7 @@ def train_model():
 
     predictions_test = jax.vmap(
         jax.vmap(
-            PQOC, in_axes=(None, None, 0)
+            QONet, in_axes=(None, None, 0)
             ), 
         in_axes=(None, 0, None)
     )(params, branch_inputs_test, trunk_inputs_query)  
@@ -277,12 +279,12 @@ def train_model():
         f.write(f"Median RMSE over test set: {jnp.median(errs)}\n")
 
     def viz(point):
-        plt.figure(figsize=(10,5))
+        plt.figure()
         plt.plot(trunk_inputs_branch[:,0], branch_inputs_test[point, :], marker="o", label="INPUT")
         plt.plot(trunk_inputs_query[:,0], outputs_test[point, :], marker="+", label="TARGET")
         plt.plot(trunk_inputs_query[:,0], predictions_test[point, :], marker="+", label="PREDICTION")
         rmse = jnp.sqrt(jnp.mean((outputs_test[point, :] - predictions_test[point, :])**2))
-        plt.title(f"Parameterized Quantum Operator Circuit, Test Datapoint {point}, RMSE {rmse:.4f}")
+        plt.title(f"Test Datapoint {point}, RMSE {rmse:.4f}")
         plt.legend()
         plt.grid()
         plt.savefig(f"{resultdir}/test_{point}.png")

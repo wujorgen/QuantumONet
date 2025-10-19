@@ -1,18 +1,30 @@
 JOB START
-Sat Jul 26 19:44:25 EDT 2025
+Tue Oct 14 11:25:52 PM EDT 2025
 WORKING DIRECTORY
 /ihome/pgivi/jow243/code/qml4pde/burgers_data
 Modules loaded.
 Python env loaded.
 /ihome/pgivi/jow243/.conda/envs/mlenv/bin/python
 Calling burgers equation data script...
+Input detected => generating data for 81 grid points.
+CFL estimate is: 0.19999999999999998
+Diffusion CFL is: 0.07999999999999999
+sample max: 0.9792047142982483
+sample min: -0.9787648916244507
+Input detected => generating data for 101 grid points.
+CFL estimate is: 0.25
+Diffusion CFL is: 0.125
+sample max: 0.9792565107345581
+sample min: -0.978995680809021
+Input detected => generating data for 121 grid points.
+CFL estimate is: 0.3
+Diffusion CFL is: 0.18000000000000002
+sample max: 0.9793821573257446
+sample min: -0.9788852334022522
+Input detected => generating data for 141 grid points.
 CFL estimate is: 0.35000000000000003
 Diffusion CFL is: 0.24500000000000002
-sample max: 0.9010288119316101
-sample min: -0.9573817849159241
---Return--
-> /ihome/pgivi/jow243/code/qml4pde/burgers_data/burgers_eqn.py(230)<module>()->None
--> breakpoint()
-(Pdb) 
+sample max: 0.9794390201568604
+sample min: -0.9789782762527466
 JOB END
-Sat Jul 26 19:46:39 EDT 2025
+Tue Oct 14 11:29:31 PM EDT 2025

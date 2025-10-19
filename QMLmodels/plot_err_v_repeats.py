@@ -22,7 +22,7 @@ def plot_err_vs_repeats_ad():
     losses = dict.fromkeys(labels)
     for dir, label in zip(target_dirs, labels):
         losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
-    plt.figure(figsize=(6,4))
+    plt.figure()
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.legend()
@@ -48,7 +48,7 @@ def plot_err_vs_repeats_heat():
     losses = dict.fromkeys(labels)
     for dir, label in zip(target_dirs, labels):
         losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
-    plt.figure(figsize=(6,4))
+    plt.figure()
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.legend()
@@ -74,7 +74,7 @@ def plot_err_vs_repeats_dr():
     losses = dict.fromkeys(labels)
     for dir, label in zip(target_dirs, labels):
         losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
-    plt.figure(figsize=(6,4))
+    plt.figure()
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.legend()
@@ -98,7 +98,7 @@ def plot_err_vs_qubits_burgers():
     losses = dict.fromkeys(labels)
     for dir, label in zip(target_dirs, labels):
         losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
-    plt.figure(figsize=(6,4))
+    plt.figure()
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.legend()

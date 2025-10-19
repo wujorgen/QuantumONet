@@ -1,7 +1,8 @@
+Matplotlib is building the font cache; this may take a moment.
 Traceback (most recent call last):
-  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_antiderivative.py", line 319, in <module>
+  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_antiderivative.py", line 321, in <module>
     train_model()
-  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_antiderivative.py", line 315, in train_model
+  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_antiderivative.py", line 317, in train_model
     breakpoint()
   File "/ihome/pgivi/jow243/.conda/envs/mlenv/lib/python3.12/bdb.py", line 104, in trace_dispatch
     return self.dispatch_return(frame, arg)

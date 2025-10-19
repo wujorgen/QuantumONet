@@ -1,7 +1,7 @@
 Traceback (most recent call last):
-  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_heat.py", line 316, in <module>
+  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_heat.py", line 318, in <module>
     train_model()
-  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_heat.py", line 312, in train_model
+  File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_heat.py", line 314, in train_model
     breakpoint()
   File "/ihome/pgivi/jow243/.conda/envs/mlenv/lib/python3.12/bdb.py", line 104, in trace_dispatch
     return self.dispatch_return(frame, arg)

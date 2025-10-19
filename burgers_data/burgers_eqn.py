@@ -162,7 +162,7 @@ plt.close()
 
 # %%
 def periodic_initial_condition(key, n_modes=1):
-    key_a, key_b, key_c = jr.split(key, num=3)
+    key_a, key_b, key_c = jr.split(key, 3)
     u0 = jr.uniform(key_a) - 0.5
     for k in range(1, n_modes + 1):
         c_k = jr.uniform(key_b)
@@ -173,8 +173,11 @@ def periodic_initial_condition(key, n_modes=1):
 # %%
 # Time to generate training data!
 samples = []
+loop_key = jr.key(0)
 for sdx in range(500):
-    u0 = periodic_initial_condition(key=jr.PRNGKey(sdx))
+    loop_key, split_key = jr.split(loop_key)
+    # print(sdx, loop_key, split_key)
+    u0 = periodic_initial_condition(key=split_key)
     u = np.zeros((NT, NX))
     u[0, :] = u0
     u = solve_burgers_equation(u)
