@@ -3,11 +3,11 @@ import matplotlib.pyplot as plt
 
 def plot_singular_values_ad():
     csvfilenames = {
-            "8Q_2R": "singularvalues_ad_8Q_2R.csv",
-            "8Q_3R": "singularvalues_ad_8Q_3R.csv",
-            "8Q_4R": "singularvalues_ad_8Q_4R.csv",
-            "8Q_5R": "singularvalues_ad_8Q_5R.csv",
-            "8Q_6R": "singularvalues_ad_8Q_6R.csv",
+            "8Q, 2R": "singularvalues_ad_8Q_2R.csv",
+            "8Q, 3R": "singularvalues_ad_8Q_3R.csv",
+            "8Q, 4R": "singularvalues_ad_8Q_4R.csv",
+            "8Q, 5R": "singularvalues_ad_8Q_5R.csv",
+            "8Q, 6R": "singularvalues_ad_8Q_6R.csv",
         }
     csvfiles = dict.fromkeys(csvfilenames.keys())
     for trial, filename in csvfilenames.items():
@@ -29,12 +29,12 @@ def plot_singular_values_ad():
 
 def plot_singular_values_heat():
     csvfilenames = {
-            "11Q_2R": "singularvalues_heat_11Q_2R.csv",
-            "11Q_3R": "singularvalues_heat_11Q_3R.csv",
-            "11Q_4R": "singularvalues_heat_11Q_4R.csv",
-            "11Q_5R": "singularvalues_heat_11Q_5R.csv",
-            "11Q_6R": "singularvalues_heat_11Q_6R.csv",
-            "11Q_6R": "singularvalues_heat_11Q_7R.csv",
+            "11Q, 2R": "singularvalues_heat_11Q_2R.csv",
+            "11Q, 3R": "singularvalues_heat_11Q_3R.csv",
+            "11Q, 4R": "singularvalues_heat_11Q_4R.csv",
+            "11Q, 5R": "singularvalues_heat_11Q_5R.csv",
+            "11Q, 6R": "singularvalues_heat_11Q_6R.csv",
+            "11Q, 7R": "singularvalues_heat_11Q_7R.csv",
         }
     csvfiles = dict.fromkeys(csvfilenames.keys())
     for trial, filename in csvfilenames.items():
@@ -56,12 +56,12 @@ def plot_singular_values_heat():
 
 def plot_singular_values_dr():
     csvfilenames = {
-            "11Q_2R": "singularvalues_dr_11Q_2R.csv",
-            "11Q_3R": "singularvalues_dr_11Q_3R.csv",
-            "11Q_4R": "singularvalues_dr_11Q_4R.csv",
-            "11Q_5R": "singularvalues_dr_11Q_5R.csv",
-            "11Q_6R": "singularvalues_dr_11Q_6R.csv",
-            "11Q_6R": "singularvalues_dr_11Q_7R.csv",
+            "11Q, 2R": "singularvalues_dr_11Q_2R.csv",
+            "11Q, 3R": "singularvalues_dr_11Q_3R.csv",
+            "11Q, 4R": "singularvalues_dr_11Q_4R.csv",
+            "11Q, 5R": "singularvalues_dr_11Q_5R.csv",
+            "11Q, 6R": "singularvalues_dr_11Q_6R.csv",
+            "11Q, 7R": "singularvalues_dr_11Q_7R.csv",
         }
     csvfiles = dict.fromkeys(csvfilenames.keys())
     for trial, filename in csvfilenames.items():
@@ -83,10 +83,10 @@ def plot_singular_values_dr():
 
 def plot_singular_values_burgers():
     csvfilenames = {
-            "9Q_5R": "singularvalues_burgers_9.csv",
-            "11Q_6R": "singularvalues_burgers_11.csv",
-            "13Q_7R": "singularvalues_burgers_13.csv",
-            "15Q_8R": "singularvalues_burgers_15.csv",
+            "9Q, 5R": "singularvalues_burgers_9.csv",
+            "11Q, 6R": "singularvalues_burgers_11.csv",
+            "13Q, 7R": "singularvalues_burgers_13.csv",
+            "15Q, 8R": "singularvalues_burgers_15.csv",
         }
     csvfiles = dict.fromkeys(csvfilenames.keys())
     for trial, filename in csvfilenames.items():
@@ -107,28 +107,70 @@ def plot_singular_values_burgers():
 
 
 def make_big_plot(adcsvs, heatcsvs, drcsvs, burgerscsvs):
-    fig, axes = plt.subplots(2, 2, figsize=(9,7))
+    fig, axes = plt.subplots(2, 2, figsize=(9,9))
 
     for trial in adcsvs.keys():
         axes[0, 0].plot(adcsvs[trial], marker="o", label=trial)
     axes[0, 0].set_title("Anti-Derivative Operator", fontsize=9)
+    axes[0, 0].set_xlabel(r"$\kappa$")
+    axes[0, 0].set_ylabel(r"$\sigma_{\kappa}$")
     axes[0, 0].legend()
     for trial in heatcsvs.keys():
         axes[0, 1].plot(heatcsvs[trial], marker="o", label=trial)
     axes[0, 1].set_title("Diffusion Operator", fontsize=9)
+    axes[0, 1].set_xlabel(r"$\kappa$")
+    axes[0, 1].set_ylabel(r"$\sigma_{\kappa}$")
     axes[0, 1].legend()
     for trial in drcsvs.keys():
         axes[1, 0].plot(drcsvs[trial], marker="o", label=trial)
     axes[1, 0].set_title("Diffusion-Reaction Operator", fontsize=9)
+    axes[1, 0].set_xlabel(r"$\kappa$")
+    axes[1, 0].set_ylabel(r"$\sigma_{\kappa}$")
     axes[1, 0].legend()
     for trial in burgerscsvs.keys():
         axes[1, 1].plot(burgerscsvs[trial], marker="o", label=trial)
     axes[1, 1].set_title("Non-Linear Convection-Diffusion Operator", fontsize=9)
+    axes[1, 1].set_xlabel(r"$\kappa$")
+    axes[1, 1].set_ylabel(r"$\sigma_{\kappa}$")
     axes[1, 1].legend()
     
     fig.suptitle("Singular Values of Trunk Basis Functions")
     plt.tight_layout()
     plt.savefig("big_plot_singular_values.png")
+    plt.close()
+
+
+def make_big_plot_semilogy(adcsvs, heatcsvs, drcsvs, burgerscsvs):
+    fig, axes = plt.subplots(2, 2, figsize=(9,9))
+
+    for trial in adcsvs.keys():
+        axes[0, 0].semilogy(adcsvs[trial], marker="o", label=trial)
+    axes[0, 0].set_title("Anti-Derivative Operator", fontsize=9)
+    axes[0, 0].set_xlabel(r"$\kappa$")
+    axes[0, 0].set_ylabel(r"$\sigma_{\kappa}$")
+    axes[0, 0].legend()
+    for trial in heatcsvs.keys():
+        axes[0, 1].semilogy(heatcsvs[trial], marker="o", label=trial)
+    axes[0, 1].set_title("Diffusion Operator", fontsize=9)
+    axes[0, 1].set_xlabel(r"$\kappa$")
+    axes[0, 1].set_ylabel(r"$\sigma_{\kappa}$")
+    axes[0, 1].legend()
+    for trial in drcsvs.keys():
+        axes[1, 0].semilogy(drcsvs[trial], marker="o", label=trial)
+    axes[1, 0].set_title("Diffusion-Reaction Operator", fontsize=9)
+    axes[1, 0].set_xlabel(r"$\kappa$")
+    axes[1, 0].set_ylabel(r"$\sigma_{\kappa}$")
+    axes[1, 0].legend()
+    for trial in burgerscsvs.keys():
+        axes[1, 1].semilogy(burgerscsvs[trial], marker="o", label=trial)
+    axes[1, 1].set_title("Non-Linear Convection-Diffusion Operator", fontsize=9)
+    axes[1, 1].set_xlabel(r"$\kappa$")
+    axes[1, 1].set_ylabel(r"$\sigma_{\kappa}$")
+    axes[1, 1].legend()
+    
+    fig.suptitle("Singular Values of Trunk Basis Functions")
+    plt.tight_layout()
+    plt.savefig("big_plot_singular_values_semilogy.png")
     plt.close()
 
 
@@ -140,3 +182,9 @@ if __name__ == "__main__":
         plot_singular_values_burgers()
         )
 
+    make_big_plot_semilogy(
+        plot_singular_values_ad(),
+        plot_singular_values_heat(),
+        plot_singular_values_dr(),
+        plot_singular_values_burgers()
+        )
