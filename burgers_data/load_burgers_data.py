@@ -19,6 +19,7 @@ def load_burgers_data_deeponet(NMESH:str, DIFF_QUERY:bool=False):
     solution_trajs = jnp.load(solution_trajs_path)
 
     numtrajs, trajsteps, trajpoints = solution_trajs.shape
+    print(f"{numtrajs=}, {trajsteps=}, {trajpoints=}")
 
     minmaxscale = lambda x, min, max: (x - min) / (max - min)
 
@@ -35,8 +36,8 @@ def load_burgers_data_deeponet(NMESH:str, DIFF_QUERY:bool=False):
     dt = tmesh[1]
     jump = int(tstep / dt)
 
-    t_interests = [0, 0.5]
-    t_interests = [int(x/dt) for x in t_interests]
+    # t_interests = [0, 0.5]
+    # t_interests = [int(x/dt) for x in t_interests]
     CHOP = int(numtrajs * 0.6)
     branch_inputs_train = []
     branch_inputs_test = []
@@ -44,14 +45,16 @@ def load_burgers_data_deeponet(NMESH:str, DIFF_QUERY:bool=False):
     trunk_inputs_test = mesh.reshape(-1,1)
     outputs_train = []
     outputs_test = []
-    for t_interest in t_interests:
-        branch_inputs_train.append(scaled_solutions[:CHOP, t_interest])
-        #trunk_inputs_train = mesh.reshape(-1,1)
-        outputs_train.append(scaled_solutions[:CHOP, t_interest + jump])
 
-        branch_inputs_test.append(scaled_solutions[CHOP:, t_interest])
-        #trunk_inputs_test = mesh.reshape(-1,1)
-        outputs_test.append(scaled_solutions[CHOP:, t_interest + jump])
+    # for t_interest in t_interests:
+    branch_inputs_train.append(scaled_solutions[:CHOP, 0])
+    #trunk_inputs_train = mesh.reshape(-1,1)
+    outputs_train.append(scaled_solutions[:CHOP, jump])
+
+    branch_inputs_test.append(scaled_solutions[CHOP:, 0])
+    #trunk_inputs_test = mesh.reshape(-1,1)
+    outputs_test.append(scaled_solutions[CHOP:, jump])
+
     branch_inputs_train = jnp.vstack(branch_inputs_train)
     branch_inputs_test = jnp.vstack(branch_inputs_test)
     outputs_train = jnp.vstack(outputs_train)

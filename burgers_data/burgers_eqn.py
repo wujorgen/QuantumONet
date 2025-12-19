@@ -174,7 +174,7 @@ def periodic_initial_condition(key, n_modes=1):
 # Time to generate training data!
 samples = []
 loop_key = jr.key(0)
-for sdx in range(500):
+for sdx in range(1000):
     loop_key, split_key = jr.split(loop_key)
     # print(sdx, loop_key, split_key)
     u0 = periodic_initial_condition(key=split_key)

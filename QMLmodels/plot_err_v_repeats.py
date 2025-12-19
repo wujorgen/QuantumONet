@@ -86,6 +86,31 @@ def plot_err_vs_repeats_dr():
     plt.close()
 
 
+def plot_err_vs_repeats_cdr():
+    target_dirs = [
+        "QNNNET_CDR_11Q_3R_results",
+        "QNNNET_CDR_11Q_4R_results",
+        "QNNNET_CDR_11Q_5R_results",
+        "QNNNET_CDR_11Q_6R_results",
+        "QNNNET_CDR_11Q_7R_results",
+    ]
+    labels = [re.findall(r"[0-9]+Q_[0-9]R", x)[0] for x in target_dirs]
+    labels = [", ".join(x.split("_")) for x in labels]
+    losses = dict.fromkeys(labels)
+    for dir, label in zip(target_dirs, labels):
+        losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
+    plt.figure()
+    for label in losses.keys():
+        plt.semilogy(losses[label], label=label)
+    plt.legend()
+    plt.suptitle("Training Loss, (Linear) Convection-Diffusion-Reaction Operator")
+    plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=8)
+    plt.xlabel("Epoch")
+    plt.ylabel("Root Mean Square Error")
+    plt.savefig("loss_vs_repeats_cdr.png")
+    plt.close()
+
+
 def plot_err_vs_qubits_burgers():
     target_dirs = [
         "QNNNET_BURGERS_9_results",
@@ -115,5 +140,6 @@ if __name__ == "__main__":
     plot_err_vs_repeats_ad()
     plot_err_vs_repeats_heat()
     plot_err_vs_repeats_dr()
+    plot_err_vs_repeats_cdr()
     plot_err_vs_qubits_burgers()
     breakpoint()

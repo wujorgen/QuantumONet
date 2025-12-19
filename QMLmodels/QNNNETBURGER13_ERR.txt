@@ -1,3 +1,4 @@
+Matplotlib is building the font cache; this may take a moment.
 Traceback (most recent call last):
   File "/ihome/pgivi/jow243/code/qml4pde/QMLmodels/train_qnnnet_burgers.py", line 330, in <module>
     train_model()
