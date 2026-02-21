@@ -51,7 +51,7 @@ def plot_err_vs_depth_ad():
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.fill_between(range(all_losses_quantum.shape[-1]), max_loss_quantum, min_loss_quantum, color="cyan", alpha=0.25, label="QONet")
-    plt.legend()
+    plt.legend(loc="upper right")
     plt.suptitle("Training Loss, Anti-Derivative Operator (Classical DeepONet)")
     plt.title("Neural Network (N, D) has N grid points and D network depth", fontsize=8)
     plt.xlabel("Epoch")
@@ -102,7 +102,7 @@ def plot_err_vs_depth_heat():
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.fill_between(range(all_losses_quantum.shape[-1]), max_loss_quantum, min_loss_quantum, color="cyan", alpha=0.25, label="QONet")
-    plt.legend()
+    plt.legend(loc="upper right")
     plt.suptitle("Training Loss, Diffusion Operator (Classical DeepONet)")
     plt.title("Neural Network (N, D) has N grid points and D network depth", fontsize=8)
     plt.xlabel("Epoch")
@@ -153,7 +153,7 @@ def plot_err_vs_depth_dr():
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.fill_between(range(all_losses_quantum.shape[-1]), max_loss_quantum, min_loss_quantum, color="cyan", alpha=0.25, label="QONet")
-    plt.legend()
+    plt.legend(loc="upper right")
     plt.suptitle("Training Loss, Diffusion-Reaction Operator (Classical DeepONet)")
     plt.title("Neural Network (N, D) has N grid points and D network depth", fontsize=8)
     plt.xlabel("Epoch")
@@ -208,7 +208,7 @@ def plot_err_vs_depth_burgers():
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.fill_between(range(all_losses_quantum.shape[-1]), max_loss_quantum, min_loss_quantum, color="cyan", alpha=0.25, label="QONet")
-    plt.legend()
+    plt.legend(loc="upper right")
     plt.suptitle("Training Loss, Burgers' Equation Operator (Classical DeepONet)")
     plt.title("Neural Network (N, D) has N grid points and D network depth", fontsize=8)
     plt.savefig("loss_vs_depth_burger.png")
