@@ -153,7 +153,7 @@ def train_model():
     if not os.path.isdir(resultdir):
         os.mkdir(resultdir)
 
-    optimizer = optax.adam(1e-3)
+    optimizer = optax.adam(5e-3)
     # set optimizer state, eqx.is_array is also why the bias term is dim (1,)
     opt_state = optimizer.init(eqx.filter(operator, eqx.is_array))
 
@@ -174,7 +174,7 @@ def train_model():
         "bias": []
     }
 
-    for epoch in range(1000):
+    for epoch in range(1500):
         loss_history.append([])
         for key in grad_history.keys():
             grad_history[key].append([])

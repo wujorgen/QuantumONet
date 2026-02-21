@@ -24,7 +24,7 @@ from deeponet_dataloader import deeponet_dataloader
 #    NGRID = 11  # 9, 11, 13, 15
 NGRID = 11
 DEPTH = int(sys.argv[1])
-WIDTH = NGRID if len(sys.argv) <= 2 else int(sys.argv[2])
+# WIDTH = NGRID if len(sys.argv) <= 2 else int(sys.argv[2])
 
 class DeepONet1D(eqx.Module):
     branch_net: eqx.nn.MLP
@@ -139,21 +139,21 @@ def train_model():
 
     operator = DeepONet1D(
         in_size_branch=NGRID,
-        branch_width=WIDTH,
+        branch_width=NGRID,
         branch_depth=DEPTH,
-        trunk_width=WIDTH,
+        trunk_width=NGRID,
         trunk_depth=DEPTH,
-        interact_size=WIDTH,
+        interact_size=NGRID,
         activation=jax.nn.relu,
         key=jr.PRNGKey(0)
     )
 
-    resultdir = f"HEAT_{NGRID}_{DEPTH}_{WIDTH}_results"
+    resultdir = f"HEAT_{NGRID}_{DEPTH}_results"
     paramfile = f"{resultdir}/params.json"
     if not os.path.isdir(resultdir):
         os.mkdir(resultdir)
 
-    optimizer = optax.adam(1e-3)
+    optimizer = optax.adam(5e-3)
     # set optimizer state, eqx.is_array is also why the bias term is dim (1,)
     opt_state = optimizer.init(eqx.filter(operator, eqx.is_array))
 
@@ -174,7 +174,7 @@ def train_model():
         "bias": []
     }
 
-    for epoch in range(1500):
+    for epoch in range(2000):
         loss_history.append([])
         for key in grad_history.keys():
             grad_history[key].append([])

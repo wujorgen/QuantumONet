@@ -11,10 +11,12 @@ def read_loss_history(fpath:str="loss_history.txt"):
 
 def plot_err_vs_depth_ad():
     target_dirs = [
-        "AD_8_1_results",
+        # "AD_8_1_results",
         "AD_8_2_results",
         "AD_8_3_results",
         "AD_8_4_results",
+        "AD_8_5_results",
+        "AD_8_6_results",
     ]
     labels = [re.findall(r"[0-9]+_[0-9]", x)[0] for x in target_dirs]
     labels = [", ".join(x.split("_")) for x in labels]
@@ -25,24 +27,76 @@ def plot_err_vs_depth_ad():
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.legend()
-    plt.suptitle("Training Loss, Anti-Derivative Operator (Neural Networks)")
-    plt.title("Neural Network comparison, where N, D is N grid points and D network depth", fontsize=8)
+    plt.suptitle("Training Loss, Anti-Derivative Operator (Classical DeepONet)")
+    plt.title("Neural Network (N, D) has N grid points and D network depth", fontsize=8)
     plt.xlabel("Epoch")
     plt.ylabel("Root Mean Square Error")
     plt.savefig("loss_vs_depth_ad.png")
     plt.close()
 
 
+def plot_err_vs_depth_ad_cvq():
+    target_dirs = [
+        # "AD_8_1_results",
+        "AD_8_2_results",
+        "AD_8_3_results",
+        "AD_8_4_results",
+        "AD_8_5_results",
+        "AD_8_6_results",
+    ]
+
+    target_dirs_quantum = [
+        "../QMLmodels/QNNNET_AD_8Q_2R_results",
+        "../QMLmodels/QNNNET_AD_8Q_3R_results",
+        "../QMLmodels/QNNNET_AD_8Q_4R_results",
+        "../QMLmodels/QNNNET_AD_8Q_5R_results",
+        "../QMLmodels/QNNNET_AD_8Q_6R_results",
+    ]
+
+    labels = [re.findall(r"[0-9]+_[0-9]", x)[0] for x in target_dirs]
+    labels = [", ".join(x.split("_")) for x in labels]
+    losses = dict.fromkeys(labels)
+    for dir, label in zip(target_dirs, labels):
+        losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
+
+    labels_quantum = [re.findall(r"[0-9]+Q_[0-9]R", x)[0] for x in target_dirs_quantum]
+    labels_quantum = [", ".join(x.split("_")) for x in labels_quantum]
+    losses_quantum = dict.fromkeys(labels_quantum)
+    for dir, label in zip(target_dirs_quantum, labels_quantum):
+        losses_quantum[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
+    all_losses_quantum = 0
+    for label in losses_quantum.keys():
+        if isinstance(all_losses_quantum, int):
+            all_losses_quantum = losses_quantum[label]
+        else:
+            all_losses_quantum = np.vstack((all_losses_quantum, losses_quantum[label]))
+    max_loss_quantum = all_losses_quantum.max(axis=0)
+    min_loss_quantum = all_losses_quantum.min(axis=0)
+
+    plt.figure(figsize=(6,4))
+    for label in losses.keys():
+        plt.semilogy(losses[label], label=label)
+    plt.fill_between(range(all_losses_quantum.shape[-1]), max_loss_quantum, min_loss_quantum, color="pink", alpha=0.5, label="QONet")
+    plt.legend()
+    plt.suptitle("Training Loss, Anti-Derivative Operator (Classical DeepONet)")
+    plt.title("Neural Network (N, D) has N grid points and D network depth", fontsize=8)
+    plt.xlabel("Epoch")
+    plt.ylabel("Root Mean Square Error")
+    plt.savefig("loss_vs_depth_ad_cvq.png")
+    plt.close()
+
+
 def plot_err_vs_depth_heat():
     target_dirs = [
-        "HEAT_11_1_11_results",
-        "HEAT_11_2_11_results",
-        "HEAT_11_2_30_results",
-        "HEAT_11_3_11_results",
-        "HEAT_11_3_30_results",
-        "HEAT_11_4_11_results",
+        "HEAT_11_1_results",
+        "HEAT_11_2_results",
+        "HEAT_11_3_results",
+        "HEAT_11_4_results",
+        "HEAT_11_5_results",
+        "HEAT_11_6_results",
+        "HEAT_11_7_results",
     ]
-    labels = [re.findall(r"[0-9]+_[0-9]_[0-9]+", x)[0] for x in target_dirs]
+    labels = [re.findall(r"[0-9]+_[0-9]", x)[0] for x in target_dirs]
     labels = [", ".join(x.split("_")) for x in labels]
     losses = dict.fromkeys(labels)
     for dir, label in zip(target_dirs, labels):
@@ -52,10 +106,61 @@ def plot_err_vs_depth_heat():
         plt.semilogy(losses[label], label=label)
     plt.legend()
     plt.suptitle("Training Loss, Diffusion Operator (Neural Networks)")
-    plt.title("Neural Network comparison, where N, D, W = N grid points, D network depth, W network width", fontsize=8)
+    plt.title("Neural Network (N, D) has N grid points and D network depth", fontsize=8)
     plt.xlabel("Epoch")
     plt.ylabel("Root Mean Square Error")
     plt.savefig("loss_vs_depth_heat.png")
+    plt.close()
+
+
+def plot_err_vs_depth_heat_cvq():
+    target_dirs = [
+        "HEAT_11_2_results",
+        "HEAT_11_3_results",
+        "HEAT_11_4_results",
+        "HEAT_11_5_results",
+        "HEAT_11_6_results",
+        "HEAT_11_7_results",
+    ]
+    target_dirs_quantum = [
+        #"../QMLmodels/QNNNET_HEAT_11Q_2R_results",
+        "../QMLmodels/QNNNET_HEAT_11Q_3R_results",
+        "../QMLmodels/QNNNET_HEAT_11Q_4R_results",
+        "../QMLmodels/QNNNET_HEAT_11Q_5R_results",
+        "../QMLmodels/QNNNET_HEAT_11Q_6R_results",
+        "../QMLmodels/QNNNET_HEAT_11Q_7R_results",
+    ]
+
+    labels = [re.findall(r"[0-9]+_[0-9]", x)[0] for x in target_dirs]
+    labels = [", ".join(x.split("_")) for x in labels]
+    losses = dict.fromkeys(labels)
+    for dir, label in zip(target_dirs, labels):
+        losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
+
+    labels_quantum = [re.findall(r"[0-9]+Q_[0-9]R", x)[0] for x in target_dirs_quantum]
+    labels_quantum = [", ".join(x.split("_")) for x in labels_quantum]
+    losses_quantum = dict.fromkeys(labels_quantum)
+    for dir, label in zip(target_dirs_quantum, labels_quantum):
+        losses_quantum[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
+    all_losses_quantum = 0
+    for label in losses_quantum.keys():
+        if isinstance(all_losses_quantum, int):
+            all_losses_quantum = losses_quantum[label]
+        else:
+            all_losses_quantum = np.vstack((all_losses_quantum, losses_quantum[label]))
+    max_loss_quantum = all_losses_quantum.max(axis=0)
+    min_loss_quantum = all_losses_quantum.min(axis=0)
+
+    plt.figure(figsize=(6,4))
+    for label in losses.keys():
+        plt.semilogy(losses[label], label=label)
+    plt.fill_between(range(all_losses_quantum.shape[-1]), max_loss_quantum, min_loss_quantum, color="pink", alpha=0.5, label="QONet")
+    plt.legend()
+    plt.suptitle("Training Loss, Diffusion Operator (Neural Networks)")
+    plt.title("Neural Network (N, D) has N grid points and D network depth", fontsize=8)
+    plt.xlabel("Epoch")
+    plt.ylabel("Root Mean Square Error")
+    plt.savefig("loss_vs_depth_heat_cvq.png")
     plt.close()
 
 
@@ -108,6 +213,8 @@ def plot_err_vs_qubits_burgers():
 if __name__ == "__main__":
     #tmp = read_loss_history("QNNNET_HEAT_11_results/loss_history.txt")
     plot_err_vs_depth_ad()
+    plot_err_vs_depth_ad_cvq()
     plot_err_vs_depth_heat()
+    plot_err_vs_depth_heat_cvq()
     #plot_err_vs_qubits_burgers()
     breakpoint()
