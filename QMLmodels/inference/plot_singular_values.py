@@ -107,32 +107,32 @@ def plot_singular_values_burgers():
 
 
 def make_big_plot(adcsvs, heatcsvs, drcsvs, burgerscsvs):
-    fig, axes = plt.subplots(2, 2, figsize=(9,9))
+    fig, axes = plt.subplots(2, 2, figsize=(7,7))
 
     for trial in adcsvs.keys():
-        axes[0, 0].plot(adcsvs[trial], marker="o", label=trial)
+        axes[0, 0].plot(adcsvs[trial], marker="o", markersize=3, label=trial)
     axes[0, 0].set_title("Anti-Derivative Operator", fontsize=9)
-    axes[0, 0].set_xlabel(r"$\kappa$")
+    #axes[0, 0].set_xlabel(r"$\kappa$")
     axes[0, 0].set_ylabel(r"$\sigma_{\kappa}$")
-    axes[0, 0].legend()
+    axes[0, 0].legend(fontsize=7)
     for trial in heatcsvs.keys():
-        axes[0, 1].plot(heatcsvs[trial], marker="o", label=trial)
+        axes[0, 1].plot(heatcsvs[trial], marker="o", markersize=3, label=trial)
     axes[0, 1].set_title("Diffusion Operator", fontsize=9)
-    axes[0, 1].set_xlabel(r"$\kappa$")
-    axes[0, 1].set_ylabel(r"$\sigma_{\kappa}$")
-    axes[0, 1].legend()
+    #axes[0, 1].set_xlabel(r"$\kappa$")
+    #axes[0, 1].set_ylabel(r"$\sigma_{\kappa}$")
+    axes[0, 1].legend(fontsize=7)
     for trial in drcsvs.keys():
-        axes[1, 0].plot(drcsvs[trial], marker="o", label=trial)
+        axes[1, 0].plot(drcsvs[trial], marker="o", markersize=3, label=trial)
     axes[1, 0].set_title("Diffusion-Reaction Operator", fontsize=9)
     axes[1, 0].set_xlabel(r"$\kappa$")
     axes[1, 0].set_ylabel(r"$\sigma_{\kappa}$")
-    axes[1, 0].legend()
+    axes[1, 0].legend(fontsize=7)
     for trial in burgerscsvs.keys():
-        axes[1, 1].plot(burgerscsvs[trial], marker="o", label=trial)
+        axes[1, 1].plot(burgerscsvs[trial], marker="o", markersize=3, label=trial)
     axes[1, 1].set_title("Non-Linear Convection-Diffusion Operator", fontsize=9)
     axes[1, 1].set_xlabel(r"$\kappa$")
-    axes[1, 1].set_ylabel(r"$\sigma_{\kappa}$")
-    axes[1, 1].legend()
+    #axes[1, 1].set_ylabel(r"$\sigma_{\kappa}$")
+    axes[1, 1].legend(fontsize=7)
     
     fig.suptitle("Singular Values of Trunk Basis Functions")
     plt.tight_layout()
@@ -141,32 +141,32 @@ def make_big_plot(adcsvs, heatcsvs, drcsvs, burgerscsvs):
 
 
 def make_big_plot_semilogy(adcsvs, heatcsvs, drcsvs, burgerscsvs):
-    fig, axes = plt.subplots(2, 2, figsize=(9,9))
+    fig, axes = plt.subplots(2, 2, figsize=(7,7))
 
     for trial in adcsvs.keys():
-        axes[0, 0].semilogy(adcsvs[trial], marker="o", label=trial)
+        axes[0, 0].semilogy(adcsvs[trial], marker="o", markersize=3, label=trial)
     axes[0, 0].set_title("Anti-Derivative Operator", fontsize=9)
-    axes[0, 0].set_xlabel(r"$\kappa$")
+    #axes[0, 0].set_xlabel(r"$\kappa$")
     axes[0, 0].set_ylabel(r"$\sigma_{\kappa}$")
-    axes[0, 0].legend()
+    axes[0, 0].legend(fontsize=7)
     for trial in heatcsvs.keys():
-        axes[0, 1].semilogy(heatcsvs[trial], marker="o", label=trial)
+        axes[0, 1].semilogy(heatcsvs[trial], marker="o", markersize=3, label=trial)
     axes[0, 1].set_title("Diffusion Operator", fontsize=9)
-    axes[0, 1].set_xlabel(r"$\kappa$")
-    axes[0, 1].set_ylabel(r"$\sigma_{\kappa}$")
-    axes[0, 1].legend()
+    #axes[0, 1].set_xlabel(r"$\kappa$")
+    #axes[0, 1].set_ylabel(r"$\sigma_{\kappa}$")
+    axes[0, 1].legend(fontsize=7)
     for trial in drcsvs.keys():
-        axes[1, 0].semilogy(drcsvs[trial], marker="o", label=trial)
+        axes[1, 0].semilogy(drcsvs[trial], marker="o", markersize=3, label=trial)
     axes[1, 0].set_title("Diffusion-Reaction Operator", fontsize=9)
     axes[1, 0].set_xlabel(r"$\kappa$")
     axes[1, 0].set_ylabel(r"$\sigma_{\kappa}$")
-    axes[1, 0].legend()
+    axes[1, 0].legend(fontsize=7)
     for trial in burgerscsvs.keys():
-        axes[1, 1].semilogy(burgerscsvs[trial], marker="o", label=trial)
+        axes[1, 1].semilogy(burgerscsvs[trial], marker="o", markersize=3, label=trial)
     axes[1, 1].set_title("Non-Linear Convection-Diffusion Operator", fontsize=9)
-    axes[1, 1].set_xlabel(r"$\kappa$")
+    #axes[1, 1].set_xlabel(r"$\kappa$")
     axes[1, 1].set_ylabel(r"$\sigma_{\kappa}$")
-    axes[1, 1].legend()
+    axes[1, 1].legend(fontsize=7)
     
     fig.suptitle("Singular Values of Trunk Basis Functions")
     plt.tight_layout()
