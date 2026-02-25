@@ -216,10 +216,10 @@ def plot_err_vs_depth_burgers():
 
 
 def plot_panel():
-    fig, axes = plt.subplots(2,2,figsize=(7,7))
+    fig, axes = plt.subplots(2,2,figsize=(8,8))
     fig.suptitle("Classical DeepONet vs QONet")
     fig.text(0.5, 0.96, "Neural Network (N, D) has N grid points and D network depth",
-         ha='center', va='top', fontsize=7)
+         ha='center', va='top', fontsize=8)
 
     # Anti-Derivative
     target_dirs = [
@@ -262,7 +262,7 @@ def plot_panel():
     for label in losses.keys():
         axes[0,0].semilogy(losses[label], label=label)
     axes[0,0].fill_between(range(all_losses_quantum.shape[-1]), max_loss_quantum, min_loss_quantum, color="cyan", alpha=0.25, label="QONet")
-    axes[0,0].legend(loc="upper right", fontsize=7)
+    axes[0,0].legend(loc="upper right", fontsize=8)
     axes[0,0].set_title("Anti-Derivative", fontsize=9)
     #axes[0,0].set_xlabel("Epoch", fontsize=9)
     axes[0,0].set_ylabel("Root Mean Square Error", fontsize=9)
@@ -308,7 +308,7 @@ def plot_panel():
     for label in losses.keys():
         axes[0,1].semilogy(losses[label], label=label)
     axes[0,1].fill_between(range(all_losses_quantum.shape[-1]), max_loss_quantum, min_loss_quantum, color="cyan", alpha=0.25, label="QONet")
-    axes[0,1].legend(loc="upper right", fontsize=7)
+    axes[0,1].legend(loc="upper right", fontsize=8)
     axes[0,1].set_title("Diffusion", fontsize=9)
     #axes[0,1].set_xlabel("Epoch", fontsize=9)
     #axes[0,1].set_ylabel("Root Mean Square Error", fontsize=9)
@@ -354,7 +354,7 @@ def plot_panel():
     for label in losses.keys():
         axes[1,0].semilogy(losses[label], label=label)
     axes[1,0].fill_between(range(all_losses_quantum.shape[-1]), max_loss_quantum, min_loss_quantum, color="cyan", alpha=0.25, label="QONet")
-    axes[1,0].legend(loc="upper right", fontsize=7)
+    axes[1,0].legend(loc="upper right", fontsize=8)
     axes[1,0].set_title("Diffusion-Reaction", fontsize=9)
     axes[1,0].set_xlabel("Epoch", fontsize=9)
     axes[1,0].set_ylabel("Root Mean Square Error", fontsize=9)
@@ -404,7 +404,7 @@ def plot_panel():
     for label in losses.keys():
         axes[1,1].semilogy(losses[label], label=label)
     axes[1,1].fill_between(range(all_losses_quantum.shape[-1]), max_loss_quantum, min_loss_quantum, color="cyan", alpha=0.25, label="QONet")
-    axes[1,1].legend(loc="upper right", fontsize=7)
+    axes[1,1].legend(loc="upper right", fontsize=8)
     axes[1,1].set_title("Burgers' Equation", fontsize=9)
     axes[1,1].set_xlabel("Epoch", fontsize=9)
     #axes[1,1].set_ylabel("Root Mean Square Error", fontsize=9)
