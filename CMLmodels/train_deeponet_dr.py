@@ -163,7 +163,7 @@ def train_model():
     if not os.path.isdir(resultdir):
         os.mkdir(resultdir)
 
-    optimizer = optax.adam(1e-2)
+    optimizer = optax.adam(5e-3)
     # set optimizer state, eqx.is_array is also why the bias term is dim (1,)
     opt_state = optimizer.init(eqx.filter(operator, eqx.is_array))
 
