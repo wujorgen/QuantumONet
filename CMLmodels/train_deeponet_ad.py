@@ -140,9 +140,9 @@ def train_model():
     operator = DeepONet1D(
         in_size_branch=NGRID,
         branch_width=NGRID,
-        branch_depth=DEPTH,
+        branch_depth=DEPTH-1,
         trunk_width=NGRID,
-        trunk_depth=DEPTH,
+        trunk_depth=DEPTH-1,
         interact_size=NGRID,
         activation=jax.nn.relu,
         key=jr.PRNGKey(0)

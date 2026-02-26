@@ -1,7 +1,6 @@
 #!/bin/bash
 
 echo "Anti-Derivative..."
-python train_deeponet_ad.py 1 > ad8d1.txt
 python train_deeponet_ad.py 2 > ad8d2.txt
 python train_deeponet_ad.py 3 > ad8d3.txt
 python train_deeponet_ad.py 4 > ad8d4.txt
@@ -9,7 +8,6 @@ python train_deeponet_ad.py 5 > ad8d5.txt
 python train_deeponet_ad.py 6 > ad8d6.txt
 
 echo "Heat Eqn..."
-python train_deeponet_heat.py 1 > heat11d1.txt
 python train_deeponet_heat.py 2 > heat11d2.txt
 python train_deeponet_heat.py 3 > heat11d3.txt
 python train_deeponet_heat.py 4 > heat11d4.txt
@@ -18,7 +16,6 @@ python train_deeponet_heat.py 6 > heat11d6.txt
 python train_deeponet_heat.py 7 > heat11d7.txt
 
 echo "Diffusion Reaction..."
-python train_deeponet_dr.py 1 > dr11d1.txt
 python train_deeponet_dr.py 2 > dr11d2.txt
 python train_deeponet_dr.py 3 > dr11d3.txt
 python train_deeponet_dr.py 4 > dr11d4.txt
