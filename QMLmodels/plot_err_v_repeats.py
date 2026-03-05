@@ -22,14 +22,15 @@ def plot_err_vs_repeats_ad():
     losses = dict.fromkeys(labels)
     for dir, label in zip(target_dirs, labels):
         losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
-    plt.figure()
+    plt.figure(figsize=(5,4), dpi=800)
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.legend()
     plt.suptitle("Training Loss, Anti-Derivative Operator")
-    plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=8)
+    plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=7)
     plt.xlabel("Epoch")
     plt.ylabel("Root Mean Square Error")
+    plt.tight_layout()
     plt.savefig("loss_vs_repeats_ad.png")
     plt.close()
 
@@ -48,14 +49,15 @@ def plot_err_vs_repeats_heat():
     losses = dict.fromkeys(labels)
     for dir, label in zip(target_dirs, labels):
         losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
-    plt.figure()
+    plt.figure(figsize=(5,4), dpi=800)
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.legend()
     plt.suptitle("Training Loss, Diffusion Operator")
-    plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=8)
+    plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=7)
     plt.xlabel("Epoch")
     plt.ylabel("Root Mean Square Error")
+    plt.tight_layout()
     plt.savefig("loss_vs_repeats_heat.png")
     plt.close()
 
@@ -74,14 +76,15 @@ def plot_err_vs_repeats_dr():
     losses = dict.fromkeys(labels)
     for dir, label in zip(target_dirs, labels):
         losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
-    plt.figure()
+    plt.figure(figsize=(5,4), dpi=800)
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.legend()
     plt.suptitle("Training Loss, Diffusion-Reaction Operator")
-    plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=8)
+    plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=7)
     plt.xlabel("Epoch")
     plt.ylabel("Root Mean Square Error")
+    plt.tight_layout()
     plt.savefig("loss_vs_repeats_dr.png")
     plt.close()
 
@@ -99,14 +102,15 @@ def plot_err_vs_repeats_cdr():
     losses = dict.fromkeys(labels)
     for dir, label in zip(target_dirs, labels):
         losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
-    plt.figure()
+    plt.figure(figsize=(5,4), dpi=800)
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.legend()
     plt.suptitle("Training Loss, (Linear) Convection-Diffusion-Reaction Operator")
-    plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=8)
+    plt.title("Q is number of qubits, R is number of trainable blocks", fontsize=7)
     plt.xlabel("Epoch")
     plt.ylabel("Root Mean Square Error")
+    plt.tight_layout()
     plt.savefig("loss_vs_repeats_cdr.png")
     plt.close()
 
@@ -123,14 +127,16 @@ def plot_err_vs_qubits_burgers():
     losses = dict.fromkeys(labels)
     for dir, label in zip(target_dirs, labels):
         losses[label] = read_loss_history(os.path.join(dir, "loss_history.txt"))
-    plt.figure()
+    plt.figure(figsize=(5,4), dpi=800)
     for label in losses.keys():
         plt.semilogy(losses[label], label=label)
     plt.legend()
-    plt.suptitle("Training Loss, Non-Linear Convection-Diffusion Operator")
-    plt.title("Each circuit with Q qubits has Q//2+1 trainable blocks", fontsize=8)
+    plt.suptitle("Training Loss, Burgers' Operator")
+    # plt.suptitle("Training Loss, Non-Linear Convection-Diffusion Operator")
+    plt.title("Circuits have Q qubits and Q//2+1 trainable blocks", fontsize=7)
     plt.xlabel("Epoch")
     plt.ylabel("Root Mean Square Error")
+    plt.tight_layout()
     plt.savefig("loss_vs_qubits_burger.png")
     plt.close()
 

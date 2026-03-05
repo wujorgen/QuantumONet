@@ -3,11 +3,11 @@ import matplotlib.pyplot as plt
 
 def plot_singular_values_ad():
     csvfilenames = {
-            "8Q, 2R": "singularvalues_ad_8Q_2R.csv",
-            "8Q, 3R": "singularvalues_ad_8Q_3R.csv",
-            "8Q, 4R": "singularvalues_ad_8Q_4R.csv",
-            "8Q, 5R": "singularvalues_ad_8Q_5R.csv",
-            "8Q, 6R": "singularvalues_ad_8Q_6R.csv",
+            "8Q, 2R": "singular_value_plots/singularvalues_ad_8Q_2R.csv",
+            "8Q, 3R": "singular_value_plots/singularvalues_ad_8Q_3R.csv",
+            "8Q, 4R": "singular_value_plots/singularvalues_ad_8Q_4R.csv",
+            "8Q, 5R": "singular_value_plots/singularvalues_ad_8Q_5R.csv",
+            "8Q, 6R": "singular_value_plots/singularvalues_ad_8Q_6R.csv",
         }
     csvfiles = dict.fromkeys(csvfilenames.keys())
     for trial, filename in csvfilenames.items():
@@ -21,7 +21,7 @@ def plot_singular_values_ad():
     plt.title("Singular Values of Trunk Basis Functions, Anti-Derivative Operator")
     plt.xlabel("Singular Value")
     plt.ylabel("Value")
-    plt.savefig("singularvalues_ad.png")
+    plt.savefig("singular_value_plots/singularvalues_ad.png")
     plt.close()
 
     return csvfiles
@@ -29,12 +29,12 @@ def plot_singular_values_ad():
 
 def plot_singular_values_heat():
     csvfilenames = {
-            "11Q, 2R": "singularvalues_heat_11Q_2R.csv",
-            "11Q, 3R": "singularvalues_heat_11Q_3R.csv",
-            "11Q, 4R": "singularvalues_heat_11Q_4R.csv",
-            "11Q, 5R": "singularvalues_heat_11Q_5R.csv",
-            "11Q, 6R": "singularvalues_heat_11Q_6R.csv",
-            "11Q, 7R": "singularvalues_heat_11Q_7R.csv",
+            "11Q, 2R": "singular_value_plots/singularvalues_heat_11Q_2R.csv",
+            "11Q, 3R": "singular_value_plots/singularvalues_heat_11Q_3R.csv",
+            "11Q, 4R": "singular_value_plots/singularvalues_heat_11Q_4R.csv",
+            "11Q, 5R": "singular_value_plots/singularvalues_heat_11Q_5R.csv",
+            "11Q, 6R": "singular_value_plots/singularvalues_heat_11Q_6R.csv",
+            "11Q, 7R": "singular_value_plots/singularvalues_heat_11Q_7R.csv",
         }
     csvfiles = dict.fromkeys(csvfilenames.keys())
     for trial, filename in csvfilenames.items():
@@ -48,7 +48,7 @@ def plot_singular_values_heat():
     plt.title("Singular Values of Trunk Basis Functions, Diffusion Operator")
     plt.xlabel("Singular Value")
     plt.ylabel("Value")
-    plt.savefig("singularvalues_heat.png")
+    plt.savefig("singular_value_plots/singularvalues_heat.png")
     plt.close()
 
     return csvfiles
@@ -56,12 +56,12 @@ def plot_singular_values_heat():
 
 def plot_singular_values_dr():
     csvfilenames = {
-            "11Q, 2R": "singularvalues_dr_11Q_2R.csv",
-            "11Q, 3R": "singularvalues_dr_11Q_3R.csv",
-            "11Q, 4R": "singularvalues_dr_11Q_4R.csv",
-            "11Q, 5R": "singularvalues_dr_11Q_5R.csv",
-            "11Q, 6R": "singularvalues_dr_11Q_6R.csv",
-            "11Q, 7R": "singularvalues_dr_11Q_7R.csv",
+            "11Q, 2R": "singular_value_plots/singularvalues_dr_11Q_2R.csv",
+            "11Q, 3R": "singular_value_plots/singularvalues_dr_11Q_3R.csv",
+            "11Q, 4R": "singular_value_plots/singularvalues_dr_11Q_4R.csv",
+            "11Q, 5R": "singular_value_plots/singularvalues_dr_11Q_5R.csv",
+            "11Q, 6R": "singular_value_plots/singularvalues_dr_11Q_6R.csv",
+            "11Q, 7R": "singular_value_plots/singularvalues_dr_11Q_7R.csv",
         }
     csvfiles = dict.fromkeys(csvfilenames.keys())
     for trial, filename in csvfilenames.items():
@@ -75,7 +75,7 @@ def plot_singular_values_dr():
     plt.title("Singular Values of Trunk Basis Functions, Diffusion-Reaction Operator")
     plt.xlabel("Singular Value")
     plt.ylabel("Value")
-    plt.savefig("singularvalues_dr.png")
+    plt.savefig("singular_value_plots/singularvalues_dr.png")
     plt.close()
 
     return csvfiles
@@ -83,10 +83,10 @@ def plot_singular_values_dr():
 
 def plot_singular_values_burgers():
     csvfilenames = {
-            "9Q, 5R": "singularvalues_burgers_9.csv",
-            "11Q, 6R": "singularvalues_burgers_11.csv",
-            "13Q, 7R": "singularvalues_burgers_13.csv",
-            "15Q, 8R": "singularvalues_burgers_15.csv",
+            "9Q, 5R": "singular_value_plots/singularvalues_burgers_9.csv",
+            "11Q, 6R": "singular_value_plots/singularvalues_burgers_11.csv",
+            "13Q, 7R": "singular_value_plots/singularvalues_burgers_13.csv",
+            "15Q, 8R": "singular_value_plots/singularvalues_burgers_15.csv",
         }
     csvfiles = dict.fromkeys(csvfilenames.keys())
     for trial, filename in csvfilenames.items():
@@ -100,7 +100,7 @@ def plot_singular_values_burgers():
     plt.title("Singular Values of Trunk Basis Functions, Non-Linear Convection-Diffusion Operator")
     plt.xlabel("Singular Value")
     plt.ylabel("Value")
-    plt.savefig("singularvalues_burgers.png")
+    plt.savefig("singular_value_plots/singularvalues_burgers.png")
     plt.close()
 
     return csvfiles
@@ -136,7 +136,7 @@ def make_big_plot(adcsvs, heatcsvs, drcsvs, burgerscsvs):
     
     fig.suptitle("Singular Values of Trunk Basis Functions")
     plt.tight_layout()
-    plt.savefig("big_plot_singular_values.png")
+    plt.savefig("singular_value_plots/big_plot_singular_values.png")
     plt.close()
 
 
@@ -170,7 +170,7 @@ def make_big_plot_semilogy(adcsvs, heatcsvs, drcsvs, burgerscsvs):
     
     fig.suptitle("Singular Values of Trunk Basis Functions")
     plt.tight_layout()
-    plt.savefig("big_plot_singular_values_semilogy.png")
+    plt.savefig("singular_value_plots/big_plot_singular_values_semilogy.png")
     plt.close()
 
 

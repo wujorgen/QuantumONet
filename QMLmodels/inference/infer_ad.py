@@ -110,7 +110,7 @@ plt.suptitle("Trunk Basis Functions, Anti-Derivative Operator")
 plt.title(f"{NQUBITS} qubits, {NREPEATS} trainable blocks", fontsize=8)
 plt.xlabel("x")
 plt.ylabel("y")
-plt.savefig(f"trunkbasis_ad_{NQUBITS}Q_{NREPEATS}R.png")
+plt.savefig(f"basis_plots/trunkbasis_ad_{NQUBITS}Q_{NREPEATS}R.png")
 plt.close()
 
 # perform SVD of learned basis functions to check singular values -> store to csv for plotting
@@ -118,10 +118,54 @@ plt.close()
 # maybe explained variance would be more relevant, but singular values should tell the story enough
 U, S, Vh = jnp.linalg.svd(trunkbasis)
 
-with open(f"singularvalues_ad_{NQUBITS}Q_{NREPEATS}R.csv", "w") as f:
+with open(f"singular_value_plots/singularvalues_ad_{NQUBITS}Q_{NREPEATS}R.csv", "w") as f:
     for value in S:
         f.write(f"{value},")
 
 
+# PLOT TRAINING LOSSES AND TEST PREDICTIONS
+
+resultdir = "result_infer_ad"
+if not os.path.isdir(resultdir):
+    os.mkdir(resultdir)
+subdir = f"ad_{NQUBITS}Q_{NREPEATS}R"
+if not os.path.isdir(f"{resultdir}/{subdir}"):
+    os.mkdir(f"{resultdir}/{subdir}")
+
+predictions_test = jax.vmap(
+    jax.vmap(
+        QONet, in_axes=(None, None, 0)
+        ), 
+    in_axes=(None, 0, None)
+)(params, branch_inputs_test, trunk_inputs_query)  
+
+def viz(point):
+    plt.figure(figsize=(5,4), dpi=800)
+    plt.plot(trunk_inputs_branch[:,0], branch_inputs_test[point, :], marker="o", markersize=3, label="INPUT")
+    plt.plot(trunk_inputs_query[:,0], outputs_test[point, :], marker="+", markersize=3, label="TARGET")
+    plt.plot(trunk_inputs_query[:,0], predictions_test[point, :], marker="+", markersize=3, label="PREDICTION")
+    rmse = jnp.sqrt(jnp.mean((outputs_test[point, :] - predictions_test[point, :])**2))
+    plt.title(f"Test Datapoint {point}, RMSE {rmse:.4f}")
+    plt.legend()
+    plt.grid()
+    plt.xlabel("x")
+    plt.ylabel("y")
+    plt.tight_layout()
+    plt.savefig(f"{resultdir}/{subdir}/test_{point}.png")
+    plt.close()
+
+viz(13)
+viz(32)
+viz(42)
+viz(67)
+viz(99)
+viz(117)
+viz(197)
+viz(222)
+viz(333)
+viz(444)
+viz(555)
+viz(666)
+viz(777)
 
 # breakpoint()
