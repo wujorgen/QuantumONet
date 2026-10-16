@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 
 def plot_singular_values_ad():
     csvfilenames = {
-            "8Q, 2R": "singular_value_plots/singularvalues_ad_8Q_2R.csv",
+            # "8Q, 2R": "singular_value_plots/singularvalues_ad_8Q_2R.csv",
             "8Q, 3R": "singular_value_plots/singularvalues_ad_8Q_3R.csv",
             "8Q, 4R": "singular_value_plots/singularvalues_ad_8Q_4R.csv",
             "8Q, 5R": "singular_value_plots/singularvalues_ad_8Q_5R.csv",
@@ -29,8 +29,8 @@ def plot_singular_values_ad():
 
 def plot_singular_values_heat():
     csvfilenames = {
-            "11Q, 2R": "singular_value_plots/singularvalues_heat_11Q_2R.csv",
-            "11Q, 3R": "singular_value_plots/singularvalues_heat_11Q_3R.csv",
+            # "11Q, 2R": "singular_value_plots/singularvalues_heat_11Q_2R.csv",
+            # "11Q, 3R": "singular_value_plots/singularvalues_heat_11Q_3R.csv",
             "11Q, 4R": "singular_value_plots/singularvalues_heat_11Q_4R.csv",
             "11Q, 5R": "singular_value_plots/singularvalues_heat_11Q_5R.csv",
             "11Q, 6R": "singular_value_plots/singularvalues_heat_11Q_6R.csv",
@@ -56,8 +56,8 @@ def plot_singular_values_heat():
 
 def plot_singular_values_dr():
     csvfilenames = {
-            "11Q, 2R": "singular_value_plots/singularvalues_dr_11Q_2R.csv",
-            "11Q, 3R": "singular_value_plots/singularvalues_dr_11Q_3R.csv",
+            # "11Q, 2R": "singular_value_plots/singularvalues_dr_11Q_2R.csv",
+            # "11Q, 3R": "singular_value_plots/singularvalues_dr_11Q_3R.csv",
             "11Q, 4R": "singular_value_plots/singularvalues_dr_11Q_4R.csv",
             "11Q, 5R": "singular_value_plots/singularvalues_dr_11Q_5R.csv",
             "11Q, 6R": "singular_value_plots/singularvalues_dr_11Q_6R.csv",

@@ -11,7 +11,7 @@ def read_loss_history(fpath:str="loss_history.txt"):
 
 def plot_err_vs_repeats_ad():
     target_dirs = [
-        "QNNNET_AD_8Q_2R_results",
+        # "QNNNET_AD_8Q_2R_results",
         "QNNNET_AD_8Q_3R_results",
         "QNNNET_AD_8Q_4R_results",
         "QNNNET_AD_8Q_5R_results",
@@ -37,8 +37,8 @@ def plot_err_vs_repeats_ad():
 
 def plot_err_vs_repeats_heat():
     target_dirs = [
-        "QNNNET_HEAT_11Q_2R_results",
-        "QNNNET_HEAT_11Q_3R_results",
+        # "QNNNET_HEAT_11Q_2R_results",
+        # "QNNNET_HEAT_11Q_3R_results",
         "QNNNET_HEAT_11Q_4R_results",
         "QNNNET_HEAT_11Q_5R_results",
         "QNNNET_HEAT_11Q_6R_results",
@@ -64,8 +64,8 @@ def plot_err_vs_repeats_heat():
 
 def plot_err_vs_repeats_dr():
     target_dirs = [
-        "QNNNET_DIFFUSIONREACTION_11Q_2R_results",
-        "QNNNET_DIFFUSIONREACTION_11Q_3R_results",
+        # "QNNNET_DIFFUSIONREACTION_11Q_2R_results",
+        # "QNNNET_DIFFUSIONREACTION_11Q_3R_results",
         "QNNNET_DIFFUSIONREACTION_11Q_4R_results",
         "QNNNET_DIFFUSIONREACTION_11Q_5R_results",
         "QNNNET_DIFFUSIONREACTION_11Q_6R_results",
@@ -91,7 +91,7 @@ def plot_err_vs_repeats_dr():
 
 def plot_err_vs_repeats_cdr():
     target_dirs = [
-        "QNNNET_CDR_11Q_3R_results",
+        # "QNNNET_CDR_11Q_3R_results",
         "QNNNET_CDR_11Q_4R_results",
         "QNNNET_CDR_11Q_5R_results",
         "QNNNET_CDR_11Q_6R_results",
