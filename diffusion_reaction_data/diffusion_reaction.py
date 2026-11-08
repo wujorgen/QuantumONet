@@ -1,12 +1,16 @@
 # %% [markdown] # # 1D DIffusion-Reaction
 
 # %%
+import sys
 import matplotlib.pyplot as plt
 import numpy as np
+import os
 np.random.seed(32)
 
 # %%
 NX = 101  # number of grid points along X
+if len(sys.argv) > 1:
+    NX = int(sys.argv[1])
 X_start = -1
 X_end = 1
 LX = X_end - X_start
@@ -94,20 +98,22 @@ sols.shape
 print(f"{sols.max()=}, {sols.min()=}")
 
 # %%
+if not os.path.isdir("vizs"):
+    os.mkdir("vizs")
 visualize(sols[32, :, :], dt=dt, mesh=mesh)
-plt.savefig("traj32.png")
+plt.savefig(f"vizs/traj32_{NX}.png")
 plt.close()
 
 visualize(sols[42, :, :], dt=dt, mesh=mesh)
-plt.savefig("traj42.png")
+plt.savefig(f"vizs/traj42_{NX}.png")
 plt.close()
 
 visualize(sols[69, :, :], dt=dt, mesh=mesh)
-plt.savefig("traj69.png")
+plt.savefig(f"vizs/traj69_{NX}.png")
 plt.close()
 
 visualize(sols[117, :, :], dt=dt, mesh=mesh)
-plt.savefig("traj117.png")
+plt.savefig(f"vizs/traj117_{NX}.png")
 plt.close()
 
 # %%
@@ -121,19 +127,19 @@ def contour(number):
     plt.ylabel('t (time)')
 
 contour(32)
-plt.savefig("contour32.png")
+plt.savefig(f"vizs/contour32_{NX}.png")
 plt.close()
 
 contour(42)
-plt.savefig("contour42.png")
+plt.savefig(f"vizs/contour42_{NX}.png")
 plt.close()
 
 contour(69)
-plt.savefig("contour69.png")
+plt.savefig(f"vizs/contour69_{NX}.png")
 plt.close()
 
 contour(117)
-plt.savefig("contour117.png")
+plt.savefig(f"vizs/contour117_{NX}.png")
 plt.close()
 
 # %%
@@ -142,11 +148,11 @@ print(os.getcwd())
 if not os.path.isdir("heat_eqn_data"):
     os.mkdir("heat_eqn_data")
 
-with open("heat_eqn_data/solution_trajectories.npy", "wb") as f:
+with open(f"heat_eqn_data/solution_trajectories_{NX}.npy", "wb") as f:
     np.save(f, sols)
-with open("heat_eqn_data/tmesh.npy", "wb") as f:
+with open(f"heat_eqn_data/tmesh_{NX}.npy", "wb") as f:
     np.save(f, tmesh)
-with open("heat_eqn_data/mesh.npy", "wb") as f:
+with open(f"heat_eqn_data/mesh_{NX}.npy", "wb") as f:
     np.save(f, mesh)
 
 
