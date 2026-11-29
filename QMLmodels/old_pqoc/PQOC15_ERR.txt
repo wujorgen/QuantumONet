@@ -1,1 +1,0 @@
-slurmstepd: error: *** JOB 20730579 ON smp-n236 CANCELLED AT 2025-09-02T15:04:21 DUE TO TIME LIMIT ***

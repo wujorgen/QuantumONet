@@ -1,3 +1,0 @@
-Mean RMSE over test set: 0.027771586552262306
-Standard Deviation of RMSE over test set: 0.022331126034259796
-Median RMSE over test set: 0.01781202107667923
