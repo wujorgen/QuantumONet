@@ -1,0 +1,12 @@
+2026-10-31 23:48:02.077754: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.
+2026-10-31 23:49:31.880426: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.
+2026-10-31 23:51:01.532382: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.
+2026-10-31 23:52:30.895557: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.
+2026-10-31 23:54:00.158500: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.
+2026-10-31 23:55:34.242113: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.
+2026-10-31 23:57:04.181287: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.
+2026-10-31 23:58:33.829085: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.
+2026-11-01 00:00:03.242208: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.
+2026-11-01 00:01:32.864323: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.
+2026-11-01 00:03:02.507574: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.
+2026-11-01 00:04:32.419401: W external/xla/xla/service/gpu/autotuning/gemm_fusion_autotuner.cc:1157] Compiling 6 configs for 3 fusions on a single thread.

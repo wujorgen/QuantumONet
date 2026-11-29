@@ -12,7 +12,7 @@ def read_loss_history(fpath:str="loss_history.txt"):
 def plot_err_vs_depth_ad():
     target_dirs = [
         # "AD_8_1_results",
-        "AD_8_2_results",
+        # "AD_8_2_results",
         "AD_8_3_results",
         "AD_8_4_results",
         "AD_8_5_results",
@@ -20,7 +20,7 @@ def plot_err_vs_depth_ad():
     ]
 
     target_dirs_quantum = [
-        "../QMLmodels/QNNNET_AD_8Q_2R_results",
+        # "../QMLmodels/QNNNET_AD_8Q_2R_results",
         "../QMLmodels/QNNNET_AD_8Q_3R_results",
         "../QMLmodels/QNNNET_AD_8Q_4R_results",
         "../QMLmodels/QNNNET_AD_8Q_5R_results",
@@ -62,16 +62,16 @@ def plot_err_vs_depth_ad():
 
 def plot_err_vs_depth_heat():
     target_dirs = [
-        "HEAT_11_2_results",
-        "HEAT_11_3_results",
+        # "HEAT_11_2_results",
+        # "HEAT_11_3_results",
         "HEAT_11_4_results",
         "HEAT_11_5_results",
         "HEAT_11_6_results",
         "HEAT_11_7_results",
     ]
     target_dirs_quantum = [
-        #"../QMLmodels/QNNNET_HEAT_11Q_2R_results",
-        "../QMLmodels/QNNNET_HEAT_11Q_3R_results",
+        # "../QMLmodels/QNNNET_HEAT_11Q_2R_results",
+        # "../QMLmodels/QNNNET_HEAT_11Q_3R_results",
         "../QMLmodels/QNNNET_HEAT_11Q_4R_results",
         "../QMLmodels/QNNNET_HEAT_11Q_5R_results",
         "../QMLmodels/QNNNET_HEAT_11Q_6R_results",
@@ -113,16 +113,16 @@ def plot_err_vs_depth_heat():
 
 def plot_err_vs_depth_dr():
     target_dirs = [
-        "DIFFUSIONREACTION_11_2_results",
-        "DIFFUSIONREACTION_11_3_results",
+        # "DIFFUSIONREACTION_11_2_results",
+        # "DIFFUSIONREACTION_11_3_results",
         "DIFFUSIONREACTION_11_4_results",
         "DIFFUSIONREACTION_11_5_results",
         "DIFFUSIONREACTION_11_6_results",
         "DIFFUSIONREACTION_11_7_results",
     ]
     target_dirs_quantum = [
-        "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_2R_results",
-        "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_3R_results",
+        # "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_2R_results",
+        # "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_3R_results",
         "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_4R_results",
         "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_5R_results",
         "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_6R_results",
@@ -164,17 +164,17 @@ def plot_err_vs_depth_dr():
 
 def plot_err_vs_depth_burgers():
     target_dirs = [
-        "BURGERS_9_3_results",
-        #"BURGERS_9_4_results",
+        # "BURGERS_9_3_results",
+        # "BURGERS_9_4_results",
         "BURGERS_9_5_results",
-        "BURGERS_11_3_results",
-        #"BURGERS_11_5_results",
+        # "BURGERS_11_3_results",
+        # "BURGERS_11_5_results",
         "BURGERS_11_6_results",
-        "BURGERS_13_3_results",
-        #"BURGERS_13_6_results",
+        # "BURGERS_13_3_results",
+        # "BURGERS_13_6_results",
         "BURGERS_13_7_results",
-        "BURGERS_15_3_results",
-        #"BURGERS_15_7_results",
+        # "BURGERS_15_3_results",
+        # "BURGERS_15_7_results",
         "BURGERS_15_8_results",
     ]
     target_dirs_quantum = [
@@ -224,7 +224,7 @@ def plot_panel():
     # Anti-Derivative
     target_dirs = [
         # "AD_8_1_results",
-        "AD_8_2_results",
+        # "AD_8_2_results",
         "AD_8_3_results",
         "AD_8_4_results",
         "AD_8_5_results",
@@ -232,7 +232,7 @@ def plot_panel():
     ]
 
     target_dirs_quantum = [
-        "../QMLmodels/QNNNET_AD_8Q_2R_results",
+        # "../QMLmodels/QNNNET_AD_8Q_2R_results",
         "../QMLmodels/QNNNET_AD_8Q_3R_results",
         "../QMLmodels/QNNNET_AD_8Q_4R_results",
         "../QMLmodels/QNNNET_AD_8Q_5R_results",
@@ -269,16 +269,16 @@ def plot_panel():
 
 
     target_dirs = [
-        "HEAT_11_2_results",
-        "HEAT_11_3_results",
+        # "HEAT_11_2_results",
+        # "HEAT_11_3_results",
         "HEAT_11_4_results",
         "HEAT_11_5_results",
         "HEAT_11_6_results",
         "HEAT_11_7_results",
     ]
     target_dirs_quantum = [
-        #"../QMLmodels/QNNNET_HEAT_11Q_2R_results",
-        "../QMLmodels/QNNNET_HEAT_11Q_3R_results",
+        # "../QMLmodels/QNNNET_HEAT_11Q_2R_results",
+        # "../QMLmodels/QNNNET_HEAT_11Q_3R_results",
         "../QMLmodels/QNNNET_HEAT_11Q_4R_results",
         "../QMLmodels/QNNNET_HEAT_11Q_5R_results",
         "../QMLmodels/QNNNET_HEAT_11Q_6R_results",
@@ -315,16 +315,16 @@ def plot_panel():
 
 
     target_dirs = [
-        "DIFFUSIONREACTION_11_2_results",
-        "DIFFUSIONREACTION_11_3_results",
+        # "DIFFUSIONREACTION_11_2_results",
+        # "DIFFUSIONREACTION_11_3_results",
         "DIFFUSIONREACTION_11_4_results",
         "DIFFUSIONREACTION_11_5_results",
         "DIFFUSIONREACTION_11_6_results",
         "DIFFUSIONREACTION_11_7_results",
     ]
     target_dirs_quantum = [
-        "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_2R_results",
-        "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_3R_results",
+        # "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_2R_results",
+        # "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_3R_results",
         "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_4R_results",
         "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_5R_results",
         "../QMLmodels/QNNNET_DIFFUSIONREACTION_11Q_6R_results",
@@ -361,17 +361,17 @@ def plot_panel():
 
 
     target_dirs = [
-        "BURGERS_9_3_results",
-        #"BURGERS_9_4_results",
+        # "BURGERS_9_3_results",
+        # "BURGERS_9_4_results",
         "BURGERS_9_5_results",
-        "BURGERS_11_3_results",
-        #"BURGERS_11_5_results",
+        # "BURGERS_11_3_results",
+        # "BURGERS_11_5_results",
         "BURGERS_11_6_results",
-        "BURGERS_13_3_results",
-        #"BURGERS_13_6_results",
+        # "BURGERS_13_3_results",
+        # "BURGERS_13_6_results",
         "BURGERS_13_7_results",
-        "BURGERS_15_3_results",
-        #"BURGERS_15_7_results",
+        # "BURGERS_15_3_results",
+        # "BURGERS_15_7_results",
         "BURGERS_15_8_results",
     ]
     target_dirs_quantum = [

@@ -1,0 +1,3590 @@
+Qubit index is 1
+Layer index is 0
+Current qubit is 11
+Current layer is 4
+Path to Python env: /ihome/pgivi/jow243/.conda/envs/mlenv/bin/python
+Iteration 0, seed 2550915199
+args.grid=11
+args.layers=4
+args.seed=2550915199
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.39338
+End of epoch 100, avg loss: 0.18102
+End of epoch 200, avg loss: 0.18091
+End of epoch 300, avg loss: 0.18086
+End of epoch 400, avg loss: 0.18080
+End of epoch 500, avg loss: 0.13684
+End of epoch 600, avg loss: 0.12866
+End of epoch 700, avg loss: 0.12838
+End of epoch 800, avg loss: 0.12821
+End of epoch 900, avg loss: 0.12811
+End of epoch 1000, avg loss: 0.12811
+End of epoch 1100, avg loss: 0.12810
+End of epoch 1200, avg loss: 0.12802
+End of epoch 1300, avg loss: 0.12800
+End of epoch 1400, avg loss: 0.12798
+End of epoch 1500, avg loss: 0.12807
+End of epoch 1600, avg loss: 0.12804
+End of epoch 1700, avg loss: 0.12796
+End of epoch 1800, avg loss: 0.12805
+End of epoch 1900, avg loss: 0.12797
+End of epoch 2000, avg loss: 0.12795
+End of epoch 2100, avg loss: 0.12795
+End of epoch 2200, avg loss: 0.12783
+End of epoch 2300, avg loss: 0.12743
+End of epoch 2400, avg loss: 0.12308
+End of epoch 2500, avg loss: 0.11183
+End of epoch 2600, avg loss: 0.10971
+End of epoch 2700, avg loss: 0.10602
+End of epoch 2800, avg loss: 0.08874
+End of epoch 2900, avg loss: 0.07244
+End of epoch 3000, avg loss: 0.05751
+End of epoch 3100, avg loss: 0.05518
+End of epoch 3200, avg loss: 0.05396
+End of epoch 3300, avg loss: 0.05249
+End of epoch 3400, avg loss: 0.05140
+End of epoch 3500, avg loss: 0.05074
+End of epoch 3600, avg loss: 0.04907
+End of epoch 3700, avg loss: 0.04839
+End of epoch 3800, avg loss: 0.04828
+End of epoch 3900, avg loss: 0.04753
+End of epoch 4000, avg loss: 0.04724
+End of epoch 4100, avg loss: 0.04672
+End of epoch 4200, avg loss: 0.04619
+End of epoch 4300, avg loss: 0.04623
+End of epoch 4400, avg loss: 0.04607
+End of epoch 4500, avg loss: 0.04588
+End of epoch 4600, avg loss: 0.04585
+End of epoch 4700, avg loss: 0.04559
+End of epoch 4800, avg loss: 0.04586
+End of epoch 4900, avg loss: 0.04581
+Last Epoch Loss: 0.045328982
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=2550915199
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.34228
+End of epoch 100, avg loss: 0.16895
+End of epoch 200, avg loss: 0.11428
+End of epoch 300, avg loss: 0.06813
+End of epoch 400, avg loss: 0.05695
+End of epoch 500, avg loss: 0.05683
+End of epoch 600, avg loss: 0.05505
+End of epoch 700, avg loss: 0.05464
+End of epoch 800, avg loss: 0.05549
+End of epoch 900, avg loss: 0.05381
+End of epoch 1000, avg loss: 0.05334
+End of epoch 1100, avg loss: 0.05217
+End of epoch 1200, avg loss: 0.05070
+End of epoch 1300, avg loss: 0.05056
+End of epoch 1400, avg loss: 0.04621
+End of epoch 1500, avg loss: 0.03940
+End of epoch 1600, avg loss: 0.03648
+End of epoch 1700, avg loss: 0.03243
+End of epoch 1800, avg loss: 0.03106
+End of epoch 1900, avg loss: 0.02991
+End of epoch 2000, avg loss: 0.02869
+End of epoch 2100, avg loss: 0.02826
+End of epoch 2200, avg loss: 0.02701
+End of epoch 2300, avg loss: 0.02766
+End of epoch 2400, avg loss: 0.02703
+End of epoch 2500, avg loss: 0.02695
+End of epoch 2600, avg loss: 0.02684
+End of epoch 2700, avg loss: 0.02729
+End of epoch 2800, avg loss: 0.02645
+End of epoch 2900, avg loss: 0.02618
+End of epoch 3000, avg loss: 0.02639
+End of epoch 3100, avg loss: 0.02643
+End of epoch 3200, avg loss: 0.02644
+End of epoch 3300, avg loss: 0.02602
+End of epoch 3400, avg loss: 0.02564
+End of epoch 3500, avg loss: 0.02552
+End of epoch 3600, avg loss: 0.02592
+End of epoch 3700, avg loss: 0.02564
+End of epoch 3800, avg loss: 0.02591
+End of epoch 3900, avg loss: 0.02690
+End of epoch 4000, avg loss: 0.02557
+End of epoch 4100, avg loss: 0.02569
+End of epoch 4200, avg loss: 0.02632
+End of epoch 4300, avg loss: 0.02601
+End of epoch 4400, avg loss: 0.02582
+End of epoch 4500, avg loss: 0.02558
+End of epoch 4600, avg loss: 0.02572
+End of epoch 4700, avg loss: 0.02604
+End of epoch 4800, avg loss: 0.02574
+End of epoch 4900, avg loss: 0.02575
+Last Epoch Loss: 0.02544763
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+Iteration 1, seed 4226235457
+args.grid=11
+args.layers=4
+args.seed=4226235457
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.34196
+End of epoch 100, avg loss: 0.18089
+End of epoch 200, avg loss: 0.17927
+End of epoch 300, avg loss: 0.07723
+End of epoch 400, avg loss: 0.05993
+End of epoch 500, avg loss: 0.05797
+End of epoch 600, avg loss: 0.05799
+End of epoch 700, avg loss: 0.05673
+End of epoch 800, avg loss: 0.05577
+End of epoch 900, avg loss: 0.05392
+End of epoch 1000, avg loss: 0.05252
+End of epoch 1100, avg loss: 0.05173
+End of epoch 1200, avg loss: 0.05052
+End of epoch 1300, avg loss: 0.04939
+End of epoch 1400, avg loss: 0.04880
+End of epoch 1500, avg loss: 0.04886
+End of epoch 1600, avg loss: 0.04594
+End of epoch 1700, avg loss: 0.04415
+End of epoch 1800, avg loss: 0.04376
+End of epoch 1900, avg loss: 0.04378
+End of epoch 2000, avg loss: 0.04310
+End of epoch 2100, avg loss: 0.04252
+End of epoch 2200, avg loss: 0.04146
+End of epoch 2300, avg loss: 0.04042
+End of epoch 2400, avg loss: 0.03954
+End of epoch 2500, avg loss: 0.03857
+End of epoch 2600, avg loss: 0.03817
+End of epoch 2700, avg loss: 0.03787
+End of epoch 2800, avg loss: 0.03639
+End of epoch 2900, avg loss: 0.03624
+End of epoch 3000, avg loss: 0.03495
+End of epoch 3100, avg loss: 0.03445
+End of epoch 3200, avg loss: 0.03455
+End of epoch 3300, avg loss: 0.03397
+End of epoch 3400, avg loss: 0.03324
+End of epoch 3500, avg loss: 0.03297
+End of epoch 3600, avg loss: 0.03294
+End of epoch 3700, avg loss: 0.03356
+End of epoch 3800, avg loss: 0.03269
+End of epoch 3900, avg loss: 0.03244
+End of epoch 4000, avg loss: 0.03223
+End of epoch 4100, avg loss: 0.03238
+End of epoch 4200, avg loss: 0.03224
+End of epoch 4300, avg loss: 0.03276
+End of epoch 4400, avg loss: 0.03255
+End of epoch 4500, avg loss: 0.03241
+End of epoch 4600, avg loss: 0.03190
+End of epoch 4700, avg loss: 0.03206
+End of epoch 4800, avg loss: 0.03179
+End of epoch 4900, avg loss: 0.03200
+Last Epoch Loss: 0.031845596
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=4226235457
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.34583
+End of epoch 100, avg loss: 0.16751
+End of epoch 200, avg loss: 0.10745
+End of epoch 300, avg loss: 0.06152
+End of epoch 400, avg loss: 0.05811
+End of epoch 500, avg loss: 0.05632
+End of epoch 600, avg loss: 0.05573
+End of epoch 700, avg loss: 0.05483
+End of epoch 800, avg loss: 0.05444
+End of epoch 900, avg loss: 0.05451
+End of epoch 1000, avg loss: 0.05547
+End of epoch 1100, avg loss: 0.05221
+End of epoch 1200, avg loss: 0.04831
+End of epoch 1300, avg loss: 0.04363
+End of epoch 1400, avg loss: 0.04079
+End of epoch 1500, avg loss: 0.03641
+End of epoch 1600, avg loss: 0.03264
+End of epoch 1700, avg loss: 0.03238
+End of epoch 1800, avg loss: 0.03064
+End of epoch 1900, avg loss: 0.02992
+End of epoch 2000, avg loss: 0.02937
+End of epoch 2100, avg loss: 0.02861
+End of epoch 2200, avg loss: 0.02906
+End of epoch 2300, avg loss: 0.02827
+End of epoch 2400, avg loss: 0.02841
+End of epoch 2500, avg loss: 0.02764
+End of epoch 2600, avg loss: 0.02756
+End of epoch 2700, avg loss: 0.02752
+End of epoch 2800, avg loss: 0.02725
+End of epoch 2900, avg loss: 0.02723
+End of epoch 3000, avg loss: 0.02767
+End of epoch 3100, avg loss: 0.02749
+End of epoch 3200, avg loss: 0.02701
+End of epoch 3300, avg loss: 0.02719
+End of epoch 3400, avg loss: 0.02712
+End of epoch 3500, avg loss: 0.02707
+End of epoch 3600, avg loss: 0.02661
+End of epoch 3700, avg loss: 0.02660
+End of epoch 3800, avg loss: 0.02674
+End of epoch 3900, avg loss: 0.02666
+End of epoch 4000, avg loss: 0.02662
+End of epoch 4100, avg loss: 0.02656
+End of epoch 4200, avg loss: 0.02633
+End of epoch 4300, avg loss: 0.02689
+End of epoch 4400, avg loss: 0.02642
+End of epoch 4500, avg loss: 0.02677
+End of epoch 4600, avg loss: 0.02721
+End of epoch 4700, avg loss: 0.02648
+End of epoch 4800, avg loss: 0.02673
+End of epoch 4900, avg loss: 0.02629
+Last Epoch Loss: 0.026706351
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+Iteration 2, seed 2256780430
+args.grid=11
+args.layers=4
+args.seed=2256780430
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.35582
+End of epoch 100, avg loss: 0.18113
+End of epoch 200, avg loss: 0.18091
+End of epoch 300, avg loss: 0.18085
+End of epoch 400, avg loss: 0.18079
+End of epoch 500, avg loss: 0.18058
+End of epoch 600, avg loss: 0.12861
+End of epoch 700, avg loss: 0.12571
+End of epoch 800, avg loss: 0.07362
+End of epoch 900, avg loss: 0.06537
+End of epoch 1000, avg loss: 0.06114
+End of epoch 1100, avg loss: 0.06054
+End of epoch 1200, avg loss: 0.05983
+End of epoch 1300, avg loss: 0.05967
+End of epoch 1400, avg loss: 0.05942
+End of epoch 1500, avg loss: 0.05930
+End of epoch 1600, avg loss: 0.05917
+End of epoch 1700, avg loss: 0.05904
+End of epoch 1800, avg loss: 0.05913
+End of epoch 1900, avg loss: 0.05893
+End of epoch 2000, avg loss: 0.05888
+End of epoch 2100, avg loss: 0.05902
+End of epoch 2200, avg loss: 0.05886
+End of epoch 2300, avg loss: 0.05859
+End of epoch 2400, avg loss: 0.05835
+End of epoch 2500, avg loss: 0.05837
+End of epoch 2600, avg loss: 0.05824
+End of epoch 2700, avg loss: 0.05882
+End of epoch 2800, avg loss: 0.05809
+End of epoch 2900, avg loss: 0.05821
+End of epoch 3000, avg loss: 0.05785
+End of epoch 3100, avg loss: 0.05791
+End of epoch 3200, avg loss: 0.05776
+End of epoch 3300, avg loss: 0.05808
+End of epoch 3400, avg loss: 0.05782
+End of epoch 3500, avg loss: 0.05761
+End of epoch 3600, avg loss: 0.05760
+End of epoch 3700, avg loss: 0.05744
+End of epoch 3800, avg loss: 0.05743
+End of epoch 3900, avg loss: 0.05696
+End of epoch 4000, avg loss: 0.05681
+End of epoch 4100, avg loss: 0.05589
+End of epoch 4200, avg loss: 0.05477
+End of epoch 4300, avg loss: 0.05415
+End of epoch 4400, avg loss: 0.05365
+End of epoch 4500, avg loss: 0.05134
+End of epoch 4600, avg loss: 0.05069
+End of epoch 4700, avg loss: 0.04929
+End of epoch 4800, avg loss: 0.04869
+End of epoch 4900, avg loss: 0.04845
+Last Epoch Loss: 0.048393045
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=2256780430
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.37136
+End of epoch 100, avg loss: 0.17738
+End of epoch 200, avg loss: 0.15309
+End of epoch 300, avg loss: 0.07376
+End of epoch 400, avg loss: 0.05879
+End of epoch 500, avg loss: 0.05655
+End of epoch 600, avg loss: 0.05518
+End of epoch 700, avg loss: 0.05455
+End of epoch 800, avg loss: 0.05421
+End of epoch 900, avg loss: 0.05225
+End of epoch 1000, avg loss: 0.04960
+End of epoch 1100, avg loss: 0.04561
+End of epoch 1200, avg loss: 0.04177
+End of epoch 1300, avg loss: 0.03890
+End of epoch 1400, avg loss: 0.03628
+End of epoch 1500, avg loss: 0.03431
+End of epoch 1600, avg loss: 0.03252
+End of epoch 1700, avg loss: 0.03236
+End of epoch 1800, avg loss: 0.03110
+End of epoch 1900, avg loss: 0.03041
+End of epoch 2000, avg loss: 0.02945
+End of epoch 2100, avg loss: 0.02871
+End of epoch 2200, avg loss: 0.02816
+End of epoch 2300, avg loss: 0.02793
+End of epoch 2400, avg loss: 0.02762
+End of epoch 2500, avg loss: 0.02738
+End of epoch 2600, avg loss: 0.02763
+End of epoch 2700, avg loss: 0.02716
+End of epoch 2800, avg loss: 0.02718
+End of epoch 2900, avg loss: 0.02700
+End of epoch 3000, avg loss: 0.02670
+End of epoch 3100, avg loss: 0.02693
+End of epoch 3200, avg loss: 0.02697
+End of epoch 3300, avg loss: 0.02623
+End of epoch 3400, avg loss: 0.02626
+End of epoch 3500, avg loss: 0.02663
+End of epoch 3600, avg loss: 0.02703
+End of epoch 3700, avg loss: 0.02660
+End of epoch 3800, avg loss: 0.02696
+End of epoch 3900, avg loss: 0.02670
+End of epoch 4000, avg loss: 0.02622
+End of epoch 4100, avg loss: 0.02587
+End of epoch 4200, avg loss: 0.02644
+End of epoch 4300, avg loss: 0.02632
+End of epoch 4400, avg loss: 0.02618
+End of epoch 4500, avg loss: 0.02557
+End of epoch 4600, avg loss: 0.02654
+End of epoch 4700, avg loss: 0.02582
+End of epoch 4800, avg loss: 0.02570
+End of epoch 4900, avg loss: 0.02587
+Last Epoch Loss: 0.025391402
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+Iteration 3, seed 3177509348
+args.grid=11
+args.layers=4
+args.seed=3177509348
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.33212
+End of epoch 100, avg loss: 0.18098
+End of epoch 200, avg loss: 0.18069
+End of epoch 300, avg loss: 0.12896
+End of epoch 400, avg loss: 0.08481
+End of epoch 500, avg loss: 0.06425
+End of epoch 600, avg loss: 0.06015
+End of epoch 700, avg loss: 0.05963
+End of epoch 800, avg loss: 0.05824
+End of epoch 900, avg loss: 0.05742
+End of epoch 1000, avg loss: 0.05737
+End of epoch 1100, avg loss: 0.05642
+End of epoch 1200, avg loss: 0.05645
+End of epoch 1300, avg loss: 0.05638
+End of epoch 1400, avg loss: 0.05559
+End of epoch 1500, avg loss: 0.05481
+End of epoch 1600, avg loss: 0.05366
+End of epoch 1700, avg loss: 0.05030
+End of epoch 1800, avg loss: 0.04762
+End of epoch 1900, avg loss: 0.04748
+End of epoch 2000, avg loss: 0.04712
+End of epoch 2100, avg loss: 0.04400
+End of epoch 2200, avg loss: 0.04308
+End of epoch 2300, avg loss: 0.04413
+End of epoch 2400, avg loss: 0.04196
+End of epoch 2500, avg loss: 0.04071
+End of epoch 2600, avg loss: 0.03982
+End of epoch 2700, avg loss: 0.03845
+End of epoch 2800, avg loss: 0.03698
+End of epoch 2900, avg loss: 0.03456
+End of epoch 3000, avg loss: 0.03411
+End of epoch 3100, avg loss: 0.03315
+End of epoch 3200, avg loss: 0.03299
+End of epoch 3300, avg loss: 0.03226
+End of epoch 3400, avg loss: 0.03222
+End of epoch 3500, avg loss: 0.03232
+End of epoch 3600, avg loss: 0.03197
+End of epoch 3700, avg loss: 0.03203
+End of epoch 3800, avg loss: 0.03181
+End of epoch 3900, avg loss: 0.03166
+End of epoch 4000, avg loss: 0.03138
+End of epoch 4100, avg loss: 0.03164
+End of epoch 4200, avg loss: 0.03135
+End of epoch 4300, avg loss: 0.03128
+End of epoch 4400, avg loss: 0.03130
+End of epoch 4500, avg loss: 0.03106
+End of epoch 4600, avg loss: 0.03095
+End of epoch 4700, avg loss: 0.03102
+End of epoch 4800, avg loss: 0.03092
+End of epoch 4900, avg loss: 0.03090
+Last Epoch Loss: 0.031099446
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=3177509348
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.38259
+End of epoch 100, avg loss: 0.16571
+End of epoch 200, avg loss: 0.09128
+End of epoch 300, avg loss: 0.05920
+End of epoch 400, avg loss: 0.05667
+End of epoch 500, avg loss: 0.05509
+End of epoch 600, avg loss: 0.05424
+End of epoch 700, avg loss: 0.05341
+End of epoch 800, avg loss: 0.05167
+End of epoch 900, avg loss: 0.04743
+End of epoch 1000, avg loss: 0.04370
+End of epoch 1100, avg loss: 0.04136
+End of epoch 1200, avg loss: 0.03934
+End of epoch 1300, avg loss: 0.03725
+End of epoch 1400, avg loss: 0.03585
+End of epoch 1500, avg loss: 0.03336
+End of epoch 1600, avg loss: 0.03121
+End of epoch 1700, avg loss: 0.02961
+End of epoch 1800, avg loss: 0.02910
+End of epoch 1900, avg loss: 0.02847
+End of epoch 2000, avg loss: 0.02768
+End of epoch 2100, avg loss: 0.02800
+End of epoch 2200, avg loss: 0.02695
+End of epoch 2300, avg loss: 0.02681
+End of epoch 2400, avg loss: 0.02645
+End of epoch 2500, avg loss: 0.02689
+End of epoch 2600, avg loss: 0.02617
+End of epoch 2700, avg loss: 0.02635
+End of epoch 2800, avg loss: 0.02613
+End of epoch 2900, avg loss: 0.02552
+End of epoch 3000, avg loss: 0.02579
+End of epoch 3100, avg loss: 0.02594
+End of epoch 3200, avg loss: 0.02652
+End of epoch 3300, avg loss: 0.02557
+End of epoch 3400, avg loss: 0.02506
+End of epoch 3500, avg loss: 0.02559
+End of epoch 3600, avg loss: 0.02524
+End of epoch 3700, avg loss: 0.02550
+End of epoch 3800, avg loss: 0.02524
+End of epoch 3900, avg loss: 0.02532
+End of epoch 4000, avg loss: 0.02570
+End of epoch 4100, avg loss: 0.02575
+End of epoch 4200, avg loss: 0.02472
+End of epoch 4300, avg loss: 0.02550
+End of epoch 4400, avg loss: 0.02488
+End of epoch 4500, avg loss: 0.02451
+End of epoch 4600, avg loss: 0.02451
+End of epoch 4700, avg loss: 0.02493
+End of epoch 4800, avg loss: 0.02492
+End of epoch 4900, avg loss: 0.02461
+Last Epoch Loss: 0.024922404
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+Iteration 4, seed 2374617572
+args.grid=11
+args.layers=4
+args.seed=2374617572
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.40483
+End of epoch 100, avg loss: 0.18120
+End of epoch 200, avg loss: 0.18065
+End of epoch 300, avg loss: 0.13193
+End of epoch 400, avg loss: 0.12032
+End of epoch 500, avg loss: 0.06170
+End of epoch 600, avg loss: 0.06056
+End of epoch 700, avg loss: 0.05814
+End of epoch 800, avg loss: 0.05686
+End of epoch 900, avg loss: 0.05486
+End of epoch 1000, avg loss: 0.05075
+End of epoch 1100, avg loss: 0.04960
+End of epoch 1200, avg loss: 0.04754
+End of epoch 1300, avg loss: 0.04638
+End of epoch 1400, avg loss: 0.04553
+End of epoch 1500, avg loss: 0.04521
+End of epoch 1600, avg loss: 0.04491
+End of epoch 1700, avg loss: 0.04521
+End of epoch 1800, avg loss: 0.04474
+End of epoch 1900, avg loss: 0.04443
+End of epoch 2000, avg loss: 0.04429
+End of epoch 2100, avg loss: 0.04429
+End of epoch 2200, avg loss: 0.04416
+End of epoch 2300, avg loss: 0.04421
+End of epoch 2400, avg loss: 0.04440
+End of epoch 2500, avg loss: 0.04411
+End of epoch 2600, avg loss: 0.04407
+End of epoch 2700, avg loss: 0.04413
+End of epoch 2800, avg loss: 0.04406
+End of epoch 2900, avg loss: 0.04417
+End of epoch 3000, avg loss: 0.04404
+End of epoch 3100, avg loss: 0.04401
+End of epoch 3200, avg loss: 0.04393
+End of epoch 3300, avg loss: 0.04391
+End of epoch 3400, avg loss: 0.04401
+End of epoch 3500, avg loss: 0.04380
+End of epoch 3600, avg loss: 0.04385
+End of epoch 3700, avg loss: 0.04379
+End of epoch 3800, avg loss: 0.04379
+End of epoch 3900, avg loss: 0.04399
+End of epoch 4000, avg loss: 0.04372
+End of epoch 4100, avg loss: 0.04362
+End of epoch 4200, avg loss: 0.04352
+End of epoch 4300, avg loss: 0.04351
+End of epoch 4400, avg loss: 0.04355
+End of epoch 4500, avg loss: 0.04353
+End of epoch 4600, avg loss: 0.04353
+End of epoch 4700, avg loss: 0.04348
+End of epoch 4800, avg loss: 0.04364
+End of epoch 4900, avg loss: 0.04337
+Last Epoch Loss: 0.043447953
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=2374617572
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.36814
+End of epoch 100, avg loss: 0.16783
+End of epoch 200, avg loss: 0.11201
+End of epoch 300, avg loss: 0.08204
+End of epoch 400, avg loss: 0.06588
+End of epoch 500, avg loss: 0.05763
+End of epoch 600, avg loss: 0.05616
+End of epoch 700, avg loss: 0.05520
+End of epoch 800, avg loss: 0.05485
+End of epoch 900, avg loss: 0.05450
+End of epoch 1000, avg loss: 0.05360
+End of epoch 1100, avg loss: 0.05339
+End of epoch 1200, avg loss: 0.05211
+End of epoch 1300, avg loss: 0.04912
+End of epoch 1400, avg loss: 0.04974
+End of epoch 1500, avg loss: 0.04482
+End of epoch 1600, avg loss: 0.04301
+End of epoch 1700, avg loss: 0.03996
+End of epoch 1800, avg loss: 0.03743
+End of epoch 1900, avg loss: 0.03395
+End of epoch 2000, avg loss: 0.03441
+End of epoch 2100, avg loss: 0.03360
+End of epoch 2200, avg loss: 0.03043
+End of epoch 2300, avg loss: 0.02962
+End of epoch 2400, avg loss: 0.02944
+End of epoch 2500, avg loss: 0.02912
+End of epoch 2600, avg loss: 0.02957
+End of epoch 2700, avg loss: 0.02926
+End of epoch 2800, avg loss: 0.02894
+End of epoch 2900, avg loss: 0.02832
+End of epoch 3000, avg loss: 0.02896
+End of epoch 3100, avg loss: 0.02741
+End of epoch 3200, avg loss: 0.02823
+End of epoch 3300, avg loss: 0.02750
+End of epoch 3400, avg loss: 0.02702
+End of epoch 3500, avg loss: 0.02837
+End of epoch 3600, avg loss: 0.02795
+End of epoch 3700, avg loss: 0.02685
+End of epoch 3800, avg loss: 0.02767
+End of epoch 3900, avg loss: 0.02675
+End of epoch 4000, avg loss: 0.02695
+End of epoch 4100, avg loss: 0.02651
+End of epoch 4200, avg loss: 0.02727
+End of epoch 4300, avg loss: 0.02666
+End of epoch 4400, avg loss: 0.02651
+End of epoch 4500, avg loss: 0.02644
+End of epoch 4600, avg loss: 0.02640
+End of epoch 4700, avg loss: 0.02618
+End of epoch 4800, avg loss: 0.02662
+End of epoch 4900, avg loss: 0.02751
+Last Epoch Loss: 0.026747752
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+Iteration 5, seed 1327373028
+args.grid=11
+args.layers=4
+args.seed=1327373028
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.33749
+End of epoch 100, avg loss: 0.18112
+End of epoch 200, avg loss: 0.18092
+End of epoch 300, avg loss: 0.18089
+End of epoch 400, avg loss: 0.18087
+End of epoch 500, avg loss: 0.18076
+End of epoch 600, avg loss: 0.15227
+End of epoch 700, avg loss: 0.09471
+End of epoch 800, avg loss: 0.08374
+End of epoch 900, avg loss: 0.06538
+End of epoch 1000, avg loss: 0.06364
+End of epoch 1100, avg loss: 0.06298
+End of epoch 1200, avg loss: 0.06245
+End of epoch 1300, avg loss: 0.06215
+End of epoch 1400, avg loss: 0.06216
+End of epoch 1500, avg loss: 0.06177
+End of epoch 1600, avg loss: 0.06164
+End of epoch 1700, avg loss: 0.06141
+End of epoch 1800, avg loss: 0.06107
+End of epoch 1900, avg loss: 0.06123
+End of epoch 2000, avg loss: 0.06087
+End of epoch 2100, avg loss: 0.06085
+End of epoch 2200, avg loss: 0.06086
+End of epoch 2300, avg loss: 0.06057
+End of epoch 2400, avg loss: 0.06083
+End of epoch 2500, avg loss: 0.05907
+End of epoch 2600, avg loss: 0.05910
+End of epoch 2700, avg loss: 0.05917
+End of epoch 2800, avg loss: 0.05844
+End of epoch 2900, avg loss: 0.05844
+End of epoch 3000, avg loss: 0.05819
+End of epoch 3100, avg loss: 0.05844
+End of epoch 3200, avg loss: 0.05808
+End of epoch 3300, avg loss: 0.05794
+End of epoch 3400, avg loss: 0.05777
+End of epoch 3500, avg loss: 0.05811
+End of epoch 3600, avg loss: 0.05771
+End of epoch 3700, avg loss: 0.05731
+End of epoch 3800, avg loss: 0.05726
+End of epoch 3900, avg loss: 0.05661
+End of epoch 4000, avg loss: 0.05632
+End of epoch 4100, avg loss: 0.05617
+End of epoch 4200, avg loss: 0.05599
+End of epoch 4300, avg loss: 0.05585
+End of epoch 4400, avg loss: 0.05585
+End of epoch 4500, avg loss: 0.05558
+End of epoch 4600, avg loss: 0.05507
+End of epoch 4700, avg loss: 0.05485
+End of epoch 4800, avg loss: 0.05536
+End of epoch 4900, avg loss: 0.05372
+Last Epoch Loss: 0.05296624
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=1327373028
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.39521
+End of epoch 100, avg loss: 0.17414
+End of epoch 200, avg loss: 0.14716
+End of epoch 300, avg loss: 0.06637
+End of epoch 400, avg loss: 0.05871
+End of epoch 500, avg loss: 0.05636
+End of epoch 600, avg loss: 0.05514
+End of epoch 700, avg loss: 0.05470
+End of epoch 800, avg loss: 0.05423
+End of epoch 900, avg loss: 0.05398
+End of epoch 1000, avg loss: 0.05354
+End of epoch 1100, avg loss: 0.05333
+End of epoch 1200, avg loss: 0.05174
+End of epoch 1300, avg loss: 0.05132
+End of epoch 1400, avg loss: 0.04521
+End of epoch 1500, avg loss: 0.04237
+End of epoch 1600, avg loss: 0.03726
+End of epoch 1700, avg loss: 0.03327
+End of epoch 1800, avg loss: 0.03223
+End of epoch 1900, avg loss: 0.03123
+End of epoch 2000, avg loss: 0.03086
+End of epoch 2100, avg loss: 0.02847
+End of epoch 2200, avg loss: 0.02838
+End of epoch 2300, avg loss: 0.02769
+End of epoch 2400, avg loss: 0.02775
+End of epoch 2500, avg loss: 0.02710
+End of epoch 2600, avg loss: 0.02747
+End of epoch 2700, avg loss: 0.02660
+End of epoch 2800, avg loss: 0.02673
+End of epoch 2900, avg loss: 0.02648
+End of epoch 3000, avg loss: 0.02655
+End of epoch 3100, avg loss: 0.02690
+End of epoch 3200, avg loss: 0.02612
+End of epoch 3300, avg loss: 0.02632
+End of epoch 3400, avg loss: 0.02688
+End of epoch 3500, avg loss: 0.02672
+End of epoch 3600, avg loss: 0.02627
+End of epoch 3700, avg loss: 0.02581
+End of epoch 3800, avg loss: 0.02606
+End of epoch 3900, avg loss: 0.02596
+End of epoch 4000, avg loss: 0.02563
+End of epoch 4100, avg loss: 0.02573
+End of epoch 4200, avg loss: 0.02585
+End of epoch 4300, avg loss: 0.02585
+End of epoch 4400, avg loss: 0.02565
+End of epoch 4500, avg loss: 0.02599
+End of epoch 4600, avg loss: 0.02579
+End of epoch 4700, avg loss: 0.02531
+End of epoch 4800, avg loss: 0.02534
+End of epoch 4900, avg loss: 0.02548
+Last Epoch Loss: 0.025246546
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+Iteration 6, seed 2839927667
+args.grid=11
+args.layers=4
+args.seed=2839927667
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.33774
+End of epoch 100, avg loss: 0.18095
+End of epoch 200, avg loss: 0.18083
+End of epoch 300, avg loss: 0.18077
+End of epoch 400, avg loss: 0.18036
+End of epoch 500, avg loss: 0.13022
+End of epoch 600, avg loss: 0.12895
+End of epoch 700, avg loss: 0.12842
+End of epoch 800, avg loss: 0.12821
+End of epoch 900, avg loss: 0.12808
+End of epoch 1000, avg loss: 0.12794
+End of epoch 1100, avg loss: 0.12778
+End of epoch 1200, avg loss: 0.12338
+End of epoch 1300, avg loss: 0.06715
+End of epoch 1400, avg loss: 0.06332
+End of epoch 1500, avg loss: 0.06203
+End of epoch 1600, avg loss: 0.05993
+End of epoch 1700, avg loss: 0.05910
+End of epoch 1800, avg loss: 0.05907
+End of epoch 1900, avg loss: 0.05871
+End of epoch 2000, avg loss: 0.05828
+End of epoch 2100, avg loss: 0.05845
+End of epoch 2200, avg loss: 0.05833
+End of epoch 2300, avg loss: 0.05825
+End of epoch 2400, avg loss: 0.05809
+End of epoch 2500, avg loss: 0.05788
+End of epoch 2600, avg loss: 0.05774
+End of epoch 2700, avg loss: 0.05875
+End of epoch 2800, avg loss: 0.05761
+End of epoch 2900, avg loss: 0.05795
+End of epoch 3000, avg loss: 0.05756
+End of epoch 3100, avg loss: 0.05768
+End of epoch 3200, avg loss: 0.05753
+End of epoch 3300, avg loss: 0.05755
+End of epoch 3400, avg loss: 0.05753
+End of epoch 3500, avg loss: 0.05878
+End of epoch 3600, avg loss: 0.05744
+End of epoch 3700, avg loss: 0.05746
+End of epoch 3800, avg loss: 0.05770
+End of epoch 3900, avg loss: 0.05749
+End of epoch 4000, avg loss: 0.05734
+End of epoch 4100, avg loss: 0.05771
+End of epoch 4200, avg loss: 0.06088
+End of epoch 4300, avg loss: 0.05675
+End of epoch 4400, avg loss: 0.05665
+End of epoch 4500, avg loss: 0.05688
+End of epoch 4600, avg loss: 0.05653
+End of epoch 4700, avg loss: 0.05677
+End of epoch 4800, avg loss: 0.05618
+End of epoch 4900, avg loss: 0.05632
+Last Epoch Loss: 0.055625744
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=2839927667
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.43120
+End of epoch 100, avg loss: 0.16696
+End of epoch 200, avg loss: 0.10647
+End of epoch 300, avg loss: 0.06679
+End of epoch 400, avg loss: 0.05662
+End of epoch 500, avg loss: 0.05610
+End of epoch 600, avg loss: 0.05480
+End of epoch 700, avg loss: 0.05447
+End of epoch 800, avg loss: 0.05421
+End of epoch 900, avg loss: 0.05354
+End of epoch 1000, avg loss: 0.05293
+End of epoch 1100, avg loss: 0.04969
+End of epoch 1200, avg loss: 0.04388
+End of epoch 1300, avg loss: 0.04064
+End of epoch 1400, avg loss: 0.03878
+End of epoch 1500, avg loss: 0.03561
+End of epoch 1600, avg loss: 0.03207
+End of epoch 1700, avg loss: 0.02959
+End of epoch 1800, avg loss: 0.02884
+End of epoch 1900, avg loss: 0.02826
+End of epoch 2000, avg loss: 0.02744
+End of epoch 2100, avg loss: 0.02669
+End of epoch 2200, avg loss: 0.02680
+End of epoch 2300, avg loss: 0.02690
+End of epoch 2400, avg loss: 0.02613
+End of epoch 2500, avg loss: 0.02623
+End of epoch 2600, avg loss: 0.02634
+End of epoch 2700, avg loss: 0.02604
+End of epoch 2800, avg loss: 0.02606
+End of epoch 2900, avg loss: 0.02566
+End of epoch 3000, avg loss: 0.02550
+End of epoch 3100, avg loss: 0.02593
+End of epoch 3200, avg loss: 0.02541
+End of epoch 3300, avg loss: 0.02600
+End of epoch 3400, avg loss: 0.02538
+End of epoch 3500, avg loss: 0.02589
+End of epoch 3600, avg loss: 0.02592
+End of epoch 3700, avg loss: 0.02522
+End of epoch 3800, avg loss: 0.02549
+End of epoch 3900, avg loss: 0.02589
+End of epoch 4000, avg loss: 0.02511
+End of epoch 4100, avg loss: 0.02521
+End of epoch 4200, avg loss: 0.02535
+End of epoch 4300, avg loss: 0.02564
+End of epoch 4400, avg loss: 0.02500
+End of epoch 4500, avg loss: 0.02526
+End of epoch 4600, avg loss: 0.02528
+End of epoch 4700, avg loss: 0.02541
+End of epoch 4800, avg loss: 0.02487
+End of epoch 4900, avg loss: 0.02511
+Last Epoch Loss: 0.024994098
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+Iteration 7, seed 705639710
+args.grid=11
+args.layers=4
+args.seed=705639710
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.37488
+End of epoch 100, avg loss: 0.18098
+End of epoch 200, avg loss: 0.18085
+End of epoch 300, avg loss: 0.18082
+End of epoch 400, avg loss: 0.18079
+End of epoch 500, avg loss: 0.18015
+End of epoch 600, avg loss: 0.13924
+End of epoch 700, avg loss: 0.07852
+End of epoch 800, avg loss: 0.06292
+End of epoch 900, avg loss: 0.06145
+End of epoch 1000, avg loss: 0.06076
+End of epoch 1100, avg loss: 0.06015
+End of epoch 1200, avg loss: 0.05588
+End of epoch 1300, avg loss: 0.05254
+End of epoch 1400, avg loss: 0.05132
+End of epoch 1500, avg loss: 0.05075
+End of epoch 1600, avg loss: 0.05012
+End of epoch 1700, avg loss: 0.04978
+End of epoch 1800, avg loss: 0.05008
+End of epoch 1900, avg loss: 0.04921
+End of epoch 2000, avg loss: 0.04846
+End of epoch 2100, avg loss: 0.04854
+End of epoch 2200, avg loss: 0.04836
+End of epoch 2300, avg loss: 0.04835
+End of epoch 2400, avg loss: 0.04817
+End of epoch 2500, avg loss: 0.04798
+End of epoch 2600, avg loss: 0.04809
+End of epoch 2700, avg loss: 0.04822
+End of epoch 2800, avg loss: 0.04785
+End of epoch 2900, avg loss: 0.04829
+End of epoch 3000, avg loss: 0.04776
+End of epoch 3100, avg loss: 0.04741
+End of epoch 3200, avg loss: 0.04751
+End of epoch 3300, avg loss: 0.04728
+End of epoch 3400, avg loss: 0.04726
+End of epoch 3500, avg loss: 0.04745
+End of epoch 3600, avg loss: 0.04722
+End of epoch 3700, avg loss: 0.04722
+End of epoch 3800, avg loss: 0.04720
+End of epoch 3900, avg loss: 0.04686
+End of epoch 4000, avg loss: 0.04677
+End of epoch 4100, avg loss: 0.04715
+End of epoch 4200, avg loss: 0.04660
+End of epoch 4300, avg loss: 0.04646
+End of epoch 4400, avg loss: 0.04636
+End of epoch 4500, avg loss: 0.04609
+End of epoch 4600, avg loss: 0.04602
+End of epoch 4700, avg loss: 0.04628
+End of epoch 4800, avg loss: 0.04595
+End of epoch 4900, avg loss: 0.04637
+Last Epoch Loss: 0.045664214
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=705639710
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.38530
+End of epoch 100, avg loss: 0.16775
+End of epoch 200, avg loss: 0.11425
+End of epoch 300, avg loss: 0.06586
+End of epoch 400, avg loss: 0.05771
+End of epoch 500, avg loss: 0.05601
+End of epoch 600, avg loss: 0.05500
+End of epoch 700, avg loss: 0.05448
+End of epoch 800, avg loss: 0.05463
+End of epoch 900, avg loss: 0.05346
+End of epoch 1000, avg loss: 0.05291
+End of epoch 1100, avg loss: 0.05262
+End of epoch 1200, avg loss: 0.05164
+End of epoch 1300, avg loss: 0.04975
+End of epoch 1400, avg loss: 0.04737
+End of epoch 1500, avg loss: 0.04079
+End of epoch 1600, avg loss: 0.03675
+End of epoch 1700, avg loss: 0.03487
+End of epoch 1800, avg loss: 0.03246
+End of epoch 1900, avg loss: 0.03076
+End of epoch 2000, avg loss: 0.02979
+End of epoch 2100, avg loss: 0.02848
+End of epoch 2200, avg loss: 0.02823
+End of epoch 2300, avg loss: 0.02844
+End of epoch 2400, avg loss: 0.02783
+End of epoch 2500, avg loss: 0.02788
+End of epoch 2600, avg loss: 0.02754
+End of epoch 2700, avg loss: 0.02679
+End of epoch 2800, avg loss: 0.02719
+End of epoch 2900, avg loss: 0.02684
+End of epoch 3000, avg loss: 0.02688
+End of epoch 3100, avg loss: 0.02675
+End of epoch 3200, avg loss: 0.02719
+End of epoch 3300, avg loss: 0.02683
+End of epoch 3400, avg loss: 0.02746
+End of epoch 3500, avg loss: 0.02670
+End of epoch 3600, avg loss: 0.02605
+End of epoch 3700, avg loss: 0.02598
+End of epoch 3800, avg loss: 0.02648
+End of epoch 3900, avg loss: 0.02570
+End of epoch 4000, avg loss: 0.02618
+End of epoch 4100, avg loss: 0.02626
+End of epoch 4200, avg loss: 0.02597
+End of epoch 4300, avg loss: 0.02579
+End of epoch 4400, avg loss: 0.02568
+End of epoch 4500, avg loss: 0.02560
+End of epoch 4600, avg loss: 0.02588
+End of epoch 4700, avg loss: 0.02584
+End of epoch 4800, avg loss: 0.02605
+End of epoch 4900, avg loss: 0.02595
+Last Epoch Loss: 0.025605835
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+Iteration 8, seed 1858448855
+args.grid=11
+args.layers=4
+args.seed=1858448855
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.34489
+End of epoch 100, avg loss: 0.18091
+End of epoch 200, avg loss: 0.18085
+End of epoch 300, avg loss: 0.18081
+End of epoch 400, avg loss: 0.18074
+End of epoch 500, avg loss: 0.13180
+End of epoch 600, avg loss: 0.11348
+End of epoch 700, avg loss: 0.06408
+End of epoch 800, avg loss: 0.06125
+End of epoch 900, avg loss: 0.06040
+End of epoch 1000, avg loss: 0.06047
+End of epoch 1100, avg loss: 0.05983
+End of epoch 1200, avg loss: 0.05952
+End of epoch 1300, avg loss: 0.05876
+End of epoch 1400, avg loss: 0.05837
+End of epoch 1500, avg loss: 0.05818
+End of epoch 1600, avg loss: 0.05778
+End of epoch 1700, avg loss: 0.05778
+End of epoch 1800, avg loss: 0.05732
+End of epoch 1900, avg loss: 0.05686
+End of epoch 2000, avg loss: 0.05547
+End of epoch 2100, avg loss: 0.05445
+End of epoch 2200, avg loss: 0.05310
+End of epoch 2300, avg loss: 0.05237
+End of epoch 2400, avg loss: 0.05142
+End of epoch 2500, avg loss: 0.05050
+End of epoch 2600, avg loss: 0.04959
+End of epoch 2700, avg loss: 0.04934
+End of epoch 2800, avg loss: 0.04883
+End of epoch 2900, avg loss: 0.04923
+End of epoch 3000, avg loss: 0.04858
+End of epoch 3100, avg loss: 0.04850
+End of epoch 3200, avg loss: 0.04815
+End of epoch 3300, avg loss: 0.04810
+End of epoch 3400, avg loss: 0.04807
+End of epoch 3500, avg loss: 0.04816
+End of epoch 3600, avg loss: 0.04799
+End of epoch 3700, avg loss: 0.04781
+End of epoch 3800, avg loss: 0.04780
+End of epoch 3900, avg loss: 0.04788
+End of epoch 4000, avg loss: 0.04813
+End of epoch 4100, avg loss: 0.04793
+End of epoch 4200, avg loss: 0.04779
+End of epoch 4300, avg loss: 0.04782
+End of epoch 4400, avg loss: 0.04868
+End of epoch 4500, avg loss: 0.04780
+End of epoch 4600, avg loss: 0.04771
+End of epoch 4700, avg loss: 0.04756
+End of epoch 4800, avg loss: 0.04743
+End of epoch 4900, avg loss: 0.04746
+Last Epoch Loss: 0.047398664
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=1858448855
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.40509
+End of epoch 100, avg loss: 0.18085
+End of epoch 200, avg loss: 0.16095
+End of epoch 300, avg loss: 0.09045
+End of epoch 400, avg loss: 0.06264
+End of epoch 500, avg loss: 0.05666
+End of epoch 600, avg loss: 0.05575
+End of epoch 700, avg loss: 0.05495
+End of epoch 800, avg loss: 0.05457
+End of epoch 900, avg loss: 0.05444
+End of epoch 1000, avg loss: 0.05416
+End of epoch 1100, avg loss: 0.05393
+End of epoch 1200, avg loss: 0.05345
+End of epoch 1300, avg loss: 0.05311
+End of epoch 1400, avg loss: 0.05109
+End of epoch 1500, avg loss: 0.04595
+End of epoch 1600, avg loss: 0.04301
+End of epoch 1700, avg loss: 0.04234
+End of epoch 1800, avg loss: 0.04158
+End of epoch 1900, avg loss: 0.04116
+End of epoch 2000, avg loss: 0.04134
+End of epoch 2100, avg loss: 0.04006
+End of epoch 2200, avg loss: 0.03938
+End of epoch 2300, avg loss: 0.03797
+End of epoch 2400, avg loss: 0.03595
+End of epoch 2500, avg loss: 0.03394
+End of epoch 2600, avg loss: 0.03157
+End of epoch 2700, avg loss: 0.03108
+End of epoch 2800, avg loss: 0.02924
+End of epoch 2900, avg loss: 0.02796
+End of epoch 3000, avg loss: 0.02838
+End of epoch 3100, avg loss: 0.02790
+End of epoch 3200, avg loss: 0.02722
+End of epoch 3300, avg loss: 0.02694
+End of epoch 3400, avg loss: 0.02763
+End of epoch 3500, avg loss: 0.02717
+End of epoch 3600, avg loss: 0.02736
+End of epoch 3700, avg loss: 0.02638
+End of epoch 3800, avg loss: 0.02654
+End of epoch 3900, avg loss: 0.02635
+End of epoch 4000, avg loss: 0.02667
+End of epoch 4100, avg loss: 0.02638
+End of epoch 4200, avg loss: 0.02621
+End of epoch 4300, avg loss: 0.02628
+End of epoch 4400, avg loss: 0.02608
+End of epoch 4500, avg loss: 0.02663
+End of epoch 4600, avg loss: 0.02621
+End of epoch 4700, avg loss: 0.02574
+End of epoch 4800, avg loss: 0.02565
+End of epoch 4900, avg loss: 0.02665
+Last Epoch Loss: 0.025687994
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+Iteration 9, seed 3463881757
+args.grid=11
+args.layers=4
+args.seed=3463881757
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.33274
+End of epoch 100, avg loss: 0.18066
+End of epoch 200, avg loss: 0.13214
+End of epoch 300, avg loss: 0.08507
+End of epoch 400, avg loss: 0.06155
+End of epoch 500, avg loss: 0.05968
+End of epoch 600, avg loss: 0.05847
+End of epoch 700, avg loss: 0.05815
+End of epoch 800, avg loss: 0.05796
+End of epoch 900, avg loss: 0.05738
+End of epoch 1000, avg loss: 0.05657
+End of epoch 1100, avg loss: 0.05633
+End of epoch 1200, avg loss: 0.05619
+End of epoch 1300, avg loss: 0.05590
+End of epoch 1400, avg loss: 0.05571
+End of epoch 1500, avg loss: 0.05566
+End of epoch 1600, avg loss: 0.05532
+End of epoch 1700, avg loss: 0.05523
+End of epoch 1800, avg loss: 0.05508
+End of epoch 1900, avg loss: 0.05483
+End of epoch 2000, avg loss: 0.05474
+End of epoch 2100, avg loss: 0.05500
+End of epoch 2200, avg loss: 0.05441
+End of epoch 2300, avg loss: 0.05420
+End of epoch 2400, avg loss: 0.05364
+End of epoch 2500, avg loss: 0.05303
+End of epoch 2600, avg loss: 0.05156
+End of epoch 2700, avg loss: 0.05061
+End of epoch 2800, avg loss: 0.05037
+End of epoch 2900, avg loss: 0.04750
+End of epoch 3000, avg loss: 0.04564
+End of epoch 3100, avg loss: 0.04665
+End of epoch 3200, avg loss: 0.04613
+End of epoch 3300, avg loss: 0.04355
+End of epoch 3400, avg loss: 0.04434
+End of epoch 3500, avg loss: 0.04306
+End of epoch 3600, avg loss: 0.04241
+End of epoch 3700, avg loss: 0.04197
+End of epoch 3800, avg loss: 0.04167
+End of epoch 3900, avg loss: 0.04143
+End of epoch 4000, avg loss: 0.04167
+End of epoch 4100, avg loss: 0.04066
+End of epoch 4200, avg loss: 0.04059
+End of epoch 4300, avg loss: 0.04006
+End of epoch 4400, avg loss: 0.04050
+End of epoch 4500, avg loss: 0.03985
+End of epoch 4600, avg loss: 0.03917
+End of epoch 4700, avg loss: 0.03963
+End of epoch 4800, avg loss: 0.03875
+End of epoch 4900, avg loss: 0.03908
+Last Epoch Loss: 0.03875316
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=3463881757
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.34173
+End of epoch 100, avg loss: 0.16995
+End of epoch 200, avg loss: 0.10946
+End of epoch 300, avg loss: 0.06008
+End of epoch 400, avg loss: 0.05694
+End of epoch 500, avg loss: 0.05602
+End of epoch 600, avg loss: 0.05490
+End of epoch 700, avg loss: 0.05432
+End of epoch 800, avg loss: 0.05279
+End of epoch 900, avg loss: 0.04688
+End of epoch 1000, avg loss: 0.04148
+End of epoch 1100, avg loss: 0.03892
+End of epoch 1200, avg loss: 0.03582
+End of epoch 1300, avg loss: 0.03368
+End of epoch 1400, avg loss: 0.03073
+End of epoch 1500, avg loss: 0.03052
+End of epoch 1600, avg loss: 0.02817
+End of epoch 1700, avg loss: 0.02826
+End of epoch 1800, avg loss: 0.02732
+End of epoch 1900, avg loss: 0.02670
+End of epoch 2000, avg loss: 0.02720
+End of epoch 2100, avg loss: 0.02628
+End of epoch 2200, avg loss: 0.02671
+End of epoch 2300, avg loss: 0.02703
+End of epoch 2400, avg loss: 0.02606
+End of epoch 2500, avg loss: 0.02653
+End of epoch 2600, avg loss: 0.02652
+End of epoch 2700, avg loss: 0.02573
+End of epoch 2800, avg loss: 0.02616
+End of epoch 2900, avg loss: 0.02583
+End of epoch 3000, avg loss: 0.02605
+End of epoch 3100, avg loss: 0.02595
+End of epoch 3200, avg loss: 0.02603
+End of epoch 3300, avg loss: 0.02549
+End of epoch 3400, avg loss: 0.02570
+End of epoch 3500, avg loss: 0.02525
+End of epoch 3600, avg loss: 0.02533
+End of epoch 3700, avg loss: 0.02556
+End of epoch 3800, avg loss: 0.02537
+End of epoch 3900, avg loss: 0.02539
+End of epoch 4000, avg loss: 0.02556
+End of epoch 4100, avg loss: 0.02514
+End of epoch 4200, avg loss: 0.02562
+End of epoch 4300, avg loss: 0.02587
+End of epoch 4400, avg loss: 0.02495
+End of epoch 4500, avg loss: 0.02540
+End of epoch 4600, avg loss: 0.02471
+End of epoch 4700, avg loss: 0.02509
+End of epoch 4800, avg loss: 0.02534
+End of epoch 4900, avg loss: 0.02516
+Last Epoch Loss: 0.024543636
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+Iteration 10, seed 1474576525
+args.grid=11
+args.layers=4
+args.seed=1474576525
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.33769
+End of epoch 100, avg loss: 0.18114
+End of epoch 200, avg loss: 0.18093
+End of epoch 300, avg loss: 0.18090
+End of epoch 400, avg loss: 0.18088
+End of epoch 500, avg loss: 0.18086
+End of epoch 600, avg loss: 0.18083
+End of epoch 700, avg loss: 0.17958
+End of epoch 800, avg loss: 0.14801
+End of epoch 900, avg loss: 0.09501
+End of epoch 1000, avg loss: 0.06422
+End of epoch 1100, avg loss: 0.06157
+End of epoch 1200, avg loss: 0.06043
+End of epoch 1300, avg loss: 0.06044
+End of epoch 1400, avg loss: 0.05975
+End of epoch 1500, avg loss: 0.06019
+End of epoch 1600, avg loss: 0.05950
+End of epoch 1700, avg loss: 0.05961
+End of epoch 1800, avg loss: 0.05923
+End of epoch 1900, avg loss: 0.05912
+End of epoch 2000, avg loss: 0.05906
+End of epoch 2100, avg loss: 0.05914
+End of epoch 2200, avg loss: 0.05896
+End of epoch 2300, avg loss: 0.05903
+End of epoch 2400, avg loss: 0.05926
+End of epoch 2500, avg loss: 0.05955
+End of epoch 2600, avg loss: 0.05870
+End of epoch 2700, avg loss: 0.05891
+End of epoch 2800, avg loss: 0.05848
+End of epoch 2900, avg loss: 0.05830
+End of epoch 3000, avg loss: 0.05816
+End of epoch 3100, avg loss: 0.05860
+End of epoch 3200, avg loss: 0.05810
+End of epoch 3300, avg loss: 0.05854
+End of epoch 3400, avg loss: 0.05568
+End of epoch 3500, avg loss: 0.05540
+End of epoch 3600, avg loss: 0.05555
+End of epoch 3700, avg loss: 0.05537
+End of epoch 3800, avg loss: 0.05537
+End of epoch 3900, avg loss: 0.05548
+End of epoch 4000, avg loss: 0.05557
+End of epoch 4100, avg loss: 0.05509
+End of epoch 4200, avg loss: 0.05553
+End of epoch 4300, avg loss: 0.05515
+End of epoch 4400, avg loss: 0.05542
+End of epoch 4500, avg loss: 0.05527
+End of epoch 4600, avg loss: 0.05507
+End of epoch 4700, avg loss: 0.05520
+End of epoch 4800, avg loss: 0.05504
+End of epoch 4900, avg loss: 0.05523
+Last Epoch Loss: 0.0552495
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=1474576525
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.35767
+End of epoch 100, avg loss: 0.16888
+End of epoch 200, avg loss: 0.16012
+End of epoch 300, avg loss: 0.08243
+End of epoch 400, avg loss: 0.05784
+End of epoch 500, avg loss: 0.05587
+End of epoch 600, avg loss: 0.05515
+End of epoch 700, avg loss: 0.05453
+End of epoch 800, avg loss: 0.05391
+End of epoch 900, avg loss: 0.05301
+End of epoch 1000, avg loss: 0.05301
+End of epoch 1100, avg loss: 0.05323
+End of epoch 1200, avg loss: 0.05099
+End of epoch 1300, avg loss: 0.04955
+End of epoch 1400, avg loss: 0.04793
+End of epoch 1500, avg loss: 0.04509
+End of epoch 1600, avg loss: 0.04353
+End of epoch 1700, avg loss: 0.04250
+End of epoch 1800, avg loss: 0.04191
+End of epoch 1900, avg loss: 0.04051
+End of epoch 2000, avg loss: 0.03940
+End of epoch 2100, avg loss: 0.03890
+End of epoch 2200, avg loss: 0.03773
+End of epoch 2300, avg loss: 0.03499
+End of epoch 2400, avg loss: 0.03289
+End of epoch 2500, avg loss: 0.03264
+End of epoch 2600, avg loss: 0.02921
+End of epoch 2700, avg loss: 0.02835
+End of epoch 2800, avg loss: 0.02821
+End of epoch 2900, avg loss: 0.02761
+End of epoch 3000, avg loss: 0.02750
+End of epoch 3100, avg loss: 0.02704
+End of epoch 3200, avg loss: 0.02693
+End of epoch 3300, avg loss: 0.02664
+End of epoch 3400, avg loss: 0.02675
+End of epoch 3500, avg loss: 0.02634
+End of epoch 3600, avg loss: 0.02614
+End of epoch 3700, avg loss: 0.02592
+End of epoch 3800, avg loss: 0.02628
+End of epoch 3900, avg loss: 0.02623
+End of epoch 4000, avg loss: 0.02595
+End of epoch 4100, avg loss: 0.02596
+End of epoch 4200, avg loss: 0.02608
+End of epoch 4300, avg loss: 0.02599
+End of epoch 4400, avg loss: 0.02617
+End of epoch 4500, avg loss: 0.02573
+End of epoch 4600, avg loss: 0.02614
+End of epoch 4700, avg loss: 0.02575
+End of epoch 4800, avg loss: 0.02542
+End of epoch 4900, avg loss: 0.02606
+Last Epoch Loss: 0.02545551
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+Iteration 11, seed 3994142495
+args.grid=11
+args.layers=4
+args.seed=3994142495
+args.epochs=5000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.34153
+End of epoch 100, avg loss: 0.18101
+End of epoch 200, avg loss: 0.18084
+End of epoch 300, avg loss: 0.18076
+End of epoch 400, avg loss: 0.14811
+End of epoch 500, avg loss: 0.12744
+End of epoch 600, avg loss: 0.12664
+End of epoch 700, avg loss: 0.09400
+End of epoch 800, avg loss: 0.06536
+End of epoch 900, avg loss: 0.06354
+End of epoch 1000, avg loss: 0.06229
+End of epoch 1100, avg loss: 0.06190
+End of epoch 1200, avg loss: 0.06179
+End of epoch 1300, avg loss: 0.06153
+End of epoch 1400, avg loss: 0.06049
+End of epoch 1500, avg loss: 0.05789
+End of epoch 1600, avg loss: 0.05758
+End of epoch 1700, avg loss: 0.05703
+End of epoch 1800, avg loss: 0.05686
+End of epoch 1900, avg loss: 0.05636
+End of epoch 2000, avg loss: 0.05710
+End of epoch 2100, avg loss: 0.05659
+End of epoch 2200, avg loss: 0.05568
+End of epoch 2300, avg loss: 0.05543
+End of epoch 2400, avg loss: 0.05517
+End of epoch 2500, avg loss: 0.05469
+End of epoch 2600, avg loss: 0.05426
+End of epoch 2700, avg loss: 0.05218
+End of epoch 2800, avg loss: 0.04999
+End of epoch 2900, avg loss: 0.04812
+End of epoch 3000, avg loss: 0.04742
+End of epoch 3100, avg loss: 0.04759
+End of epoch 3200, avg loss: 0.04671
+End of epoch 3300, avg loss: 0.04620
+End of epoch 3400, avg loss: 0.04603
+End of epoch 3500, avg loss: 0.04590
+End of epoch 3600, avg loss: 0.04635
+End of epoch 3700, avg loss: 0.04560
+End of epoch 3800, avg loss: 0.04552
+End of epoch 3900, avg loss: 0.04543
+End of epoch 4000, avg loss: 0.04542
+End of epoch 4100, avg loss: 0.04525
+End of epoch 4200, avg loss: 0.04516
+End of epoch 4300, avg loss: 0.04536
+End of epoch 4400, avg loss: 0.04489
+End of epoch 4500, avg loss: 0.04483
+End of epoch 4600, avg loss: 0.04509
+End of epoch 4700, avg loss: 0.04498
+End of epoch 4800, avg loss: 0.04481
+End of epoch 4900, avg loss: 0.04505
+Last Epoch Loss: 0.044914477
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+args.grid=11
+args.layers=4
+args.seed=3994142495
+args.epochs=5000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Data paths: mesh_101.npy tmesh_101.npy solution_trajectories_101.npy
+numtrajs=1000, trajsteps=401, trajpoints=101
+DOWNSAMPLE has been hardcoded to 10. Make sure your dataset has been generated on your desired mesh.
+End of epoch 0, avg loss: 0.35088
+End of epoch 100, avg loss: 0.16746
+End of epoch 200, avg loss: 0.10688
+End of epoch 300, avg loss: 0.06298
+End of epoch 400, avg loss: 0.05683
+End of epoch 500, avg loss: 0.05556
+End of epoch 600, avg loss: 0.05459
+End of epoch 700, avg loss: 0.05394
+End of epoch 800, avg loss: 0.05350
+End of epoch 900, avg loss: 0.05235
+End of epoch 1000, avg loss: 0.05114
+End of epoch 1100, avg loss: 0.05030
+End of epoch 1200, avg loss: 0.04656
+End of epoch 1300, avg loss: 0.04183
+End of epoch 1400, avg loss: 0.03772
+End of epoch 1500, avg loss: 0.03414
+End of epoch 1600, avg loss: 0.03255
+End of epoch 1700, avg loss: 0.03222
+End of epoch 1800, avg loss: 0.03055
+End of epoch 1900, avg loss: 0.02873
+End of epoch 2000, avg loss: 0.02864
+End of epoch 2100, avg loss: 0.02845
+End of epoch 2200, avg loss: 0.02868
+End of epoch 2300, avg loss: 0.02784
+End of epoch 2400, avg loss: 0.02690
+End of epoch 2500, avg loss: 0.02665
+End of epoch 2600, avg loss: 0.02708
+End of epoch 2700, avg loss: 0.02710
+End of epoch 2800, avg loss: 0.02684
+End of epoch 2900, avg loss: 0.02643
+End of epoch 3000, avg loss: 0.02697
+End of epoch 3100, avg loss: 0.02645
+End of epoch 3200, avg loss: 0.02582
+End of epoch 3300, avg loss: 0.02710
+End of epoch 3400, avg loss: 0.02607
+End of epoch 3500, avg loss: 0.02599
+End of epoch 3600, avg loss: 0.02601
+End of epoch 3700, avg loss: 0.02592
+End of epoch 3800, avg loss: 0.02591
+End of epoch 3900, avg loss: 0.02565
+End of epoch 4000, avg loss: 0.02648
+End of epoch 4100, avg loss: 0.02545
+End of epoch 4200, avg loss: 0.02573
+End of epoch 4300, avg loss: 0.02588
+End of epoch 4400, avg loss: 0.02614
+End of epoch 4500, avg loss: 0.02637
+End of epoch 4600, avg loss: 0.02546
+End of epoch 4700, avg loss: 0.02544
+End of epoch 4800, avg loss: 0.02532
+End of epoch 4900, avg loss: 0.02540
+Last Epoch Loss: 0.025627034
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=11,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[11,1],
+        bias=f32[11],
+        in_features=1,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[11,11],
+        bias=f32[11],
+        in_features=11,
+        out_features=11,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=11,
+    width_size=11,
+    depth=3
+  ),
+  bias=f32[1]
+)
+num_params_branch: 528
+num_params_trunk: 418
+total num params: 946
+==============================================================================
+                                JOB STATISTICS                                
+==============================================================================
+
+           JobId: 24802134
+      SubmitTime: 2026-11-24T23:49:20
+         EndTime: 2026-11-25T00:19:21
+         RunTime: 00:03:40
+       AllocTRES: cpu=1,mem=10G,node=1,billing=1
+       Partition: smp
+        NodeList: smp-n225
+         Command: /ihome/pgivi/jow243/code/qml4pde/CMLruns/slurm_burgers.sh
+
+==============================================================================
+ For more information use the command:
+   - `sacct -M smp -j 24802134 -S 2026-11-24T23:49:20 -E 2026-11-25T00:19:21`
+
+ To control the output of the above command:
+   - Add `--format=<field1,field2,etc>` with fields of interest
+   - See the list of all possible fields by running: `sacct --helpformat`
+==============================================================================

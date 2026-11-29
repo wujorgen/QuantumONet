@@ -1,0 +1,3 @@
+the following command interprets the /dev/urandom as 20 32 bit integers
+od -An -N80 -tu4 /dev/urandom | tr -s '[:space:]' '\n' | sed '/^$/d' > seeds.txt
+

@@ -1,0 +1,3290 @@
+Qubit index is 0
+Layer index is 2
+Current qubit is 8
+Current layer is 8
+Path to Python env: /ihome/pgivi/jow243/.conda/envs/mlenv/bin/python
+Iteration 0, seed 2550915199
+args.qubits=8
+args.layers=8
+args.seed=2550915199
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.32048
+First epoch: 110.654 s
+End of epoch 10, avg loss: 0.13778
+End of epoch 20, avg loss: 0.12371
+End of epoch 30, avg loss: 0.10345
+End of epoch 40, avg loss: 0.09073
+End of epoch 50, avg loss: 0.07720
+End of epoch 60, avg loss: 0.06615
+End of epoch 70, avg loss: 0.05631
+End of epoch 80, avg loss: 0.04845
+End of epoch 90, avg loss: 0.04103
+End of epoch 100, avg loss: 0.03417
+End of epoch 110, avg loss: 0.02805
+End of epoch 120, avg loss: 0.02261
+End of epoch 130, avg loss: 0.01822
+End of epoch 140, avg loss: 0.01530
+End of epoch 150, avg loss: 0.01339
+End of epoch 160, avg loss: 0.01190
+End of epoch 170, avg loss: 0.01071
+End of epoch 180, avg loss: 0.00972
+End of epoch 190, avg loss: 0.00890
+End of epoch 200, avg loss: 0.00820
+End of epoch 210, avg loss: 0.00760
+End of epoch 220, avg loss: 0.00708
+End of epoch 230, avg loss: 0.00662
+End of epoch 240, avg loss: 0.00621
+End of epoch 250, avg loss: 0.00584
+End of epoch 260, avg loss: 0.00551
+End of epoch 270, avg loss: 0.00521
+End of epoch 280, avg loss: 0.00493
+End of epoch 290, avg loss: 0.00468
+End of epoch 300, avg loss: 0.00446
+End of epoch 310, avg loss: 0.00428
+End of epoch 320, avg loss: 0.00409
+End of epoch 330, avg loss: 0.00397
+End of epoch 340, avg loss: 0.00381
+End of epoch 350, avg loss: 0.00374
+End of epoch 360, avg loss: 0.00358
+End of epoch 370, avg loss: 0.00373
+End of epoch 380, avg loss: 0.00353
+End of epoch 390, avg loss: 0.00332
+End of epoch 400, avg loss: 0.00325
+End of epoch 410, avg loss: 0.00351
+End of epoch 420, avg loss: 0.00311
+End of epoch 430, avg loss: 0.00305
+End of epoch 440, avg loss: 0.00333
+End of epoch 450, avg loss: 0.00293
+End of epoch 460, avg loss: 0.00296
+End of epoch 470, avg loss: 0.00327
+End of epoch 480, avg loss: 0.00298
+End of epoch 490, avg loss: 0.00285
+End of epoch 500, avg loss: 0.00278
+End of epoch 510, avg loss: 0.00274
+End of epoch 520, avg loss: 0.00271
+End of epoch 530, avg loss: 0.00268
+End of epoch 540, avg loss: 0.00265
+End of epoch 550, avg loss: 0.00262
+End of epoch 560, avg loss: 0.00260
+End of epoch 570, avg loss: 0.00258
+End of epoch 580, avg loss: 0.00255
+End of epoch 590, avg loss: 0.00253
+End of epoch 600, avg loss: 0.00251
+End of epoch 610, avg loss: 0.00248
+End of epoch 620, avg loss: 0.00246
+End of epoch 630, avg loss: 0.00244
+End of epoch 640, avg loss: 0.00241
+End of epoch 650, avg loss: 0.00239
+End of epoch 660, avg loss: 0.00237
+End of epoch 670, avg loss: 0.00235
+End of epoch 680, avg loss: 0.00233
+End of epoch 690, avg loss: 0.00231
+End of epoch 700, avg loss: 0.00229
+End of epoch 710, avg loss: 0.00228
+End of epoch 720, avg loss: 0.00226
+End of epoch 730, avg loss: 0.00224
+End of epoch 740, avg loss: 0.00223
+End of epoch 750, avg loss: 0.00221
+End of epoch 760, avg loss: 0.00219
+End of epoch 770, avg loss: 0.00218
+End of epoch 780, avg loss: 0.00217
+End of epoch 790, avg loss: 0.00215
+End of epoch 800, avg loss: 0.00214
+End of epoch 810, avg loss: 0.00212
+End of epoch 820, avg loss: 0.00211
+End of epoch 830, avg loss: 0.00210
+End of epoch 840, avg loss: 0.00209
+End of epoch 850, avg loss: 0.00208
+End of epoch 860, avg loss: 0.00207
+End of epoch 870, avg loss: 0.00205
+End of epoch 880, avg loss: 0.00204
+End of epoch 890, avg loss: 0.00203
+End of epoch 900, avg loss: 0.00202
+End of epoch 910, avg loss: 0.00201
+End of epoch 920, avg loss: 0.00200
+End of epoch 930, avg loss: 0.00199
+End of epoch 940, avg loss: 0.00198
+End of epoch 950, avg loss: 0.00197
+End of epoch 960, avg loss: 0.00197
+End of epoch 970, avg loss: 0.00196
+End of epoch 980, avg loss: 0.00195
+End of epoch 990, avg loss: 0.00194
+End of epoch 1000, avg loss: 0.00193
+End of epoch 1010, avg loss: 0.00192
+End of epoch 1020, avg loss: 0.00192
+End of epoch 1030, avg loss: 0.00191
+End of epoch 1040, avg loss: 0.00190
+End of epoch 1050, avg loss: 0.00189
+End of epoch 1060, avg loss: 0.00188
+End of epoch 1070, avg loss: 0.00188
+End of epoch 1080, avg loss: 0.00187
+End of epoch 1090, avg loss: 0.00186
+End of epoch 1100, avg loss: 0.00186
+End of epoch 1110, avg loss: 0.00185
+End of epoch 1120, avg loss: 0.00184
+End of epoch 1130, avg loss: 0.00184
+End of epoch 1140, avg loss: 0.00183
+End of epoch 1150, avg loss: 0.00182
+End of epoch 1160, avg loss: 0.00182
+End of epoch 1170, avg loss: 0.00181
+End of epoch 1180, avg loss: 0.00180
+End of epoch 1190, avg loss: 0.00180
+End of epoch 1200, avg loss: 0.00179
+End of epoch 1210, avg loss: 0.00178
+End of epoch 1220, avg loss: 0.00178
+End of epoch 1230, avg loss: 0.00177
+End of epoch 1240, avg loss: 0.00177
+End of epoch 1250, avg loss: 0.00176
+End of epoch 1260, avg loss: 0.00176
+End of epoch 1270, avg loss: 0.00175
+End of epoch 1280, avg loss: 0.00174
+End of epoch 1290, avg loss: 0.00174
+End of epoch 1300, avg loss: 0.00173
+End of epoch 1310, avg loss: 0.00173
+End of epoch 1320, avg loss: 0.00172
+End of epoch 1330, avg loss: 0.00172
+End of epoch 1340, avg loss: 0.00171
+End of epoch 1350, avg loss: 0.00171
+End of epoch 1360, avg loss: 0.00170
+End of epoch 1370, avg loss: 0.00170
+End of epoch 1380, avg loss: 0.00169
+End of epoch 1390, avg loss: 0.00169
+End of epoch 1400, avg loss: 0.00168
+End of epoch 1410, avg loss: 0.00172
+End of epoch 1420, avg loss: 0.00171
+End of epoch 1430, avg loss: 0.00170
+End of epoch 1440, avg loss: 0.00167
+End of epoch 1450, avg loss: 0.00165
+End of epoch 1460, avg loss: 0.00165
+End of epoch 1470, avg loss: 0.00165
+End of epoch 1480, avg loss: 0.00165
+End of epoch 1490, avg loss: 0.00164
+End of epoch 1500, avg loss: 0.00164
+End of epoch 1510, avg loss: 0.00163
+End of epoch 1520, avg loss: 0.00163
+End of epoch 1530, avg loss: 0.00162
+End of epoch 1540, avg loss: 0.00162
+End of epoch 1550, avg loss: 0.00162
+End of epoch 1560, avg loss: 0.00161
+End of epoch 1570, avg loss: 0.00161
+End of epoch 1580, avg loss: 0.00159
+End of epoch 1590, avg loss: 0.00158
+End of epoch 1600, avg loss: 0.00159
+End of epoch 1610, avg loss: 0.00159
+End of epoch 1620, avg loss: 0.00159
+End of epoch 1630, avg loss: 0.00158
+End of epoch 1640, avg loss: 0.00158
+End of epoch 1650, avg loss: 0.00158
+End of epoch 1660, avg loss: 0.00157
+End of epoch 1670, avg loss: 0.00157
+End of epoch 1680, avg loss: 0.00157
+End of epoch 1690, avg loss: 0.00156
+End of epoch 1700, avg loss: 0.00157
+End of epoch 1710, avg loss: 0.00156
+End of epoch 1720, avg loss: 0.00155
+End of epoch 1730, avg loss: 0.00155
+End of epoch 1740, avg loss: 0.00155
+End of epoch 1750, avg loss: 0.00154
+End of epoch 1760, avg loss: 0.00154
+End of epoch 1770, avg loss: 0.00154
+End of epoch 1780, avg loss: 0.00153
+End of epoch 1790, avg loss: 0.00153
+End of epoch 1800, avg loss: 0.00153
+End of epoch 1810, avg loss: 0.00152
+End of epoch 1820, avg loss: 0.00153
+End of epoch 1830, avg loss: 0.00151
+End of epoch 1840, avg loss: 0.00151
+End of epoch 1850, avg loss: 0.00151
+End of epoch 1860, avg loss: 0.00151
+End of epoch 1870, avg loss: 0.00151
+End of epoch 1880, avg loss: 0.00150
+End of epoch 1890, avg loss: 0.00150
+End of epoch 1900, avg loss: 0.00150
+End of epoch 1910, avg loss: 0.00149
+End of epoch 1920, avg loss: 0.00149
+End of epoch 1930, avg loss: 0.00149
+End of epoch 1940, avg loss: 0.00148
+End of epoch 1950, avg loss: 0.00148
+End of epoch 1960, avg loss: 0.00148
+End of epoch 1970, avg loss: 0.00148
+End of epoch 1980, avg loss: 0.00148
+End of epoch 1990, avg loss: 0.00147
+Remaining epochs: 97.137 s
+Last Epoch Loss: 0.0014691257
+0: ──RY(-0.133)──||─╭●──────────────||──RY(0.900)───||──RZ(0.652)──||──RY(-0.856)──||─╭●────── ···
+1: ──RY(-0.033)──||─╰X─╭●───────────||──RY(-0.495)──||──RZ(0.652)──||──RY(-0.492)──||─╰X─╭●─── ···
+2: ──RY(0.337)───||────╰X─╭●────────||──RY(-0.412)──||──RZ(0.652)──||──RY(-0.748)──||────╰X─╭● ···
+3: ──RY(-0.327)──||───────╰X─╭●─╭X──||──RY(0.555)───||──RZ(0.652)──||──RY(-0.042)──||───────╰X ···
+4: ──RY(-0.450)──||───────╭X─╰X─╰●──||──RY(0.775)───||──RZ(0.652)──||──RY(0.598)───||───────╭X ···
+5: ──RY(0.763)───||────╭X─╰●────────||──RY(-0.268)──||──RZ(0.652)──||──RY(0.718)───||────╭X─╰● ···
+6: ──RY(-0.495)──||─╭X─╰●───────────||──RY(-0.396)──||──RZ(0.652)──||──RY(-0.537)──||─╭X─╰●─── ···
+7: ──RY(-0.140)──||─╰●──────────────||──RY(-0.800)──||──RZ(0.652)──||──RY(0.309)───||─╰●────── ···
+
+0: ··· ────────||──RY(-0.085)──||──RZ(0.652)──||──RY(-0.544)──||─╭●──────────────||──RY(-0.416) ···
+1: ··· ────────||──RY(-0.364)──||──RZ(0.652)──||──RY(-0.176)──||─╰X─╭●───────────||──RY(0.847)─ ···
+2: ··· ────────||──RY(-0.362)──||──RZ(0.652)──||──RY(0.249)───||────╰X─╭●────────||──RY(-0.471) ···
+3: ··· ─╭●─╭X──||──RY(-0.401)──||──RZ(0.652)──||──RY(0.039)───||───────╰X─╭●─╭X──||──RY(-0.103) ···
+4: ··· ─╰X─╰●──||──RY(-0.283)──||──RZ(0.652)──||──RY(0.167)───||───────╭X─╰X─╰●──||──RY(-0.152) ···
+5: ··· ────────||──RY(-0.765)──||──RZ(0.652)──||──RY(-0.387)──||────╭X─╰●────────||──RY(0.680)─ ···
+6: ··· ────────||──RY(0.393)───||──RZ(0.652)──||──RY(-0.521)──||─╭X─╰●───────────||──RY(-0.106) ···
+7: ··· ────────||──RY(-0.437)──||──RZ(0.652)──||──RY(-0.261)──||─╰●──────────────||──RY(-0.704) ···
+
+0: ··· ──||──RZ(0.652)──||──RY(-0.201)──||─╭●──────────────||──RY(0.203)───||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(-0.549)──||─╰X─╭●───────────||──RY(-0.117)──||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(-0.129)──||────╰X─╭●────────||──RY(0.021)───||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(0.096)───||───────╰X─╭●─╭X──||──RY(-0.071)──||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(0.414)───||───────╭X─╰X─╰●──||──RY(-0.786)──||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(0.362)───||────╭X─╰●────────||──RY(-0.395)──||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(-0.083)──||─╭X─╰●───────────||──RY(-0.620)──||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(-0.396)──||─╰●──────────────||──RY(0.280)───||──RZ(0.652)──|| ···
+
+0: ··· ──RY(-0.081)──||─╭●──────────────||──RY(0.134)───||──RZ(0.652)──||──RY(-0.094)──||─╭●─── ···
+1: ··· ──RY(0.188)───||─╰X─╭●───────────||──RY(-0.585)──||──RZ(0.652)──||──RY(-0.272)──||─╰X─╭● ···
+2: ··· ──RY(-0.371)──||────╰X─╭●────────||──RY(0.509)───||──RZ(0.652)──||──RY(-0.984)──||────╰X ···
+3: ··· ──RY(0.442)───||───────╰X─╭●─╭X──||──RY(0.384)───||──RZ(0.652)──||──RY(0.021)───||────── ···
+4: ··· ──RY(-0.990)──||───────╭X─╰X─╰●──||──RY(0.213)───||──RZ(0.652)──||──RY(-0.139)──||────── ···
+5: ··· ──RY(-0.418)──||────╭X─╰●────────||──RY(-0.938)──||──RZ(0.652)──||──RY(-0.867)──||────╭X ···
+6: ··· ──RY(0.260)───||─╭X─╰●───────────||──RY(-0.521)──||──RZ(0.652)──||──RY(-0.550)──||─╭X─╰● ···
+7: ··· ──RY(-0.194)──||─╰●──────────────||──RY(-0.185)──||──RZ(0.652)──||──RY(0.120)───||─╰●─── ···
+
+0: ··· ───────────||──RY(-0.656)──||──RZ(0.652)──||──RY(0.597)───||─╭●──────────────|| ···
+1: ··· ───────────||──RY(0.461)───||──RZ(0.652)──||──RY(-0.131)──||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(1.049)───||──RZ(0.652)──||──RY(0.920)───||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(0.090)───||──RZ(0.652)──||──RY(0.538)───||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(0.129)───||──RZ(0.652)──||──RY(0.407)───||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(0.287)───||──RZ(0.652)──||──RY(0.526)───||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(-0.280)──||──RZ(0.652)──||──RY(0.352)───||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(-0.536)──||──RZ(0.652)──||──RY(-0.601)──||─╰●──────────────|| ···
+
+0: ··· ──RY(0.380)───||──RZ(0.652)──||──RY(-0.445)──||─╭●──────────────||──RY(-0.046)─┤  <Z>
+1: ··· ──RY(0.390)───||──RZ(0.652)──||──RY(0.225)───||─╰X─╭●───────────||──RY(0.103)──┤  <Z>
+2: ··· ──RY(0.496)───||──RZ(0.652)──||──RY(1.037)───||────╰X─╭●────────||──RY(-1.463)─┤  <Z>
+3: ··· ──RY(-1.514)──||──RZ(0.652)──||──RY(-0.832)──||───────╰X─╭●─╭X──||──RY(0.034)──┤  <Z>
+4: ··· ──RY(-0.227)──||──RZ(0.652)──||──RY(-0.151)──||───────╭X─╰X─╰●──||──RY(-0.217)─┤  <Z>
+5: ··· ──RY(-0.608)──||──RZ(0.652)──||──RY(0.525)───||────╭X─╰●────────||──RY(-0.517)─┤  <Z>
+6: ··· ──RY(-0.280)──||──RZ(0.652)──||──RY(-0.756)──||─╭X─╰●───────────||──RY(0.569)──┤  <Z>
+7: ··· ──RY(0.369)───||──RZ(0.652)──||──RY(0.551)───||─╰●──────────────||──RY(0.409)──┤  <Z>
+Iteration 1, seed 4226235457
+args.qubits=8
+args.layers=8
+args.seed=4226235457
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.44674
+First epoch: 112.134 s
+End of epoch 10, avg loss: 0.15716
+End of epoch 20, avg loss: 0.12511
+End of epoch 30, avg loss: 0.10092
+End of epoch 40, avg loss: 0.08031
+End of epoch 50, avg loss: 0.06405
+End of epoch 60, avg loss: 0.05206
+End of epoch 70, avg loss: 0.04201
+End of epoch 80, avg loss: 0.03439
+End of epoch 90, avg loss: 0.02787
+End of epoch 100, avg loss: 0.02222
+End of epoch 110, avg loss: 0.01808
+End of epoch 120, avg loss: 0.01524
+End of epoch 130, avg loss: 0.01323
+End of epoch 140, avg loss: 0.01176
+End of epoch 150, avg loss: 0.01058
+End of epoch 160, avg loss: 0.00963
+End of epoch 170, avg loss: 0.00885
+End of epoch 180, avg loss: 0.00820
+End of epoch 190, avg loss: 0.00766
+End of epoch 200, avg loss: 0.00721
+End of epoch 210, avg loss: 0.00683
+End of epoch 220, avg loss: 0.00651
+End of epoch 230, avg loss: 0.00624
+End of epoch 240, avg loss: 0.00600
+End of epoch 250, avg loss: 0.00579
+End of epoch 260, avg loss: 0.00560
+End of epoch 270, avg loss: 0.00542
+End of epoch 280, avg loss: 0.00526
+End of epoch 290, avg loss: 0.00511
+End of epoch 300, avg loss: 0.00498
+End of epoch 310, avg loss: 0.00484
+End of epoch 320, avg loss: 0.00475
+End of epoch 330, avg loss: 0.00464
+End of epoch 340, avg loss: 0.00456
+End of epoch 350, avg loss: 0.00437
+End of epoch 360, avg loss: 0.00453
+End of epoch 370, avg loss: 0.00435
+End of epoch 380, avg loss: 0.00413
+End of epoch 390, avg loss: 0.00401
+End of epoch 400, avg loss: 0.00418
+End of epoch 410, avg loss: 0.00389
+End of epoch 420, avg loss: 0.00378
+End of epoch 430, avg loss: 0.00398
+End of epoch 440, avg loss: 0.00366
+End of epoch 450, avg loss: 0.00360
+End of epoch 460, avg loss: 0.00381
+End of epoch 470, avg loss: 0.00347
+End of epoch 480, avg loss: 0.00388
+End of epoch 490, avg loss: 0.00336
+End of epoch 500, avg loss: 0.00376
+End of epoch 510, avg loss: 0.00329
+End of epoch 520, avg loss: 0.00323
+End of epoch 530, avg loss: 0.00323
+End of epoch 540, avg loss: 0.00327
+End of epoch 550, avg loss: 0.00329
+End of epoch 560, avg loss: 0.00328
+End of epoch 570, avg loss: 0.00324
+End of epoch 580, avg loss: 0.00319
+End of epoch 590, avg loss: 0.00314
+End of epoch 600, avg loss: 0.00310
+End of epoch 610, avg loss: 0.00306
+End of epoch 620, avg loss: 0.00302
+End of epoch 630, avg loss: 0.00299
+End of epoch 640, avg loss: 0.00295
+End of epoch 650, avg loss: 0.00293
+End of epoch 660, avg loss: 0.00290
+End of epoch 670, avg loss: 0.00287
+End of epoch 680, avg loss: 0.00285
+End of epoch 690, avg loss: 0.00283
+End of epoch 700, avg loss: 0.00281
+End of epoch 710, avg loss: 0.00278
+End of epoch 720, avg loss: 0.00276
+End of epoch 730, avg loss: 0.00274
+End of epoch 740, avg loss: 0.00272
+End of epoch 750, avg loss: 0.00271
+End of epoch 760, avg loss: 0.00269
+End of epoch 770, avg loss: 0.00267
+End of epoch 780, avg loss: 0.00265
+End of epoch 790, avg loss: 0.00264
+End of epoch 800, avg loss: 0.00262
+End of epoch 810, avg loss: 0.00261
+End of epoch 820, avg loss: 0.00259
+End of epoch 830, avg loss: 0.00257
+End of epoch 840, avg loss: 0.00256
+End of epoch 850, avg loss: 0.00255
+End of epoch 860, avg loss: 0.00253
+End of epoch 870, avg loss: 0.00252
+End of epoch 880, avg loss: 0.00250
+End of epoch 890, avg loss: 0.00249
+End of epoch 900, avg loss: 0.00248
+End of epoch 910, avg loss: 0.00246
+End of epoch 920, avg loss: 0.00245
+End of epoch 930, avg loss: 0.00244
+End of epoch 940, avg loss: 0.00243
+End of epoch 950, avg loss: 0.00242
+End of epoch 960, avg loss: 0.00240
+End of epoch 970, avg loss: 0.00239
+End of epoch 980, avg loss: 0.00238
+End of epoch 990, avg loss: 0.00237
+End of epoch 1000, avg loss: 0.00236
+End of epoch 1010, avg loss: 0.00235
+End of epoch 1020, avg loss: 0.00234
+End of epoch 1030, avg loss: 0.00233
+End of epoch 1040, avg loss: 0.00231
+End of epoch 1050, avg loss: 0.00230
+End of epoch 1060, avg loss: 0.00229
+End of epoch 1070, avg loss: 0.00228
+End of epoch 1080, avg loss: 0.00227
+End of epoch 1090, avg loss: 0.00226
+End of epoch 1100, avg loss: 0.00225
+End of epoch 1110, avg loss: 0.00224
+End of epoch 1120, avg loss: 0.00223
+End of epoch 1130, avg loss: 0.00222
+End of epoch 1140, avg loss: 0.00222
+End of epoch 1150, avg loss: 0.00221
+End of epoch 1160, avg loss: 0.00220
+End of epoch 1170, avg loss: 0.00219
+End of epoch 1180, avg loss: 0.00218
+End of epoch 1190, avg loss: 0.00217
+End of epoch 1200, avg loss: 0.00216
+End of epoch 1210, avg loss: 0.00215
+End of epoch 1220, avg loss: 0.00214
+End of epoch 1230, avg loss: 0.00213
+End of epoch 1240, avg loss: 0.00213
+End of epoch 1250, avg loss: 0.00212
+End of epoch 1260, avg loss: 0.00211
+End of epoch 1270, avg loss: 0.00210
+End of epoch 1280, avg loss: 0.00209
+End of epoch 1290, avg loss: 0.00209
+End of epoch 1300, avg loss: 0.00208
+End of epoch 1310, avg loss: 0.00207
+End of epoch 1320, avg loss: 0.00206
+End of epoch 1330, avg loss: 0.00205
+End of epoch 1340, avg loss: 0.00205
+End of epoch 1350, avg loss: 0.00204
+End of epoch 1360, avg loss: 0.00203
+End of epoch 1370, avg loss: 0.00203
+End of epoch 1380, avg loss: 0.00202
+End of epoch 1390, avg loss: 0.00201
+End of epoch 1400, avg loss: 0.00200
+End of epoch 1410, avg loss: 0.00200
+End of epoch 1420, avg loss: 0.00199
+End of epoch 1430, avg loss: 0.00198
+End of epoch 1440, avg loss: 0.00198
+End of epoch 1450, avg loss: 0.00197
+End of epoch 1460, avg loss: 0.00196
+End of epoch 1470, avg loss: 0.00196
+End of epoch 1480, avg loss: 0.00195
+End of epoch 1490, avg loss: 0.00195
+End of epoch 1500, avg loss: 0.00194
+End of epoch 1510, avg loss: 0.00193
+End of epoch 1520, avg loss: 0.00193
+End of epoch 1530, avg loss: 0.00192
+End of epoch 1540, avg loss: 0.00192
+End of epoch 1550, avg loss: 0.00191
+End of epoch 1560, avg loss: 0.00191
+End of epoch 1570, avg loss: 0.00190
+End of epoch 1580, avg loss: 0.00189
+End of epoch 1590, avg loss: 0.00189
+End of epoch 1600, avg loss: 0.00188
+End of epoch 1610, avg loss: 0.00188
+End of epoch 1620, avg loss: 0.00187
+End of epoch 1630, avg loss: 0.00187
+End of epoch 1640, avg loss: 0.00186
+End of epoch 1650, avg loss: 0.00186
+End of epoch 1660, avg loss: 0.00185
+End of epoch 1670, avg loss: 0.00185
+End of epoch 1680, avg loss: 0.00185
+End of epoch 1690, avg loss: 0.00184
+End of epoch 1700, avg loss: 0.00184
+End of epoch 1710, avg loss: 0.00183
+End of epoch 1720, avg loss: 0.00183
+End of epoch 1730, avg loss: 0.00182
+End of epoch 1740, avg loss: 0.00182
+End of epoch 1750, avg loss: 0.00181
+End of epoch 1760, avg loss: 0.00181
+End of epoch 1770, avg loss: 0.00181
+End of epoch 1780, avg loss: 0.00180
+End of epoch 1790, avg loss: 0.00180
+End of epoch 1800, avg loss: 0.00179
+End of epoch 1810, avg loss: 0.00179
+End of epoch 1820, avg loss: 0.00179
+End of epoch 1830, avg loss: 0.00178
+End of epoch 1840, avg loss: 0.00178
+End of epoch 1850, avg loss: 0.00177
+End of epoch 1860, avg loss: 0.00177
+End of epoch 1870, avg loss: 0.00177
+End of epoch 1880, avg loss: 0.00176
+End of epoch 1890, avg loss: 0.00176
+End of epoch 1900, avg loss: 0.00176
+End of epoch 1910, avg loss: 0.00175
+End of epoch 1920, avg loss: 0.00174
+End of epoch 1930, avg loss: 0.00174
+End of epoch 1940, avg loss: 0.00174
+End of epoch 1950, avg loss: 0.00174
+End of epoch 1960, avg loss: 0.00174
+End of epoch 1970, avg loss: 0.00173
+End of epoch 1980, avg loss: 0.00173
+End of epoch 1990, avg loss: 0.00173
+Remaining epochs: 96.914 s
+Last Epoch Loss: 0.0017246286
+0: ──RY(-0.059)──||─╭●──────────────||──RY(-0.535)──||──RZ(0.652)──||──RY(0.551)───||─╭●────── ···
+1: ──RY(-0.038)──||─╰X─╭●───────────||──RY(-0.061)──||──RZ(0.652)──||──RY(-0.133)──||─╰X─╭●─── ···
+2: ──RY(0.054)───||────╰X─╭●────────||──RY(-0.126)──||──RZ(0.652)──||──RY(-0.529)──||────╰X─╭● ···
+3: ──RY(-0.159)──||───────╰X─╭●─╭X──||──RY(-0.350)──||──RZ(0.652)──||──RY(0.441)───||───────╰X ···
+4: ──RY(0.419)───||───────╭X─╰X─╰●──||──RY(-0.755)──||──RZ(0.652)──||──RY(0.452)───||───────╭X ···
+5: ──RY(-0.312)──||────╭X─╰●────────||──RY(-0.081)──||──RZ(0.652)──||──RY(0.339)───||────╭X─╰● ···
+6: ──RY(0.317)───||─╭X─╰●───────────||──RY(0.156)───||──RZ(0.652)──||──RY(-0.511)──||─╭X─╰●─── ···
+7: ──RY(-0.349)──||─╰●──────────────||──RY(-0.397)──||──RZ(0.652)──||──RY(0.189)───||─╰●────── ···
+
+0: ··· ────────||──RY(0.397)───||──RZ(0.652)──||──RY(0.160)───||─╭●──────────────||──RY(0.725)─ ···
+1: ··· ────────||──RY(-0.438)──||──RZ(0.652)──||──RY(0.145)───||─╰X─╭●───────────||──RY(-0.069) ···
+2: ··· ────────||──RY(-0.396)──||──RZ(0.652)──||──RY(-0.137)──||────╰X─╭●────────||──RY(0.280)─ ···
+3: ··· ─╭●─╭X──||──RY(-0.753)──||──RZ(0.652)──||──RY(-0.094)──||───────╰X─╭●─╭X──||──RY(-0.074) ···
+4: ··· ─╰X─╰●──||──RY(0.542)───||──RZ(0.652)──||──RY(0.148)───||───────╭X─╰X─╰●──||──RY(-0.184) ···
+5: ··· ────────||──RY(-0.012)──||──RZ(0.652)──||──RY(0.042)───||────╭X─╰●────────||──RY(0.497)─ ···
+6: ··· ────────||──RY(-0.460)──||──RZ(0.652)──||──RY(-0.004)──||─╭X─╰●───────────||──RY(-0.512) ···
+7: ··· ────────||──RY(-0.260)──||──RZ(0.652)──||──RY(-0.290)──||─╰●──────────────||──RY(-0.095) ···
+
+0: ··· ──||──RZ(0.652)──||──RY(-0.234)──||─╭●──────────────||──RY(-0.273)──||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(0.147)───||─╰X─╭●───────────||──RY(-0.081)──||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(0.584)───||────╰X─╭●────────||──RY(-0.053)──||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(-1.033)──||───────╰X─╭●─╭X──||──RY(0.218)───||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(0.178)───||───────╭X─╰X─╰●──||──RY(0.501)───||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(0.682)───||────╭X─╰●────────||──RY(0.020)───||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(-0.108)──||─╭X─╰●───────────||──RY(0.781)───||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(-0.589)──||─╰●──────────────||──RY(0.334)───||──RZ(0.652)──|| ···
+
+0: ··· ──RY(-0.597)──||─╭●──────────────||──RY(-0.050)──||──RZ(0.652)──||──RY(0.458)───||─╭●─── ···
+1: ··· ──RY(0.382)───||─╰X─╭●───────────||──RY(-0.087)──||──RZ(0.652)──||──RY(-0.268)──||─╰X─╭● ···
+2: ··· ──RY(0.839)───||────╰X─╭●────────||──RY(-0.688)──||──RZ(0.652)──||──RY(0.149)───||────╰X ···
+3: ··· ──RY(0.366)───||───────╰X─╭●─╭X──||──RY(0.235)───||──RZ(0.652)──||──RY(0.565)───||────── ···
+4: ··· ──RY(0.409)───||───────╭X─╰X─╰●──||──RY(0.329)───||──RZ(0.652)──||──RY(-0.620)──||────── ···
+5: ··· ──RY(-0.084)──||────╭X─╰●────────||──RY(-0.585)──||──RZ(0.652)──||──RY(-0.525)──||────╭X ···
+6: ··· ──RY(0.389)───||─╭X─╰●───────────||──RY(-0.129)──||──RZ(0.652)──||──RY(0.428)───||─╭X─╰● ···
+7: ··· ──RY(-0.009)──||─╰●──────────────||──RY(0.520)───||──RZ(0.652)──||──RY(0.186)───||─╰●─── ···
+
+0: ··· ───────────||──RY(-0.037)──||──RZ(0.652)──||──RY(0.181)───||─╭●──────────────|| ···
+1: ··· ───────────||──RY(-0.137)──||──RZ(0.652)──||──RY(0.014)───||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(1.237)───||──RZ(0.652)──||──RY(-0.852)──||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(0.200)───||──RZ(0.652)──||──RY(0.611)───||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(-0.787)──||──RZ(0.652)──||──RY(0.228)───||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(-0.272)──||──RZ(0.652)──||──RY(0.339)───||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(0.505)───||──RZ(0.652)──||──RY(0.440)───||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(-0.521)──||──RZ(0.652)──||──RY(-0.683)──||─╰●──────────────|| ···
+
+0: ··· ──RY(-0.264)──||──RZ(0.652)──||──RY(0.336)───||─╭●──────────────||──RY(-0.248)─┤  <Z>
+1: ··· ──RY(-0.053)──||──RZ(0.652)──||──RY(0.312)───||─╰X─╭●───────────||──RY(-0.366)─┤  <Z>
+2: ··· ──RY(0.874)───||──RZ(0.652)──||──RY(0.489)───||────╰X─╭●────────||──RY(-0.898)─┤  <Z>
+3: ··· ──RY(0.370)───||──RZ(0.652)──||──RY(0.468)───||───────╰X─╭●─╭X──||──RY(-0.745)─┤  <Z>
+4: ··· ──RY(-0.421)──||──RZ(0.652)──||──RY(0.347)───||───────╭X─╰X─╰●──||──RY(0.783)──┤  <Z>
+5: ··· ──RY(-0.263)──||──RZ(0.652)──||──RY(0.556)───||────╭X─╰●────────||──RY(0.311)──┤  <Z>
+6: ··· ──RY(0.140)───||──RZ(0.652)──||──RY(0.412)───||─╭X─╰●───────────||──RY(0.199)──┤  <Z>
+7: ··· ──RY(0.236)───||──RZ(0.652)──||──RY(-0.433)──||─╰●──────────────||──RY(0.549)──┤  <Z>
+Iteration 2, seed 2256780430
+args.qubits=8
+args.layers=8
+args.seed=2256780430
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.48344
+First epoch: 108.786 s
+End of epoch 10, avg loss: 0.18733
+End of epoch 20, avg loss: 0.12794
+End of epoch 30, avg loss: 0.11963
+End of epoch 40, avg loss: 0.10098
+End of epoch 50, avg loss: 0.09229
+End of epoch 60, avg loss: 0.08132
+End of epoch 70, avg loss: 0.07235
+End of epoch 80, avg loss: 0.06386
+End of epoch 90, avg loss: 0.05557
+End of epoch 100, avg loss: 0.04852
+End of epoch 110, avg loss: 0.04302
+End of epoch 120, avg loss: 0.03817
+End of epoch 130, avg loss: 0.03337
+End of epoch 140, avg loss: 0.02887
+End of epoch 150, avg loss: 0.02504
+End of epoch 160, avg loss: 0.02191
+End of epoch 170, avg loss: 0.01938
+End of epoch 180, avg loss: 0.01729
+End of epoch 190, avg loss: 0.01558
+End of epoch 200, avg loss: 0.01421
+End of epoch 210, avg loss: 0.01307
+End of epoch 220, avg loss: 0.01213
+End of epoch 230, avg loss: 0.01134
+End of epoch 240, avg loss: 0.01068
+End of epoch 250, avg loss: 0.01011
+End of epoch 260, avg loss: 0.00960
+End of epoch 270, avg loss: 0.00914
+End of epoch 280, avg loss: 0.00872
+End of epoch 290, avg loss: 0.00832
+End of epoch 300, avg loss: 0.00796
+End of epoch 310, avg loss: 0.00761
+End of epoch 320, avg loss: 0.00728
+End of epoch 330, avg loss: 0.00697
+End of epoch 340, avg loss: 0.00668
+End of epoch 350, avg loss: 0.00640
+End of epoch 360, avg loss: 0.00646
+End of epoch 370, avg loss: 0.00610
+End of epoch 380, avg loss: 0.00572
+End of epoch 390, avg loss: 0.00552
+End of epoch 400, avg loss: 0.00532
+End of epoch 410, avg loss: 0.00516
+End of epoch 420, avg loss: 0.00505
+End of epoch 430, avg loss: 0.00499
+End of epoch 440, avg loss: 0.00473
+End of epoch 450, avg loss: 0.00454
+End of epoch 460, avg loss: 0.00446
+End of epoch 470, avg loss: 0.00461
+End of epoch 480, avg loss: 0.00422
+End of epoch 490, avg loss: 0.00408
+End of epoch 500, avg loss: 0.00419
+End of epoch 510, avg loss: 0.00398
+End of epoch 520, avg loss: 0.00379
+End of epoch 530, avg loss: 0.00401
+End of epoch 540, avg loss: 0.00362
+End of epoch 550, avg loss: 0.00355
+End of epoch 560, avg loss: 0.00347
+End of epoch 570, avg loss: 0.00340
+End of epoch 580, avg loss: 0.00368
+End of epoch 590, avg loss: 0.00372
+End of epoch 600, avg loss: 0.00358
+End of epoch 610, avg loss: 0.00342
+End of epoch 620, avg loss: 0.00330
+End of epoch 630, avg loss: 0.00322
+End of epoch 640, avg loss: 0.00316
+End of epoch 650, avg loss: 0.00311
+End of epoch 660, avg loss: 0.00308
+End of epoch 670, avg loss: 0.00305
+End of epoch 680, avg loss: 0.00302
+End of epoch 690, avg loss: 0.00299
+End of epoch 700, avg loss: 0.00297
+End of epoch 710, avg loss: 0.00294
+End of epoch 720, avg loss: 0.00291
+End of epoch 730, avg loss: 0.00288
+End of epoch 740, avg loss: 0.00285
+End of epoch 750, avg loss: 0.00283
+End of epoch 760, avg loss: 0.00280
+End of epoch 770, avg loss: 0.00278
+End of epoch 780, avg loss: 0.00275
+End of epoch 790, avg loss: 0.00273
+End of epoch 800, avg loss: 0.00271
+End of epoch 810, avg loss: 0.00269
+End of epoch 820, avg loss: 0.00267
+End of epoch 830, avg loss: 0.00265
+End of epoch 840, avg loss: 0.00263
+End of epoch 850, avg loss: 0.00261
+End of epoch 860, avg loss: 0.00259
+End of epoch 870, avg loss: 0.00258
+End of epoch 880, avg loss: 0.00256
+End of epoch 890, avg loss: 0.00254
+End of epoch 900, avg loss: 0.00253
+End of epoch 910, avg loss: 0.00251
+End of epoch 920, avg loss: 0.00250
+End of epoch 930, avg loss: 0.00248
+End of epoch 940, avg loss: 0.00247
+End of epoch 950, avg loss: 0.00245
+End of epoch 960, avg loss: 0.00244
+End of epoch 970, avg loss: 0.00242
+End of epoch 980, avg loss: 0.00241
+End of epoch 990, avg loss: 0.00240
+End of epoch 1000, avg loss: 0.00238
+End of epoch 1010, avg loss: 0.00237
+End of epoch 1020, avg loss: 0.00236
+End of epoch 1030, avg loss: 0.00234
+End of epoch 1040, avg loss: 0.00233
+End of epoch 1050, avg loss: 0.00232
+End of epoch 1060, avg loss: 0.00231
+End of epoch 1070, avg loss: 0.00230
+End of epoch 1080, avg loss: 0.00229
+End of epoch 1090, avg loss: 0.00227
+End of epoch 1100, avg loss: 0.00226
+End of epoch 1110, avg loss: 0.00225
+End of epoch 1120, avg loss: 0.00224
+End of epoch 1130, avg loss: 0.00223
+End of epoch 1140, avg loss: 0.00222
+End of epoch 1150, avg loss: 0.00221
+End of epoch 1160, avg loss: 0.00220
+End of epoch 1170, avg loss: 0.00219
+End of epoch 1180, avg loss: 0.00218
+End of epoch 1190, avg loss: 0.00218
+End of epoch 1200, avg loss: 0.00217
+End of epoch 1210, avg loss: 0.00216
+End of epoch 1220, avg loss: 0.00215
+End of epoch 1230, avg loss: 0.00214
+End of epoch 1240, avg loss: 0.00213
+End of epoch 1250, avg loss: 0.00212
+End of epoch 1260, avg loss: 0.00211
+End of epoch 1270, avg loss: 0.00211
+End of epoch 1280, avg loss: 0.00210
+End of epoch 1290, avg loss: 0.00209
+End of epoch 1300, avg loss: 0.00208
+End of epoch 1310, avg loss: 0.00207
+End of epoch 1320, avg loss: 0.00207
+End of epoch 1330, avg loss: 0.00206
+End of epoch 1340, avg loss: 0.00205
+End of epoch 1350, avg loss: 0.00205
+End of epoch 1360, avg loss: 0.00204
+End of epoch 1370, avg loss: 0.00203
+End of epoch 1380, avg loss: 0.00202
+End of epoch 1390, avg loss: 0.00202
+End of epoch 1400, avg loss: 0.00201
+End of epoch 1410, avg loss: 0.00200
+End of epoch 1420, avg loss: 0.00200
+End of epoch 1430, avg loss: 0.00199
+End of epoch 1440, avg loss: 0.00199
+End of epoch 1450, avg loss: 0.00198
+End of epoch 1460, avg loss: 0.00197
+End of epoch 1470, avg loss: 0.00197
+End of epoch 1480, avg loss: 0.00196
+End of epoch 1490, avg loss: 0.00196
+End of epoch 1500, avg loss: 0.00195
+End of epoch 1510, avg loss: 0.00194
+End of epoch 1520, avg loss: 0.00194
+End of epoch 1530, avg loss: 0.00193
+End of epoch 1540, avg loss: 0.00193
+End of epoch 1550, avg loss: 0.00192
+End of epoch 1560, avg loss: 0.00192
+End of epoch 1570, avg loss: 0.00191
+End of epoch 1580, avg loss: 0.00191
+End of epoch 1590, avg loss: 0.00190
+End of epoch 1600, avg loss: 0.00190
+End of epoch 1610, avg loss: 0.00189
+End of epoch 1620, avg loss: 0.00189
+End of epoch 1630, avg loss: 0.00188
+End of epoch 1640, avg loss: 0.00188
+End of epoch 1650, avg loss: 0.00187
+End of epoch 1660, avg loss: 0.00187
+End of epoch 1670, avg loss: 0.00186
+End of epoch 1680, avg loss: 0.00186
+End of epoch 1690, avg loss: 0.00185
+End of epoch 1700, avg loss: 0.00185
+End of epoch 1710, avg loss: 0.00184
+End of epoch 1720, avg loss: 0.00184
+End of epoch 1730, avg loss: 0.00183
+End of epoch 1740, avg loss: 0.00183
+End of epoch 1750, avg loss: 0.00183
+End of epoch 1760, avg loss: 0.00182
+End of epoch 1770, avg loss: 0.00182
+End of epoch 1780, avg loss: 0.00181
+End of epoch 1790, avg loss: 0.00181
+End of epoch 1800, avg loss: 0.00180
+End of epoch 1810, avg loss: 0.00180
+End of epoch 1820, avg loss: 0.00180
+End of epoch 1830, avg loss: 0.00179
+End of epoch 1840, avg loss: 0.00179
+End of epoch 1850, avg loss: 0.00178
+End of epoch 1860, avg loss: 0.00178
+End of epoch 1870, avg loss: 0.00178
+End of epoch 1880, avg loss: 0.00177
+End of epoch 1890, avg loss: 0.00177
+End of epoch 1900, avg loss: 0.00177
+End of epoch 1910, avg loss: 0.00176
+End of epoch 1920, avg loss: 0.00176
+End of epoch 1930, avg loss: 0.00175
+End of epoch 1940, avg loss: 0.00175
+End of epoch 1950, avg loss: 0.00175
+End of epoch 1960, avg loss: 0.00174
+End of epoch 1970, avg loss: 0.00174
+End of epoch 1980, avg loss: 0.00174
+End of epoch 1990, avg loss: 0.00173
+Remaining epochs: 98.582 s
+Last Epoch Loss: 0.0017307114
+0: ──RY(0.546)───||─╭●──────────────||──RY(-0.421)──||──RZ(0.652)──||──RY(0.559)───||─╭●────── ···
+1: ──RY(0.394)───||─╰X─╭●───────────||──RY(0.849)───||──RZ(0.652)──||──RY(-0.286)──||─╰X─╭●─── ···
+2: ──RY(0.634)───||────╰X─╭●────────||──RY(0.258)───||──RZ(0.652)──||──RY(-0.094)──||────╰X─╭● ···
+3: ──RY(-0.586)──||───────╰X─╭●─╭X──||──RY(0.775)───||──RZ(0.652)──||──RY(-0.321)──||───────╰X ···
+4: ──RY(0.151)───||───────╭X─╰X─╰●──||──RY(-0.544)──||──RZ(0.652)──||──RY(-0.382)──||───────╭X ···
+5: ──RY(0.279)───||────╭X─╰●────────||──RY(-0.345)──||──RZ(0.652)──||──RY(0.182)───||────╭X─╰● ···
+6: ──RY(0.251)───||─╭X─╰●───────────||──RY(-0.043)──||──RZ(0.652)──||──RY(-0.022)──||─╭X─╰●─── ···
+7: ──RY(-0.476)──||─╰●──────────────||──RY(0.296)───||──RZ(0.652)──||──RY(-0.114)──||─╰●────── ···
+
+0: ··· ────────||──RY(-0.555)──||──RZ(0.652)──||──RY(-0.340)──||─╭●──────────────||──RY(-0.835) ···
+1: ··· ────────||──RY(0.292)───||──RZ(0.652)──||──RY(0.017)───||─╰X─╭●───────────||──RY(0.696)─ ···
+2: ··· ────────||──RY(0.430)───||──RZ(0.652)──||──RY(-0.302)──||────╰X─╭●────────||──RY(-0.004) ···
+3: ··· ─╭●─╭X──||──RY(-0.927)──||──RZ(0.652)──||──RY(-0.225)──||───────╰X─╭●─╭X──||──RY(-0.522) ···
+4: ··· ─╰X─╰●──||──RY(-0.852)──||──RZ(0.652)──||──RY(0.177)───||───────╭X─╰X─╰●──||──RY(0.927)─ ···
+5: ··· ────────||──RY(0.330)───||──RZ(0.652)──||──RY(-0.227)──||────╭X─╰●────────||──RY(0.393)─ ···
+6: ··· ────────||──RY(0.672)───||──RZ(0.652)──||──RY(-0.514)──||─╭X─╰●───────────||──RY(0.105)─ ···
+7: ··· ────────||──RY(0.428)───||──RZ(0.652)──||──RY(0.544)───||─╰●──────────────||──RY(-0.757) ···
+
+0: ··· ──||──RZ(0.652)──||──RY(-0.177)──||─╭●──────────────||──RY(-0.033)──||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(0.815)───||─╰X─╭●───────────||──RY(0.725)───||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(0.453)───||────╰X─╭●────────||──RY(-0.571)──||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(0.590)───||───────╰X─╭●─╭X──||──RY(-0.060)──||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(0.568)───||───────╭X─╰X─╰●──||──RY(0.425)───||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(-0.067)──||────╭X─╰●────────||──RY(0.637)───||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(0.244)───||─╭X─╰●───────────||──RY(-0.558)──||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(0.736)───||─╰●──────────────||──RY(-0.344)──||──RZ(0.652)──|| ···
+
+0: ··· ──RY(0.245)───||─╭●──────────────||──RY(0.669)───||──RZ(0.652)──||──RY(-0.152)──||─╭●─── ···
+1: ··· ──RY(0.587)───||─╰X─╭●───────────||──RY(-0.176)──||──RZ(0.652)──||──RY(-0.690)──||─╰X─╭● ···
+2: ··· ──RY(0.656)───||────╰X─╭●────────||──RY(0.652)───||──RZ(0.652)──||──RY(-0.217)──||────╰X ···
+3: ··· ──RY(0.083)───||───────╰X─╭●─╭X──||──RY(0.628)───||──RZ(0.652)──||──RY(0.623)───||────── ···
+4: ··· ──RY(0.053)───||───────╭X─╰X─╰●──||──RY(-0.298)──||──RZ(0.652)──||──RY(-0.058)──||────── ···
+5: ··· ──RY(-0.127)──||────╭X─╰●────────||──RY(-0.284)──||──RZ(0.652)──||──RY(-0.249)──||────╭X ···
+6: ··· ──RY(0.344)───||─╭X─╰●───────────||──RY(-0.145)──||──RZ(0.652)──||──RY(-0.049)──||─╭X─╰● ···
+7: ··· ──RY(0.583)───||─╰●──────────────||──RY(-0.082)──||──RZ(0.652)──||──RY(-0.187)──||─╰●─── ···
+
+0: ··· ───────────||──RY(-1.001)──||──RZ(0.652)──||──RY(-0.063)──||─╭●──────────────|| ···
+1: ··· ───────────||──RY(0.021)───||──RZ(0.652)──||──RY(-0.754)──||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(0.414)───||──RZ(0.652)──||──RY(0.419)───||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(-0.579)──||──RZ(0.652)──||──RY(0.042)───||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(-0.202)──||──RZ(0.652)──||──RY(-0.170)──||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(0.417)───||──RZ(0.652)──||──RY(1.058)───||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(-0.292)──||──RZ(0.652)──||──RY(-0.009)──||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(0.451)───||──RZ(0.652)──||──RY(-0.174)──||─╰●──────────────|| ···
+
+0: ··· ──RY(-0.225)──||──RZ(0.652)──||──RY(0.296)───||─╭●──────────────||──RY(0.397)──┤  <Z>
+1: ··· ──RY(0.448)───||──RZ(0.652)──||──RY(0.115)───||─╰X─╭●───────────||──RY(-0.534)─┤  <Z>
+2: ··· ──RY(-0.853)──||──RZ(0.652)──||──RY(-0.059)──||────╰X─╭●────────||──RY(0.152)──┤  <Z>
+3: ··· ──RY(0.038)───||──RZ(0.652)──||──RY(0.564)───||───────╰X─╭●─╭X──||──RY(0.942)──┤  <Z>
+4: ··· ──RY(1.154)───||──RZ(0.652)──||──RY(-0.169)──||───────╭X─╰X─╰●──||──RY(0.394)──┤  <Z>
+5: ··· ──RY(-0.321)──||──RZ(0.652)──||──RY(-0.046)──||────╭X─╰●────────||──RY(0.526)──┤  <Z>
+6: ··· ──RY(-0.789)──||──RZ(0.652)──||──RY(0.621)───||─╭X─╰●───────────||──RY(-0.300)─┤  <Z>
+7: ··· ──RY(-0.322)──||──RZ(0.652)──||──RY(0.460)───||─╰●──────────────||──RY(0.529)──┤  <Z>
+Iteration 3, seed 3177509348
+args.qubits=8
+args.layers=8
+args.seed=3177509348
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.42972
+First epoch: 108.989 s
+End of epoch 10, avg loss: 0.15391
+End of epoch 20, avg loss: 0.11981
+End of epoch 30, avg loss: 0.10645
+End of epoch 40, avg loss: 0.09144
+End of epoch 50, avg loss: 0.07979
+End of epoch 60, avg loss: 0.06950
+End of epoch 70, avg loss: 0.05978
+End of epoch 80, avg loss: 0.05059
+End of epoch 90, avg loss: 0.04200
+End of epoch 100, avg loss: 0.03480
+End of epoch 110, avg loss: 0.02950
+End of epoch 120, avg loss: 0.02547
+End of epoch 130, avg loss: 0.02237
+End of epoch 140, avg loss: 0.01987
+End of epoch 150, avg loss: 0.01783
+End of epoch 160, avg loss: 0.01616
+End of epoch 170, avg loss: 0.01473
+End of epoch 180, avg loss: 0.01350
+End of epoch 190, avg loss: 0.01241
+End of epoch 200, avg loss: 0.01144
+End of epoch 210, avg loss: 0.01057
+End of epoch 220, avg loss: 0.00980
+End of epoch 230, avg loss: 0.00912
+End of epoch 240, avg loss: 0.00851
+End of epoch 250, avg loss: 0.00797
+End of epoch 260, avg loss: 0.00749
+End of epoch 270, avg loss: 0.00707
+End of epoch 280, avg loss: 0.00669
+End of epoch 290, avg loss: 0.00635
+End of epoch 300, avg loss: 0.00605
+End of epoch 310, avg loss: 0.00578
+End of epoch 320, avg loss: 0.00553
+End of epoch 330, avg loss: 0.00531
+End of epoch 340, avg loss: 0.00511
+End of epoch 350, avg loss: 0.00493
+End of epoch 360, avg loss: 0.00476
+End of epoch 370, avg loss: 0.00461
+End of epoch 380, avg loss: 0.00446
+End of epoch 390, avg loss: 0.00433
+End of epoch 400, avg loss: 0.00420
+End of epoch 410, avg loss: 0.00408
+End of epoch 420, avg loss: 0.00397
+End of epoch 430, avg loss: 0.00389
+End of epoch 440, avg loss: 0.00391
+End of epoch 450, avg loss: 0.00374
+End of epoch 460, avg loss: 0.00360
+End of epoch 470, avg loss: 0.00352
+End of epoch 480, avg loss: 0.00348
+End of epoch 490, avg loss: 0.00343
+End of epoch 500, avg loss: 0.00337
+End of epoch 510, avg loss: 0.00330
+End of epoch 520, avg loss: 0.00328
+End of epoch 530, avg loss: 0.00319
+End of epoch 540, avg loss: 0.00319
+End of epoch 550, avg loss: 0.00311
+End of epoch 560, avg loss: 0.00306
+End of epoch 570, avg loss: 0.00308
+End of epoch 580, avg loss: 0.00296
+End of epoch 590, avg loss: 0.00308
+End of epoch 600, avg loss: 0.00288
+End of epoch 610, avg loss: 0.00302
+End of epoch 620, avg loss: 0.00281
+End of epoch 630, avg loss: 0.00287
+End of epoch 640, avg loss: 0.00275
+End of epoch 650, avg loss: 0.00279
+End of epoch 660, avg loss: 0.00270
+End of epoch 670, avg loss: 0.00273
+End of epoch 680, avg loss: 0.00267
+End of epoch 690, avg loss: 0.00263
+End of epoch 700, avg loss: 0.00284
+End of epoch 710, avg loss: 0.00263
+End of epoch 720, avg loss: 0.00258
+End of epoch 730, avg loss: 0.00261
+End of epoch 740, avg loss: 0.00266
+End of epoch 750, avg loss: 0.00258
+End of epoch 760, avg loss: 0.00252
+End of epoch 770, avg loss: 0.00251
+End of epoch 780, avg loss: 0.00253
+End of epoch 790, avg loss: 0.00251
+End of epoch 800, avg loss: 0.00248
+End of epoch 810, avg loss: 0.00245
+End of epoch 820, avg loss: 0.00244
+End of epoch 830, avg loss: 0.00243
+End of epoch 840, avg loss: 0.00242
+End of epoch 850, avg loss: 0.00240
+End of epoch 860, avg loss: 0.00238
+End of epoch 870, avg loss: 0.00236
+End of epoch 880, avg loss: 0.00235
+End of epoch 890, avg loss: 0.00234
+End of epoch 900, avg loss: 0.00232
+End of epoch 910, avg loss: 0.00231
+End of epoch 920, avg loss: 0.00230
+End of epoch 930, avg loss: 0.00228
+End of epoch 940, avg loss: 0.00227
+End of epoch 950, avg loss: 0.00226
+End of epoch 960, avg loss: 0.00224
+End of epoch 970, avg loss: 0.00223
+End of epoch 980, avg loss: 0.00222
+End of epoch 990, avg loss: 0.00221
+End of epoch 1000, avg loss: 0.00220
+End of epoch 1010, avg loss: 0.00219
+End of epoch 1020, avg loss: 0.00217
+End of epoch 1030, avg loss: 0.00216
+End of epoch 1040, avg loss: 0.00215
+End of epoch 1050, avg loss: 0.00214
+End of epoch 1060, avg loss: 0.00213
+End of epoch 1070, avg loss: 0.00212
+End of epoch 1080, avg loss: 0.00211
+End of epoch 1090, avg loss: 0.00210
+End of epoch 1100, avg loss: 0.00209
+End of epoch 1110, avg loss: 0.00208
+End of epoch 1120, avg loss: 0.00207
+End of epoch 1130, avg loss: 0.00206
+End of epoch 1140, avg loss: 0.00205
+End of epoch 1150, avg loss: 0.00204
+End of epoch 1160, avg loss: 0.00203
+End of epoch 1170, avg loss: 0.00202
+End of epoch 1180, avg loss: 0.00202
+End of epoch 1190, avg loss: 0.00201
+End of epoch 1200, avg loss: 0.00200
+End of epoch 1210, avg loss: 0.00199
+End of epoch 1220, avg loss: 0.00198
+End of epoch 1230, avg loss: 0.00197
+End of epoch 1240, avg loss: 0.00197
+End of epoch 1250, avg loss: 0.00196
+End of epoch 1260, avg loss: 0.00195
+End of epoch 1270, avg loss: 0.00194
+End of epoch 1280, avg loss: 0.00193
+End of epoch 1290, avg loss: 0.00193
+End of epoch 1300, avg loss: 0.00192
+End of epoch 1310, avg loss: 0.00191
+End of epoch 1320, avg loss: 0.00191
+End of epoch 1330, avg loss: 0.00190
+End of epoch 1340, avg loss: 0.00189
+End of epoch 1350, avg loss: 0.00189
+End of epoch 1360, avg loss: 0.00188
+End of epoch 1370, avg loss: 0.00187
+End of epoch 1380, avg loss: 0.00188
+End of epoch 1390, avg loss: 0.00190
+End of epoch 1400, avg loss: 0.00188
+End of epoch 1410, avg loss: 0.00186
+End of epoch 1420, avg loss: 0.00184
+End of epoch 1430, avg loss: 0.00183
+End of epoch 1440, avg loss: 0.00182
+End of epoch 1450, avg loss: 0.00182
+End of epoch 1460, avg loss: 0.00182
+End of epoch 1470, avg loss: 0.00181
+End of epoch 1480, avg loss: 0.00181
+End of epoch 1490, avg loss: 0.00180
+End of epoch 1500, avg loss: 0.00179
+End of epoch 1510, avg loss: 0.00179
+End of epoch 1520, avg loss: 0.00178
+End of epoch 1530, avg loss: 0.00177
+End of epoch 1540, avg loss: 0.00177
+End of epoch 1550, avg loss: 0.00177
+End of epoch 1560, avg loss: 0.00176
+End of epoch 1570, avg loss: 0.00175
+End of epoch 1580, avg loss: 0.00175
+End of epoch 1590, avg loss: 0.00174
+End of epoch 1600, avg loss: 0.00174
+End of epoch 1610, avg loss: 0.00174
+End of epoch 1620, avg loss: 0.00173
+End of epoch 1630, avg loss: 0.00172
+End of epoch 1640, avg loss: 0.00172
+End of epoch 1650, avg loss: 0.00171
+End of epoch 1660, avg loss: 0.00171
+End of epoch 1670, avg loss: 0.00170
+End of epoch 1680, avg loss: 0.00170
+End of epoch 1690, avg loss: 0.00169
+End of epoch 1700, avg loss: 0.00169
+End of epoch 1710, avg loss: 0.00168
+End of epoch 1720, avg loss: 0.00167
+End of epoch 1730, avg loss: 0.00167
+End of epoch 1740, avg loss: 0.00167
+End of epoch 1750, avg loss: 0.00167
+End of epoch 1760, avg loss: 0.00166
+End of epoch 1770, avg loss: 0.00166
+End of epoch 1780, avg loss: 0.00165
+End of epoch 1790, avg loss: 0.00165
+End of epoch 1800, avg loss: 0.00164
+End of epoch 1810, avg loss: 0.00164
+End of epoch 1820, avg loss: 0.00163
+End of epoch 1830, avg loss: 0.00163
+End of epoch 1840, avg loss: 0.00162
+End of epoch 1850, avg loss: 0.00162
+End of epoch 1860, avg loss: 0.00161
+End of epoch 1870, avg loss: 0.00160
+End of epoch 1880, avg loss: 0.00161
+End of epoch 1890, avg loss: 0.00161
+End of epoch 1900, avg loss: 0.00160
+End of epoch 1910, avg loss: 0.00159
+End of epoch 1920, avg loss: 0.00159
+End of epoch 1930, avg loss: 0.00158
+End of epoch 1940, avg loss: 0.00158
+End of epoch 1950, avg loss: 0.00157
+End of epoch 1960, avg loss: 0.00157
+End of epoch 1970, avg loss: 0.00157
+End of epoch 1980, avg loss: 0.00156
+End of epoch 1990, avg loss: 0.00156
+Remaining epochs: 96.989 s
+Last Epoch Loss: 0.0015511402
+0: ──RY(-0.444)──||─╭●──────────────||──RY(-0.563)──||──RZ(0.652)──||──RY(-0.358)──||─╭●────── ···
+1: ──RY(0.153)───||─╰X─╭●───────────||──RY(-0.030)──||──RZ(0.652)──||──RY(0.075)───||─╰X─╭●─── ···
+2: ──RY(-0.264)──||────╰X─╭●────────||──RY(-0.556)──||──RZ(0.652)──||──RY(0.086)───||────╰X─╭● ···
+3: ──RY(-0.538)──||───────╰X─╭●─╭X──||──RY(-0.373)──||──RZ(0.652)──||──RY(0.299)───||───────╰X ···
+4: ──RY(-0.384)──||───────╭X─╰X─╰●──||──RY(-0.547)──||──RZ(0.652)──||──RY(-0.464)──||───────╭X ···
+5: ──RY(0.113)───||────╭X─╰●────────||──RY(-0.254)──||──RZ(0.652)──||──RY(0.150)───||────╭X─╰● ···
+6: ──RY(0.125)───||─╭X─╰●───────────||──RY(-0.417)──||──RZ(0.652)──||──RY(-0.335)──||─╭X─╰●─── ···
+7: ──RY(0.356)───||─╰●──────────────||──RY(-0.425)──||──RZ(0.652)──||──RY(0.522)───||─╰●────── ···
+
+0: ··· ────────||──RY(-0.502)──||──RZ(0.652)──||──RY(0.316)───||─╭●──────────────||──RY(-0.111) ···
+1: ··· ────────||──RY(-0.501)──||──RZ(0.652)──||──RY(0.695)───||─╰X─╭●───────────||──RY(-0.155) ···
+2: ··· ────────||──RY(-0.537)──||──RZ(0.652)──||──RY(-0.192)──||────╰X─╭●────────||──RY(-0.190) ···
+3: ··· ─╭●─╭X──||──RY(0.091)───||──RZ(0.652)──||──RY(-0.912)──||───────╰X─╭●─╭X──||──RY(-0.853) ···
+4: ··· ─╰X─╰●──||──RY(-0.246)──||──RZ(0.652)──||──RY(0.092)───||───────╭X─╰X─╰●──||──RY(0.196)─ ···
+5: ··· ────────||──RY(-0.151)──||──RZ(0.652)──||──RY(0.508)───||────╭X─╰●────────||──RY(-0.374) ···
+6: ··· ────────||──RY(0.650)───||──RZ(0.652)──||──RY(-0.156)──||─╭X─╰●───────────||──RY(-0.564) ···
+7: ··· ────────||──RY(0.744)───||──RZ(0.652)──||──RY(-0.561)──||─╰●──────────────||──RY(0.564)─ ···
+
+0: ··· ──||──RZ(0.652)──||──RY(0.763)───||─╭●──────────────||──RY(0.041)───||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(0.505)───||─╰X─╭●───────────||──RY(-0.118)──||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(-0.446)──||────╰X─╭●────────||──RY(0.303)───||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(0.240)───||───────╰X─╭●─╭X──||──RY(1.222)───||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(-0.165)──||───────╭X─╰X─╰●──||──RY(0.665)───||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(-0.623)──||────╭X─╰●────────||──RY(0.174)───||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(0.274)───||─╭X─╰●───────────||──RY(0.438)───||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(-0.591)──||─╰●──────────────||──RY(0.144)───||──RZ(0.652)──|| ···
+
+0: ··· ──RY(0.116)───||─╭●──────────────||──RY(0.109)───||──RZ(0.652)──||──RY(-0.681)──||─╭●─── ···
+1: ··· ──RY(0.003)───||─╰X─╭●───────────||──RY(0.142)───||──RZ(0.652)──||──RY(-0.063)──||─╰X─╭● ···
+2: ··· ──RY(-0.312)──||────╰X─╭●────────||──RY(-0.678)──||──RZ(0.652)──||──RY(-0.313)──||────╰X ···
+3: ··· ──RY(-1.065)──||───────╰X─╭●─╭X──||──RY(0.293)───||──RZ(0.652)──||──RY(0.738)───||────── ···
+4: ··· ──RY(-0.405)──||───────╭X─╰X─╰●──||──RY(0.110)───||──RZ(0.652)──||──RY(-0.566)──||────── ···
+5: ··· ──RY(0.719)───||────╭X─╰●────────||──RY(0.079)───||──RZ(0.652)──||──RY(-0.416)──||────╭X ···
+6: ··· ──RY(-0.334)──||─╭X─╰●───────────||──RY(-0.012)──||──RZ(0.652)──||──RY(-0.382)──||─╭X─╰● ···
+7: ··· ──RY(0.188)───||─╰●──────────────||──RY(-0.469)──||──RZ(0.652)──||──RY(-0.643)──||─╰●─── ···
+
+0: ··· ───────────||──RY(-0.332)──||──RZ(0.652)──||──RY(0.562)───||─╭●──────────────|| ···
+1: ··· ───────────||──RY(-0.194)──||──RZ(0.652)──||──RY(0.157)───||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(0.284)───||──RZ(0.652)──||──RY(-0.158)──||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(0.337)───||──RZ(0.652)──||──RY(1.104)───||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(1.231)───||──RZ(0.652)──||──RY(-0.027)──||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(-0.101)──||──RZ(0.652)──||──RY(0.640)───||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(0.298)───||──RZ(0.652)──||──RY(0.113)───||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(-0.020)──||──RZ(0.652)──||──RY(0.508)───||─╰●──────────────|| ···
+
+0: ··· ──RY(-0.158)──||──RZ(0.652)──||──RY(0.489)───||─╭●──────────────||──RY(-0.197)─┤  <Z>
+1: ··· ──RY(0.202)───||──RZ(0.652)──||──RY(-0.116)──||─╰X─╭●───────────||──RY(-0.368)─┤  <Z>
+2: ··· ──RY(-0.573)──||──RZ(0.652)──||──RY(0.319)───||────╰X─╭●────────||──RY(0.499)──┤  <Z>
+3: ··· ──RY(1.007)───||──RZ(0.652)──||──RY(-0.029)──||───────╰X─╭●─╭X──||──RY(-0.535)─┤  <Z>
+4: ··· ──RY(1.316)───||──RZ(0.652)──||──RY(-0.796)──||───────╭X─╰X─╰●──||──RY(-0.739)─┤  <Z>
+5: ··· ──RY(-0.751)──||──RZ(0.652)──||──RY(0.269)───||────╭X─╰●────────||──RY(-0.289)─┤  <Z>
+6: ··· ──RY(0.186)───||──RZ(0.652)──||──RY(-0.058)──||─╭X─╰●───────────||──RY(0.556)──┤  <Z>
+7: ··· ──RY(-0.455)──||──RZ(0.652)──||──RY(0.082)───||─╰●──────────────||──RY(-0.266)─┤  <Z>
+Iteration 4, seed 2374617572
+args.qubits=8
+args.layers=8
+args.seed=2374617572
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.42992
+First epoch: 113.217 s
+End of epoch 10, avg loss: 0.16555
+End of epoch 20, avg loss: 0.11283
+End of epoch 30, avg loss: 0.10198
+End of epoch 40, avg loss: 0.07491
+End of epoch 50, avg loss: 0.06245
+End of epoch 60, avg loss: 0.05347
+End of epoch 70, avg loss: 0.04494
+End of epoch 80, avg loss: 0.03774
+End of epoch 90, avg loss: 0.03172
+End of epoch 100, avg loss: 0.02661
+End of epoch 110, avg loss: 0.02220
+End of epoch 120, avg loss: 0.01856
+End of epoch 130, avg loss: 0.01585
+End of epoch 140, avg loss: 0.01396
+End of epoch 150, avg loss: 0.01264
+End of epoch 160, avg loss: 0.01167
+End of epoch 170, avg loss: 0.01092
+End of epoch 180, avg loss: 0.01028
+End of epoch 190, avg loss: 0.00971
+End of epoch 200, avg loss: 0.00918
+End of epoch 210, avg loss: 0.00868
+End of epoch 220, avg loss: 0.00819
+End of epoch 230, avg loss: 0.00774
+End of epoch 240, avg loss: 0.00732
+End of epoch 250, avg loss: 0.00694
+End of epoch 260, avg loss: 0.00660
+End of epoch 270, avg loss: 0.00630
+End of epoch 280, avg loss: 0.00603
+End of epoch 290, avg loss: 0.00580
+End of epoch 300, avg loss: 0.00570
+End of epoch 310, avg loss: 0.00539
+End of epoch 320, avg loss: 0.00522
+End of epoch 330, avg loss: 0.00503
+End of epoch 340, avg loss: 0.00501
+End of epoch 350, avg loss: 0.00473
+End of epoch 360, avg loss: 0.00463
+End of epoch 370, avg loss: 0.00449
+End of epoch 380, avg loss: 0.00447
+End of epoch 390, avg loss: 0.00436
+End of epoch 400, avg loss: 0.00416
+End of epoch 410, avg loss: 0.00410
+End of epoch 420, avg loss: 0.00434
+End of epoch 430, avg loss: 0.00393
+End of epoch 440, avg loss: 0.00384
+End of epoch 450, avg loss: 0.00420
+End of epoch 460, avg loss: 0.00371
+End of epoch 470, avg loss: 0.00366
+End of epoch 480, avg loss: 0.00360
+End of epoch 490, avg loss: 0.00354
+End of epoch 500, avg loss: 0.00389
+End of epoch 510, avg loss: 0.00346
+End of epoch 520, avg loss: 0.00341
+End of epoch 530, avg loss: 0.00339
+End of epoch 540, avg loss: 0.00337
+End of epoch 550, avg loss: 0.00335
+End of epoch 560, avg loss: 0.00333
+End of epoch 570, avg loss: 0.00332
+End of epoch 580, avg loss: 0.00329
+End of epoch 590, avg loss: 0.00327
+End of epoch 600, avg loss: 0.00325
+End of epoch 610, avg loss: 0.00323
+End of epoch 620, avg loss: 0.00321
+End of epoch 630, avg loss: 0.00318
+End of epoch 640, avg loss: 0.00316
+End of epoch 650, avg loss: 0.00314
+End of epoch 660, avg loss: 0.00312
+End of epoch 670, avg loss: 0.00310
+End of epoch 680, avg loss: 0.00308
+End of epoch 690, avg loss: 0.00306
+End of epoch 700, avg loss: 0.00304
+End of epoch 710, avg loss: 0.00302
+End of epoch 720, avg loss: 0.00300
+End of epoch 730, avg loss: 0.00298
+End of epoch 740, avg loss: 0.00296
+End of epoch 750, avg loss: 0.00295
+End of epoch 760, avg loss: 0.00293
+End of epoch 770, avg loss: 0.00291
+End of epoch 780, avg loss: 0.00289
+End of epoch 790, avg loss: 0.00288
+End of epoch 800, avg loss: 0.00286
+End of epoch 810, avg loss: 0.00285
+End of epoch 820, avg loss: 0.00283
+End of epoch 830, avg loss: 0.00282
+End of epoch 840, avg loss: 0.00280
+End of epoch 850, avg loss: 0.00279
+End of epoch 860, avg loss: 0.00278
+End of epoch 870, avg loss: 0.00276
+End of epoch 880, avg loss: 0.00275
+End of epoch 890, avg loss: 0.00274
+End of epoch 900, avg loss: 0.00272
+End of epoch 910, avg loss: 0.00271
+End of epoch 920, avg loss: 0.00270
+End of epoch 930, avg loss: 0.00269
+End of epoch 940, avg loss: 0.00267
+End of epoch 950, avg loss: 0.00266
+End of epoch 960, avg loss: 0.00265
+End of epoch 970, avg loss: 0.00264
+End of epoch 980, avg loss: 0.00263
+End of epoch 990, avg loss: 0.00262
+End of epoch 1000, avg loss: 0.00261
+End of epoch 1010, avg loss: 0.00259
+End of epoch 1020, avg loss: 0.00258
+End of epoch 1030, avg loss: 0.00257
+End of epoch 1040, avg loss: 0.00256
+End of epoch 1050, avg loss: 0.00255
+End of epoch 1060, avg loss: 0.00254
+End of epoch 1070, avg loss: 0.00253
+End of epoch 1080, avg loss: 0.00253
+End of epoch 1090, avg loss: 0.00252
+End of epoch 1100, avg loss: 0.00251
+End of epoch 1110, avg loss: 0.00250
+End of epoch 1120, avg loss: 0.00249
+End of epoch 1130, avg loss: 0.00248
+End of epoch 1140, avg loss: 0.00247
+End of epoch 1150, avg loss: 0.00246
+End of epoch 1160, avg loss: 0.00245
+End of epoch 1170, avg loss: 0.00244
+End of epoch 1180, avg loss: 0.00244
+End of epoch 1190, avg loss: 0.00243
+End of epoch 1200, avg loss: 0.00242
+End of epoch 1210, avg loss: 0.00241
+End of epoch 1220, avg loss: 0.00240
+End of epoch 1230, avg loss: 0.00240
+End of epoch 1240, avg loss: 0.00239
+End of epoch 1250, avg loss: 0.00238
+End of epoch 1260, avg loss: 0.00237
+End of epoch 1270, avg loss: 0.00237
+End of epoch 1280, avg loss: 0.00236
+End of epoch 1290, avg loss: 0.00235
+End of epoch 1300, avg loss: 0.00234
+End of epoch 1310, avg loss: 0.00234
+End of epoch 1320, avg loss: 0.00233
+End of epoch 1330, avg loss: 0.00232
+End of epoch 1340, avg loss: 0.00232
+End of epoch 1350, avg loss: 0.00231
+End of epoch 1360, avg loss: 0.00230
+End of epoch 1370, avg loss: 0.00230
+End of epoch 1380, avg loss: 0.00229
+End of epoch 1390, avg loss: 0.00228
+End of epoch 1400, avg loss: 0.00228
+End of epoch 1410, avg loss: 0.00227
+End of epoch 1420, avg loss: 0.00226
+End of epoch 1430, avg loss: 0.00226
+End of epoch 1440, avg loss: 0.00225
+End of epoch 1450, avg loss: 0.00225
+End of epoch 1460, avg loss: 0.00224
+End of epoch 1470, avg loss: 0.00223
+End of epoch 1480, avg loss: 0.00223
+End of epoch 1490, avg loss: 0.00222
+End of epoch 1500, avg loss: 0.00222
+End of epoch 1510, avg loss: 0.00221
+End of epoch 1520, avg loss: 0.00221
+End of epoch 1530, avg loss: 0.00220
+End of epoch 1540, avg loss: 0.00219
+End of epoch 1550, avg loss: 0.00219
+End of epoch 1560, avg loss: 0.00218
+End of epoch 1570, avg loss: 0.00218
+End of epoch 1580, avg loss: 0.00217
+End of epoch 1590, avg loss: 0.00217
+End of epoch 1600, avg loss: 0.00216
+End of epoch 1610, avg loss: 0.00216
+End of epoch 1620, avg loss: 0.00215
+End of epoch 1630, avg loss: 0.00215
+End of epoch 1640, avg loss: 0.00214
+End of epoch 1650, avg loss: 0.00214
+End of epoch 1660, avg loss: 0.00213
+End of epoch 1670, avg loss: 0.00213
+End of epoch 1680, avg loss: 0.00213
+End of epoch 1690, avg loss: 0.00212
+End of epoch 1700, avg loss: 0.00212
+End of epoch 1710, avg loss: 0.00211
+End of epoch 1720, avg loss: 0.00211
+End of epoch 1730, avg loss: 0.00210
+End of epoch 1740, avg loss: 0.00210
+End of epoch 1750, avg loss: 0.00210
+End of epoch 1760, avg loss: 0.00209
+End of epoch 1770, avg loss: 0.00209
+End of epoch 1780, avg loss: 0.00208
+End of epoch 1790, avg loss: 0.00208
+End of epoch 1800, avg loss: 0.00208
+End of epoch 1810, avg loss: 0.00207
+End of epoch 1820, avg loss: 0.00207
+End of epoch 1830, avg loss: 0.00206
+End of epoch 1840, avg loss: 0.00206
+End of epoch 1850, avg loss: 0.00206
+End of epoch 1860, avg loss: 0.00205
+End of epoch 1870, avg loss: 0.00205
+End of epoch 1880, avg loss: 0.00205
+End of epoch 1890, avg loss: 0.00204
+End of epoch 1900, avg loss: 0.00204
+End of epoch 1910, avg loss: 0.00204
+End of epoch 1920, avg loss: 0.00203
+End of epoch 1930, avg loss: 0.00203
+End of epoch 1940, avg loss: 0.00202
+End of epoch 1950, avg loss: 0.00202
+End of epoch 1960, avg loss: 0.00202
+End of epoch 1970, avg loss: 0.00201
+End of epoch 1980, avg loss: 0.00201
+End of epoch 1990, avg loss: 0.00201
+Remaining epochs: 97.339 s
+Last Epoch Loss: 0.0020052786
+0: ──RY(0.559)───||─╭●──────────────||──RY(-0.012)──||──RZ(0.652)──||──RY(0.628)───||─╭●────── ···
+1: ──RY(-0.583)──||─╰X─╭●───────────||──RY(0.150)───||──RZ(0.652)──||──RY(0.117)───||─╰X─╭●─── ···
+2: ──RY(0.362)───||────╰X─╭●────────||──RY(-0.681)──||──RZ(0.652)──||──RY(0.007)───||────╰X─╭● ···
+3: ──RY(0.429)───||───────╰X─╭●─╭X──||──RY(0.045)───||──RZ(0.652)──||──RY(-0.579)──||───────╰X ···
+4: ──RY(-0.704)──||───────╭X─╰X─╰●──||──RY(0.132)───||──RZ(0.652)──||──RY(0.228)───||───────╭X ···
+5: ──RY(0.357)───||────╭X─╰●────────||──RY(-0.018)──||──RZ(0.652)──||──RY(0.104)───||────╭X─╰● ···
+6: ──RY(-0.311)──||─╭X─╰●───────────||──RY(-0.138)──||──RZ(0.652)──||──RY(-0.074)──||─╭X─╰●─── ···
+7: ──RY(0.554)───||─╰●──────────────||──RY(0.091)───||──RZ(0.652)──||──RY(0.757)───||─╰●────── ···
+
+0: ··· ────────||──RY(-0.704)──||──RZ(0.652)──||──RY(0.254)───||─╭●──────────────||──RY(0.024)─ ···
+1: ··· ────────||──RY(1.085)───||──RZ(0.652)──||──RY(-0.404)──||─╰X─╭●───────────||──RY(0.180)─ ···
+2: ··· ────────||──RY(-0.219)──||──RZ(0.652)──||──RY(-0.558)──||────╰X─╭●────────||──RY(0.196)─ ···
+3: ··· ─╭●─╭X──||──RY(-1.028)──||──RZ(0.652)──||──RY(0.652)───||───────╰X─╭●─╭X──||──RY(0.093)─ ···
+4: ··· ─╰X─╰●──||──RY(0.015)───||──RZ(0.652)──||──RY(-0.429)──||───────╭X─╰X─╰●──||──RY(-0.018) ···
+5: ··· ────────||──RY(-0.024)──||──RZ(0.652)──||──RY(-0.044)──||────╭X─╰●────────||──RY(-0.981) ···
+6: ··· ────────||──RY(0.530)───||──RZ(0.652)──||──RY(0.213)───||─╭X─╰●───────────||──RY(0.153)─ ···
+7: ··· ────────||──RY(-0.195)──||──RZ(0.652)──||──RY(-0.595)──||─╰●──────────────||──RY(0.766)─ ···
+
+0: ··· ──||──RZ(0.652)──||──RY(-0.314)──||─╭●──────────────||──RY(0.032)───||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(-0.072)──||─╰X─╭●───────────||──RY(-0.581)──||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(-0.190)──||────╰X─╭●────────||──RY(-0.525)──||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(0.075)───||───────╰X─╭●─╭X──||──RY(0.416)───||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(0.178)───||───────╭X─╰X─╰●──||──RY(0.435)───||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(0.504)───||────╭X─╰●────────||──RY(0.332)───||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(0.247)───||─╭X─╰●───────────||──RY(-1.174)──||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(0.730)───||─╰●──────────────||──RY(0.597)───||──RZ(0.652)──|| ···
+
+0: ··· ──RY(0.362)───||─╭●──────────────||──RY(0.021)───||──RZ(0.652)──||──RY(0.143)───||─╭●─── ···
+1: ··· ──RY(-0.272)──||─╰X─╭●───────────||──RY(-0.242)──||──RZ(0.652)──||──RY(-0.273)──||─╰X─╭● ···
+2: ··· ──RY(0.397)───||────╰X─╭●────────||──RY(-0.573)──||──RZ(0.652)──||──RY(0.459)───||────╰X ···
+3: ··· ──RY(-0.559)──||───────╰X─╭●─╭X──||──RY(0.796)───||──RZ(0.652)──||──RY(-0.002)──||────── ···
+4: ··· ──RY(-0.483)──||───────╭X─╰X─╰●──||──RY(0.787)───||──RZ(0.652)──||──RY(-1.061)──||────── ···
+5: ··· ──RY(0.206)───||────╭X─╰●────────||──RY(0.059)───||──RZ(0.652)──||──RY(-0.762)──||────╭X ···
+6: ··· ──RY(-0.636)──||─╭X─╰●───────────||──RY(-0.351)──||──RZ(0.652)──||──RY(-0.096)──||─╭X─╰● ···
+7: ··· ──RY(-0.008)──||─╰●──────────────||──RY(-0.321)──||──RZ(0.652)──||──RY(-0.403)──||─╰●─── ···
+
+0: ··· ───────────||──RY(-0.327)──||──RZ(0.652)──||──RY(-0.295)──||─╭●──────────────|| ···
+1: ··· ───────────||──RY(0.516)───||──RZ(0.652)──||──RY(-0.387)──||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(-0.396)──||──RZ(0.652)──||──RY(-0.130)──||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(0.246)───||──RZ(0.652)──||──RY(-0.103)──||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(1.593)───||──RZ(0.652)──||──RY(0.438)───||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(-0.443)──||──RZ(0.652)──||──RY(0.334)───||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(0.708)───||──RZ(0.652)──||──RY(-0.163)──||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(-0.343)──||──RZ(0.652)──||──RY(0.153)───||─╰●──────────────|| ···
+
+0: ··· ──RY(-0.569)──||──RZ(0.652)──||──RY(0.549)───||─╭●──────────────||──RY(-0.246)─┤  <Z>
+1: ··· ──RY(0.373)───||──RZ(0.652)──||──RY(-0.675)──||─╰X─╭●───────────||──RY(0.220)──┤  <Z>
+2: ··· ──RY(0.208)───||──RZ(0.652)──||──RY(0.178)───||────╰X─╭●────────||──RY(0.581)──┤  <Z>
+3: ··· ──RY(-0.271)──||──RZ(0.652)──||──RY(0.033)───||───────╰X─╭●─╭X──||──RY(-1.039)─┤  <Z>
+4: ··· ──RY(-0.884)──||──RZ(0.652)──||──RY(-0.771)──||───────╭X─╰X─╰●──||──RY(-0.237)─┤  <Z>
+5: ··· ──RY(0.022)───||──RZ(0.652)──||──RY(-0.096)──||────╭X─╰●────────||──RY(0.397)──┤  <Z>
+6: ··· ──RY(0.356)───||──RZ(0.652)──||──RY(0.278)───||─╭X─╰●───────────||──RY(0.164)──┤  <Z>
+7: ··· ──RY(-0.654)──||──RZ(0.652)──||──RY(0.249)───||─╰●──────────────||──RY(-0.213)─┤  <Z>
+Iteration 5, seed 1327373028
+args.qubits=8
+args.layers=8
+args.seed=1327373028
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.46943
+First epoch: 113.054 s
+End of epoch 10, avg loss: 0.17376
+End of epoch 20, avg loss: 0.13182
+End of epoch 30, avg loss: 0.11754
+End of epoch 40, avg loss: 0.09973
+End of epoch 50, avg loss: 0.08895
+End of epoch 60, avg loss: 0.07396
+End of epoch 70, avg loss: 0.06168
+End of epoch 80, avg loss: 0.05083
+End of epoch 90, avg loss: 0.04200
+End of epoch 100, avg loss: 0.03489
+End of epoch 110, avg loss: 0.02895
+End of epoch 120, avg loss: 0.02373
+End of epoch 130, avg loss: 0.01956
+End of epoch 140, avg loss: 0.01649
+End of epoch 150, avg loss: 0.01436
+End of epoch 160, avg loss: 0.01291
+End of epoch 170, avg loss: 0.01183
+End of epoch 180, avg loss: 0.01092
+End of epoch 190, avg loss: 0.01014
+End of epoch 200, avg loss: 0.00948
+End of epoch 210, avg loss: 0.00892
+End of epoch 220, avg loss: 0.00844
+End of epoch 230, avg loss: 0.00802
+End of epoch 240, avg loss: 0.00766
+End of epoch 250, avg loss: 0.00734
+End of epoch 260, avg loss: 0.00706
+End of epoch 270, avg loss: 0.00681
+End of epoch 280, avg loss: 0.00658
+End of epoch 290, avg loss: 0.00636
+End of epoch 300, avg loss: 0.00617
+End of epoch 310, avg loss: 0.00598
+End of epoch 320, avg loss: 0.00580
+End of epoch 330, avg loss: 0.00564
+End of epoch 340, avg loss: 0.00547
+End of epoch 350, avg loss: 0.00533
+End of epoch 360, avg loss: 0.00539
+End of epoch 370, avg loss: 0.00514
+End of epoch 380, avg loss: 0.00493
+End of epoch 390, avg loss: 0.00481
+End of epoch 400, avg loss: 0.00468
+End of epoch 410, avg loss: 0.00460
+End of epoch 420, avg loss: 0.00444
+End of epoch 430, avg loss: 0.00430
+End of epoch 440, avg loss: 0.00422
+End of epoch 450, avg loss: 0.00433
+End of epoch 460, avg loss: 0.00401
+End of epoch 470, avg loss: 0.00392
+End of epoch 480, avg loss: 0.00423
+End of epoch 490, avg loss: 0.00371
+End of epoch 500, avg loss: 0.00371
+End of epoch 510, avg loss: 0.00354
+End of epoch 520, avg loss: 0.00362
+End of epoch 530, avg loss: 0.00350
+End of epoch 540, avg loss: 0.00341
+End of epoch 550, avg loss: 0.00348
+End of epoch 560, avg loss: 0.00364
+End of epoch 570, avg loss: 0.00350
+End of epoch 580, avg loss: 0.00324
+End of epoch 590, avg loss: 0.00312
+End of epoch 600, avg loss: 0.00310
+End of epoch 610, avg loss: 0.00312
+End of epoch 620, avg loss: 0.00308
+End of epoch 630, avg loss: 0.00299
+End of epoch 640, avg loss: 0.00294
+End of epoch 650, avg loss: 0.00292
+End of epoch 660, avg loss: 0.00289
+End of epoch 670, avg loss: 0.00284
+End of epoch 680, avg loss: 0.00280
+End of epoch 690, avg loss: 0.00278
+End of epoch 700, avg loss: 0.00275
+End of epoch 710, avg loss: 0.00272
+End of epoch 720, avg loss: 0.00269
+End of epoch 730, avg loss: 0.00266
+End of epoch 740, avg loss: 0.00264
+End of epoch 750, avg loss: 0.00262
+End of epoch 760, avg loss: 0.00259
+End of epoch 770, avg loss: 0.00257
+End of epoch 780, avg loss: 0.00255
+End of epoch 790, avg loss: 0.00253
+End of epoch 800, avg loss: 0.00251
+End of epoch 810, avg loss: 0.00249
+End of epoch 820, avg loss: 0.00248
+End of epoch 830, avg loss: 0.00246
+End of epoch 840, avg loss: 0.00244
+End of epoch 850, avg loss: 0.00243
+End of epoch 860, avg loss: 0.00241
+End of epoch 870, avg loss: 0.00240
+End of epoch 880, avg loss: 0.00239
+End of epoch 890, avg loss: 0.00237
+End of epoch 900, avg loss: 0.00236
+End of epoch 910, avg loss: 0.00235
+End of epoch 920, avg loss: 0.00233
+End of epoch 930, avg loss: 0.00232
+End of epoch 940, avg loss: 0.00231
+End of epoch 950, avg loss: 0.00230
+End of epoch 960, avg loss: 0.00229
+End of epoch 970, avg loss: 0.00228
+End of epoch 980, avg loss: 0.00227
+End of epoch 990, avg loss: 0.00226
+End of epoch 1000, avg loss: 0.00225
+End of epoch 1010, avg loss: 0.00224
+End of epoch 1020, avg loss: 0.00223
+End of epoch 1030, avg loss: 0.00222
+End of epoch 1040, avg loss: 0.00221
+End of epoch 1050, avg loss: 0.00220
+End of epoch 1060, avg loss: 0.00220
+End of epoch 1070, avg loss: 0.00219
+End of epoch 1080, avg loss: 0.00218
+End of epoch 1090, avg loss: 0.00217
+End of epoch 1100, avg loss: 0.00216
+End of epoch 1110, avg loss: 0.00216
+End of epoch 1120, avg loss: 0.00215
+End of epoch 1130, avg loss: 0.00214
+End of epoch 1140, avg loss: 0.00214
+End of epoch 1150, avg loss: 0.00213
+End of epoch 1160, avg loss: 0.00212
+End of epoch 1170, avg loss: 0.00212
+End of epoch 1180, avg loss: 0.00211
+End of epoch 1190, avg loss: 0.00210
+End of epoch 1200, avg loss: 0.00210
+End of epoch 1210, avg loss: 0.00209
+End of epoch 1220, avg loss: 0.00209
+End of epoch 1230, avg loss: 0.00208
+End of epoch 1240, avg loss: 0.00207
+End of epoch 1250, avg loss: 0.00207
+End of epoch 1260, avg loss: 0.00206
+End of epoch 1270, avg loss: 0.00206
+End of epoch 1280, avg loss: 0.00205
+End of epoch 1290, avg loss: 0.00205
+End of epoch 1300, avg loss: 0.00204
+End of epoch 1310, avg loss: 0.00204
+End of epoch 1320, avg loss: 0.00203
+End of epoch 1330, avg loss: 0.00203
+End of epoch 1340, avg loss: 0.00202
+End of epoch 1350, avg loss: 0.00202
+End of epoch 1360, avg loss: 0.00201
+End of epoch 1370, avg loss: 0.00201
+End of epoch 1380, avg loss: 0.00200
+End of epoch 1390, avg loss: 0.00200
+End of epoch 1400, avg loss: 0.00199
+End of epoch 1410, avg loss: 0.00199
+End of epoch 1420, avg loss: 0.00198
+End of epoch 1430, avg loss: 0.00198
+End of epoch 1440, avg loss: 0.00198
+End of epoch 1450, avg loss: 0.00197
+End of epoch 1460, avg loss: 0.00197
+End of epoch 1470, avg loss: 0.00196
+End of epoch 1480, avg loss: 0.00196
+End of epoch 1490, avg loss: 0.00196
+End of epoch 1500, avg loss: 0.00195
+End of epoch 1510, avg loss: 0.00195
+End of epoch 1520, avg loss: 0.00195
+End of epoch 1530, avg loss: 0.00194
+End of epoch 1540, avg loss: 0.00194
+End of epoch 1550, avg loss: 0.00193
+End of epoch 1560, avg loss: 0.00193
+End of epoch 1570, avg loss: 0.00193
+End of epoch 1580, avg loss: 0.00192
+End of epoch 1590, avg loss: 0.00192
+End of epoch 1600, avg loss: 0.00192
+End of epoch 1610, avg loss: 0.00191
+End of epoch 1620, avg loss: 0.00191
+End of epoch 1630, avg loss: 0.00191
+End of epoch 1640, avg loss: 0.00190
+End of epoch 1650, avg loss: 0.00190
+End of epoch 1660, avg loss: 0.00190
+End of epoch 1670, avg loss: 0.00189
+End of epoch 1680, avg loss: 0.00189
+End of epoch 1690, avg loss: 0.00189
+End of epoch 1700, avg loss: 0.00189
+End of epoch 1710, avg loss: 0.00188
+End of epoch 1720, avg loss: 0.00188
+End of epoch 1730, avg loss: 0.00188
+End of epoch 1740, avg loss: 0.00187
+End of epoch 1750, avg loss: 0.00187
+End of epoch 1760, avg loss: 0.00187
+End of epoch 1770, avg loss: 0.00187
+End of epoch 1780, avg loss: 0.00186
+End of epoch 1790, avg loss: 0.00186
+End of epoch 1800, avg loss: 0.00186
+End of epoch 1810, avg loss: 0.00185
+End of epoch 1820, avg loss: 0.00185
+End of epoch 1830, avg loss: 0.00185
+End of epoch 1840, avg loss: 0.00185
+End of epoch 1850, avg loss: 0.00184
+End of epoch 1860, avg loss: 0.00184
+End of epoch 1870, avg loss: 0.00184
+End of epoch 1880, avg loss: 0.00184
+End of epoch 1890, avg loss: 0.00183
+End of epoch 1900, avg loss: 0.00183
+End of epoch 1910, avg loss: 0.00183
+End of epoch 1920, avg loss: 0.00183
+End of epoch 1930, avg loss: 0.00183
+End of epoch 1940, avg loss: 0.00182
+End of epoch 1950, avg loss: 0.00182
+End of epoch 1960, avg loss: 0.00182
+End of epoch 1970, avg loss: 0.00182
+End of epoch 1980, avg loss: 0.00181
+End of epoch 1990, avg loss: 0.00181
+Remaining epochs: 98.571 s
+Last Epoch Loss: 0.0018093204
+0: ──RY(-0.570)──||─╭●──────────────||──RY(-0.616)──||──RZ(0.652)──||──RY(0.286)───||─╭●────── ···
+1: ──RY(-0.447)──||─╰X─╭●───────────||──RY(0.729)───||──RZ(0.652)──||──RY(-0.223)──||─╰X─╭●─── ···
+2: ──RY(0.425)───||────╰X─╭●────────||──RY(0.112)───||──RZ(0.652)──||──RY(-0.200)──||────╰X─╭● ···
+3: ──RY(-0.713)──||───────╰X─╭●─╭X──||──RY(-0.155)──||──RZ(0.652)──||──RY(1.045)───||───────╰X ···
+4: ──RY(-0.197)──||───────╭X─╰X─╰●──||──RY(-0.050)──||──RZ(0.652)──||──RY(0.105)───||───────╭X ···
+5: ──RY(0.399)───||────╭X─╰●────────||──RY(-0.797)──||──RZ(0.652)──||──RY(-0.037)──||────╭X─╰● ···
+6: ──RY(-0.298)──||─╭X─╰●───────────||──RY(-0.728)──||──RZ(0.652)──||──RY(0.575)───||─╭X─╰●─── ···
+7: ──RY(0.205)───||─╰●──────────────||──RY(0.571)───||──RZ(0.652)──||──RY(-0.140)──||─╰●────── ···
+
+0: ··· ────────||──RY(0.424)───||──RZ(0.652)──||──RY(-0.179)──||─╭●──────────────||──RY(-0.414) ···
+1: ··· ────────||──RY(0.104)───||──RZ(0.652)──||──RY(0.753)───||─╰X─╭●───────────||──RY(0.316)─ ···
+2: ··· ────────||──RY(0.123)───||──RZ(0.652)──||──RY(-0.070)──||────╰X─╭●────────||──RY(-0.403) ···
+3: ··· ─╭●─╭X──||──RY(0.614)───||──RZ(0.652)──||──RY(-0.279)──||───────╰X─╭●─╭X──||──RY(-1.035) ···
+4: ··· ─╰X─╰●──||──RY(0.807)───||──RZ(0.652)──||──RY(0.194)───||───────╭X─╰X─╰●──||──RY(0.520)─ ···
+5: ··· ────────||──RY(-0.639)──||──RZ(0.652)──||──RY(0.855)───||────╭X─╰●────────||──RY(-0.120) ···
+6: ··· ────────||──RY(-0.451)──||──RZ(0.652)──||──RY(0.222)───||─╭X─╰●───────────||──RY(-0.147) ···
+7: ··· ────────||──RY(-0.502)──||──RZ(0.652)──||──RY(-0.498)──||─╰●──────────────||──RY(-0.109) ···
+
+0: ··· ──||──RZ(0.652)──||──RY(-0.094)──||─╭●──────────────||──RY(-0.642)──||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(-0.067)──||─╰X─╭●───────────||──RY(-0.034)──||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(0.200)───||────╰X─╭●────────||──RY(-0.002)──||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(-0.393)──||───────╰X─╭●─╭X──||──RY(-0.340)──||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(-0.161)──||───────╭X─╰X─╰●──||──RY(-0.467)──||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(-0.107)──||────╭X─╰●────────||──RY(1.218)───||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(0.560)───||─╭X─╰●───────────||──RY(0.656)───||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(-0.409)──||─╰●──────────────||──RY(0.321)───||──RZ(0.652)──|| ···
+
+0: ··· ──RY(0.413)───||─╭●──────────────||──RY(0.157)───||──RZ(0.652)──||──RY(0.177)───||─╭●─── ···
+1: ··· ──RY(-0.248)──||─╰X─╭●───────────||──RY(0.589)───||──RZ(0.652)──||──RY(-0.393)──||─╰X─╭● ···
+2: ··· ──RY(-0.315)──||────╰X─╭●────────||──RY(0.284)───||──RZ(0.652)──||──RY(0.634)───||────╰X ···
+3: ··· ──RY(-0.454)──||───────╰X─╭●─╭X──||──RY(-0.459)──||──RZ(0.652)──||──RY(0.798)───||────── ···
+4: ··· ──RY(-0.287)──||───────╭X─╰X─╰●──||──RY(0.477)───||──RZ(0.652)──||──RY(-0.218)──||────── ···
+5: ··· ──RY(0.718)───||────╭X─╰●────────||──RY(-0.205)──||──RZ(0.652)──||──RY(-1.172)──||────╭X ···
+6: ··· ──RY(-0.580)──||─╭X─╰●───────────||──RY(-0.186)──||──RZ(0.652)──||──RY(-0.367)──||─╭X─╰● ···
+7: ··· ──RY(0.364)───||─╰●──────────────||──RY(0.335)───||──RZ(0.652)──||──RY(0.099)───||─╰●─── ···
+
+0: ··· ───────────||──RY(-0.088)──||──RZ(0.652)──||──RY(0.415)───||─╭●──────────────|| ···
+1: ··· ───────────||──RY(0.017)───||──RZ(0.652)──||──RY(-0.344)──||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(0.232)───||──RZ(0.652)──||──RY(-0.593)──||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(0.015)───||──RZ(0.652)──||──RY(-0.645)──||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(-0.303)──||──RZ(0.652)──||──RY(-0.641)──||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(-0.544)──||──RZ(0.652)──||──RY(-0.804)──||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(-0.297)──||──RZ(0.652)──||──RY(0.388)───||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(-0.742)──||──RZ(0.652)──||──RY(-0.440)──||─╰●──────────────|| ···
+
+0: ··· ──RY(-0.064)──||──RZ(0.652)──||──RY(0.319)───||─╭●──────────────||──RY(0.061)──┤  <Z>
+1: ··· ──RY(0.499)───||──RZ(0.652)──||──RY(0.199)───||─╰X─╭●───────────||──RY(-0.651)─┤  <Z>
+2: ··· ──RY(-0.172)──||──RZ(0.652)──||──RY(-0.260)──||────╰X─╭●────────||──RY(-0.610)─┤  <Z>
+3: ··· ──RY(0.311)───||──RZ(0.652)──||──RY(-0.624)──||───────╰X─╭●─╭X──||──RY(0.100)──┤  <Z>
+4: ··· ──RY(0.930)───||──RZ(0.652)──||──RY(1.132)───||───────╭X─╰X─╰●──||──RY(-0.794)─┤  <Z>
+5: ··· ──RY(-0.649)──||──RZ(0.652)──||──RY(0.193)───||────╭X─╰●────────||──RY(-0.395)─┤  <Z>
+6: ··· ──RY(-0.100)──||──RZ(0.652)──||──RY(-0.410)──||─╭X─╰●───────────||──RY(-0.621)─┤  <Z>
+7: ··· ──RY(-0.135)──||──RZ(0.652)──||──RY(0.341)───||─╰●──────────────||──RY(0.586)──┤  <Z>
+Iteration 6, seed 2839927667
+args.qubits=8
+args.layers=8
+args.seed=2839927667
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.39788
+First epoch: 117.589 s
+End of epoch 10, avg loss: 0.16648
+End of epoch 20, avg loss: 0.14016
+End of epoch 30, avg loss: 0.12300
+End of epoch 40, avg loss: 0.10388
+End of epoch 50, avg loss: 0.09091
+End of epoch 60, avg loss: 0.07912
+End of epoch 70, avg loss: 0.06793
+End of epoch 80, avg loss: 0.05791
+End of epoch 90, avg loss: 0.04964
+End of epoch 100, avg loss: 0.04273
+End of epoch 110, avg loss: 0.03691
+End of epoch 120, avg loss: 0.03238
+End of epoch 130, avg loss: 0.02880
+End of epoch 140, avg loss: 0.02559
+End of epoch 150, avg loss: 0.02276
+End of epoch 160, avg loss: 0.02024
+End of epoch 170, avg loss: 0.01798
+End of epoch 180, avg loss: 0.01599
+End of epoch 190, avg loss: 0.01428
+End of epoch 200, avg loss: 0.01284
+End of epoch 210, avg loss: 0.01163
+End of epoch 220, avg loss: 0.01060
+End of epoch 230, avg loss: 0.00970
+End of epoch 240, avg loss: 0.00894
+End of epoch 250, avg loss: 0.00828
+End of epoch 260, avg loss: 0.00772
+End of epoch 270, avg loss: 0.00723
+End of epoch 280, avg loss: 0.00680
+End of epoch 290, avg loss: 0.00641
+End of epoch 300, avg loss: 0.00607
+End of epoch 310, avg loss: 0.00576
+End of epoch 320, avg loss: 0.00549
+End of epoch 330, avg loss: 0.00523
+End of epoch 340, avg loss: 0.00513
+End of epoch 350, avg loss: 0.00485
+End of epoch 360, avg loss: 0.00467
+End of epoch 370, avg loss: 0.00450
+End of epoch 380, avg loss: 0.00444
+End of epoch 390, avg loss: 0.00419
+End of epoch 400, avg loss: 0.00427
+End of epoch 410, avg loss: 0.00413
+End of epoch 420, avg loss: 0.00401
+End of epoch 430, avg loss: 0.00374
+End of epoch 440, avg loss: 0.00369
+End of epoch 450, avg loss: 0.00384
+End of epoch 460, avg loss: 0.00349
+End of epoch 470, avg loss: 0.00340
+End of epoch 480, avg loss: 0.00367
+End of epoch 490, avg loss: 0.00325
+End of epoch 500, avg loss: 0.00322
+End of epoch 510, avg loss: 0.00316
+End of epoch 520, avg loss: 0.00307
+End of epoch 530, avg loss: 0.00318
+End of epoch 540, avg loss: 0.00297
+End of epoch 550, avg loss: 0.00294
+End of epoch 560, avg loss: 0.00302
+End of epoch 570, avg loss: 0.00310
+End of epoch 580, avg loss: 0.00308
+End of epoch 590, avg loss: 0.00301
+End of epoch 600, avg loss: 0.00294
+End of epoch 610, avg loss: 0.00287
+End of epoch 620, avg loss: 0.00282
+End of epoch 630, avg loss: 0.00278
+End of epoch 640, avg loss: 0.00274
+End of epoch 650, avg loss: 0.00271
+End of epoch 660, avg loss: 0.00268
+End of epoch 670, avg loss: 0.00265
+End of epoch 680, avg loss: 0.00263
+End of epoch 690, avg loss: 0.00260
+End of epoch 700, avg loss: 0.00258
+End of epoch 710, avg loss: 0.00256
+End of epoch 720, avg loss: 0.00253
+End of epoch 730, avg loss: 0.00251
+End of epoch 740, avg loss: 0.00249
+End of epoch 750, avg loss: 0.00248
+End of epoch 760, avg loss: 0.00246
+End of epoch 770, avg loss: 0.00244
+End of epoch 780, avg loss: 0.00242
+End of epoch 790, avg loss: 0.00241
+End of epoch 800, avg loss: 0.00239
+End of epoch 810, avg loss: 0.00237
+End of epoch 820, avg loss: 0.00236
+End of epoch 830, avg loss: 0.00234
+End of epoch 840, avg loss: 0.00233
+End of epoch 850, avg loss: 0.00232
+End of epoch 860, avg loss: 0.00230
+End of epoch 870, avg loss: 0.00229
+End of epoch 880, avg loss: 0.00228
+End of epoch 890, avg loss: 0.00226
+End of epoch 900, avg loss: 0.00225
+End of epoch 910, avg loss: 0.00224
+End of epoch 920, avg loss: 0.00223
+End of epoch 930, avg loss: 0.00221
+End of epoch 940, avg loss: 0.00220
+End of epoch 950, avg loss: 0.00219
+End of epoch 960, avg loss: 0.00218
+End of epoch 970, avg loss: 0.00217
+End of epoch 980, avg loss: 0.00216
+End of epoch 990, avg loss: 0.00215
+End of epoch 1000, avg loss: 0.00214
+End of epoch 1010, avg loss: 0.00213
+End of epoch 1020, avg loss: 0.00212
+End of epoch 1030, avg loss: 0.00211
+End of epoch 1040, avg loss: 0.00210
+End of epoch 1050, avg loss: 0.00210
+End of epoch 1060, avg loss: 0.00209
+End of epoch 1070, avg loss: 0.00208
+End of epoch 1080, avg loss: 0.00207
+End of epoch 1090, avg loss: 0.00206
+End of epoch 1100, avg loss: 0.00205
+End of epoch 1110, avg loss: 0.00205
+End of epoch 1120, avg loss: 0.00204
+End of epoch 1130, avg loss: 0.00203
+End of epoch 1140, avg loss: 0.00203
+End of epoch 1150, avg loss: 0.00202
+End of epoch 1160, avg loss: 0.00201
+End of epoch 1170, avg loss: 0.00200
+End of epoch 1180, avg loss: 0.00200
+End of epoch 1190, avg loss: 0.00199
+End of epoch 1200, avg loss: 0.00199
+End of epoch 1210, avg loss: 0.00198
+End of epoch 1220, avg loss: 0.00197
+End of epoch 1230, avg loss: 0.00197
+End of epoch 1240, avg loss: 0.00196
+End of epoch 1250, avg loss: 0.00196
+End of epoch 1260, avg loss: 0.00195
+End of epoch 1270, avg loss: 0.00195
+End of epoch 1280, avg loss: 0.00194
+End of epoch 1290, avg loss: 0.00193
+End of epoch 1300, avg loss: 0.00193
+End of epoch 1310, avg loss: 0.00192
+End of epoch 1320, avg loss: 0.00192
+End of epoch 1330, avg loss: 0.00191
+End of epoch 1340, avg loss: 0.00191
+End of epoch 1350, avg loss: 0.00191
+End of epoch 1360, avg loss: 0.00190
+End of epoch 1370, avg loss: 0.00190
+End of epoch 1380, avg loss: 0.00189
+End of epoch 1390, avg loss: 0.00189
+End of epoch 1400, avg loss: 0.00188
+End of epoch 1410, avg loss: 0.00188
+End of epoch 1420, avg loss: 0.00187
+End of epoch 1430, avg loss: 0.00187
+End of epoch 1440, avg loss: 0.00187
+End of epoch 1450, avg loss: 0.00186
+End of epoch 1460, avg loss: 0.00186
+End of epoch 1470, avg loss: 0.00186
+End of epoch 1480, avg loss: 0.00185
+End of epoch 1490, avg loss: 0.00185
+End of epoch 1500, avg loss: 0.00184
+End of epoch 1510, avg loss: 0.00184
+End of epoch 1520, avg loss: 0.00184
+End of epoch 1530, avg loss: 0.00183
+End of epoch 1540, avg loss: 0.00183
+End of epoch 1550, avg loss: 0.00183
+End of epoch 1560, avg loss: 0.00182
+End of epoch 1570, avg loss: 0.00182
+End of epoch 1580, avg loss: 0.00182
+End of epoch 1590, avg loss: 0.00181
+End of epoch 1600, avg loss: 0.00181
+End of epoch 1610, avg loss: 0.00181
+End of epoch 1620, avg loss: 0.00180
+End of epoch 1630, avg loss: 0.00180
+End of epoch 1640, avg loss: 0.00180
+End of epoch 1650, avg loss: 0.00180
+End of epoch 1660, avg loss: 0.00179
+End of epoch 1670, avg loss: 0.00179
+End of epoch 1680, avg loss: 0.00179
+End of epoch 1690, avg loss: 0.00178
+End of epoch 1700, avg loss: 0.00178
+End of epoch 1710, avg loss: 0.00178
+End of epoch 1720, avg loss: 0.00178
+End of epoch 1730, avg loss: 0.00177
+End of epoch 1740, avg loss: 0.00177
+End of epoch 1750, avg loss: 0.00177
+End of epoch 1760, avg loss: 0.00177
+End of epoch 1770, avg loss: 0.00176
+End of epoch 1780, avg loss: 0.00176
+End of epoch 1790, avg loss: 0.00176
+End of epoch 1800, avg loss: 0.00176
+End of epoch 1810, avg loss: 0.00175
+End of epoch 1820, avg loss: 0.00175
+End of epoch 1830, avg loss: 0.00175
+End of epoch 1840, avg loss: 0.00175
+End of epoch 1850, avg loss: 0.00174
+End of epoch 1860, avg loss: 0.00174
+End of epoch 1870, avg loss: 0.00174
+End of epoch 1880, avg loss: 0.00174
+End of epoch 1890, avg loss: 0.00173
+End of epoch 1900, avg loss: 0.00173
+End of epoch 1910, avg loss: 0.00173
+End of epoch 1920, avg loss: 0.00173
+End of epoch 1930, avg loss: 0.00173
+End of epoch 1940, avg loss: 0.00172
+End of epoch 1950, avg loss: 0.00172
+End of epoch 1960, avg loss: 0.00172
+End of epoch 1970, avg loss: 0.00172
+End of epoch 1980, avg loss: 0.00171
+End of epoch 1990, avg loss: 0.00171
+Remaining epochs: 97.673 s
+Last Epoch Loss: 0.0017113175
+0: ──RY(-0.278)──||─╭●──────────────||──RY(0.356)───||──RZ(0.652)──||──RY(0.570)───||─╭●────── ···
+1: ──RY(0.088)───||─╰X─╭●───────────||──RY(0.523)───||──RZ(0.652)──||──RY(0.520)───||─╰X─╭●─── ···
+2: ──RY(0.390)───||────╰X─╭●────────||──RY(0.730)───||──RZ(0.652)──||──RY(0.054)───||────╰X─╭● ···
+3: ──RY(-0.909)──||───────╰X─╭●─╭X──||──RY(-0.397)──||──RZ(0.652)──||──RY(-1.091)──||───────╰X ···
+4: ──RY(0.195)───||───────╭X─╰X─╰●──||──RY(0.030)───||──RZ(0.652)──||──RY(-0.439)──||───────╭X ···
+5: ──RY(0.034)───||────╭X─╰●────────||──RY(0.171)───||──RZ(0.652)──||──RY(0.150)───||────╭X─╰● ···
+6: ──RY(-0.381)──||─╭X─╰●───────────||──RY(-0.073)──||──RZ(0.652)──||──RY(0.664)───||─╭X─╰●─── ···
+7: ──RY(0.012)───||─╰●──────────────||──RY(-0.530)──||──RZ(0.652)──||──RY(-0.566)──||─╰●────── ···
+
+0: ··· ────────||──RY(-0.323)──||──RZ(0.652)──||──RY(-0.474)──||─╭●──────────────||──RY(-0.202) ···
+1: ··· ────────||──RY(-0.999)──||──RZ(0.652)──||──RY(-0.020)──||─╰X─╭●───────────||──RY(-1.074) ···
+2: ··· ────────||──RY(0.089)───||──RZ(0.652)──||──RY(-0.596)──||────╰X─╭●────────||──RY(-0.100) ···
+3: ··· ─╭●─╭X──||──RY(-0.039)──||──RZ(0.652)──||──RY(-0.476)──||───────╰X─╭●─╭X──||──RY(1.079)─ ···
+4: ··· ─╰X─╰●──||──RY(-0.788)──||──RZ(0.652)──||──RY(0.575)───||───────╭X─╰X─╰●──||──RY(-0.689) ···
+5: ··· ────────||──RY(0.822)───||──RZ(0.652)──||──RY(0.140)───||────╭X─╰●────────||──RY(-0.448) ···
+6: ··· ────────||──RY(-0.454)──||──RZ(0.652)──||──RY(-0.014)──||─╭X─╰●───────────||──RY(0.324)─ ···
+7: ··· ────────||──RY(-0.949)──||──RZ(0.652)──||──RY(-0.498)──||─╰●──────────────||──RY(0.067)─ ···
+
+0: ··· ──||──RZ(0.652)──||──RY(-0.202)──||─╭●──────────────||──RY(-0.250)──||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(-0.266)──||─╰X─╭●───────────||──RY(0.654)───||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(0.645)───||────╰X─╭●────────||──RY(0.003)───||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(0.838)───||───────╰X─╭●─╭X──||──RY(-0.045)──||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(0.337)───||───────╭X─╰X─╰●──||──RY(0.142)───||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(0.348)───||────╭X─╰●────────||──RY(-0.331)──||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(-0.566)──||─╭X─╰●───────────||──RY(-0.113)──||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(0.425)───||─╰●──────────────||──RY(0.499)───||──RZ(0.652)──|| ···
+
+0: ··· ──RY(0.580)───||─╭●──────────────||──RY(0.636)───||──RZ(0.652)──||──RY(-0.085)──||─╭●─── ···
+1: ··· ──RY(-0.223)──||─╰X─╭●───────────||──RY(-0.185)──||──RZ(0.652)──||──RY(0.096)───||─╰X─╭● ···
+2: ··· ──RY(0.239)───||────╰X─╭●────────||──RY(0.153)───||──RZ(0.652)──||──RY(0.564)───||────╰X ···
+3: ··· ──RY(-0.060)──||───────╰X─╭●─╭X──||──RY(0.378)───||──RZ(0.652)──||──RY(0.082)───||────── ···
+4: ··· ──RY(-0.692)──||───────╭X─╰X─╰●──||──RY(0.517)───||──RZ(0.652)──||──RY(-0.753)──||────── ···
+5: ··· ──RY(-0.283)──||────╭X─╰●────────||──RY(-0.136)──||──RZ(0.652)──||──RY(-0.019)──||────╭X ···
+6: ··· ──RY(-0.417)──||─╭X─╰●───────────||──RY(-0.249)──||──RZ(0.652)──||──RY(-0.783)──||─╭X─╰● ···
+7: ··· ──RY(0.235)───||─╰●──────────────||──RY(0.738)───||──RZ(0.652)──||──RY(-0.219)──||─╰●─── ···
+
+0: ··· ───────────||──RY(-0.496)──||──RZ(0.652)──||──RY(-0.650)──||─╭●──────────────|| ···
+1: ··· ───────────||──RY(-0.212)──||──RZ(0.652)──||──RY(0.002)───||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(-0.012)──||──RZ(0.652)──||──RY(0.003)───||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(0.044)───||──RZ(0.652)──||──RY(0.384)───||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(0.101)───||──RZ(0.652)──||──RY(-0.935)──||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(1.075)───||──RZ(0.652)──||──RY(0.796)───||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(0.284)───||──RZ(0.652)──||──RY(0.023)───||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(0.452)───||──RZ(0.652)──||──RY(0.388)───||─╰●──────────────|| ···
+
+0: ··· ──RY(0.228)───||──RZ(0.652)──||──RY(0.358)───||─╭●──────────────||──RY(-0.346)─┤  <Z>
+1: ··· ──RY(-0.018)──||──RZ(0.652)──||──RY(-0.252)──||─╰X─╭●───────────||──RY(-0.111)─┤  <Z>
+2: ··· ──RY(-0.803)──||──RZ(0.652)──||──RY(0.298)───||────╰X─╭●────────||──RY(0.398)──┤  <Z>
+3: ··· ──RY(0.017)───||──RZ(0.652)──||──RY(0.808)───||───────╰X─╭●─╭X──||──RY(0.729)──┤  <Z>
+4: ··· ──RY(-0.466)──||──RZ(0.652)──||──RY(0.888)───||───────╭X─╰X─╰●──||──RY(-0.658)─┤  <Z>
+5: ··· ──RY(-0.838)──||──RZ(0.652)──||──RY(0.085)───||────╭X─╰●────────||──RY(-0.487)─┤  <Z>
+6: ··· ──RY(-0.684)──||──RZ(0.652)──||──RY(0.628)───||─╭X─╰●───────────||──RY(0.090)──┤  <Z>
+7: ··· ──RY(-0.136)──||──RZ(0.652)──||──RY(0.423)───||─╰●──────────────||──RY(0.275)──┤  <Z>
+Iteration 7, seed 705639710
+args.qubits=8
+args.layers=8
+args.seed=705639710
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.30849
+First epoch: 110.123 s
+End of epoch 10, avg loss: 0.10115
+End of epoch 20, avg loss: 0.10068
+End of epoch 30, avg loss: 0.07368
+End of epoch 40, avg loss: 0.06369
+End of epoch 50, avg loss: 0.05262
+End of epoch 60, avg loss: 0.04320
+End of epoch 70, avg loss: 0.03596
+End of epoch 80, avg loss: 0.03020
+End of epoch 90, avg loss: 0.02582
+End of epoch 100, avg loss: 0.02254
+End of epoch 110, avg loss: 0.02003
+End of epoch 120, avg loss: 0.01793
+End of epoch 130, avg loss: 0.01614
+End of epoch 140, avg loss: 0.01465
+End of epoch 150, avg loss: 0.01342
+End of epoch 160, avg loss: 0.01237
+End of epoch 170, avg loss: 0.01147
+End of epoch 180, avg loss: 0.01072
+End of epoch 190, avg loss: 0.01007
+End of epoch 200, avg loss: 0.00952
+End of epoch 210, avg loss: 0.00904
+End of epoch 220, avg loss: 0.00861
+End of epoch 230, avg loss: 0.00824
+End of epoch 240, avg loss: 0.00790
+End of epoch 250, avg loss: 0.00759
+End of epoch 260, avg loss: 0.00730
+End of epoch 270, avg loss: 0.00704
+End of epoch 280, avg loss: 0.00679
+End of epoch 290, avg loss: 0.00655
+End of epoch 300, avg loss: 0.00632
+End of epoch 310, avg loss: 0.00610
+End of epoch 320, avg loss: 0.00588
+End of epoch 330, avg loss: 0.00567
+End of epoch 340, avg loss: 0.00546
+End of epoch 350, avg loss: 0.00527
+End of epoch 360, avg loss: 0.00509
+End of epoch 370, avg loss: 0.00492
+End of epoch 380, avg loss: 0.00476
+End of epoch 390, avg loss: 0.00462
+End of epoch 400, avg loss: 0.00449
+End of epoch 410, avg loss: 0.00480
+End of epoch 420, avg loss: 0.00430
+End of epoch 430, avg loss: 0.00419
+End of epoch 440, avg loss: 0.00412
+End of epoch 450, avg loss: 0.00402
+End of epoch 460, avg loss: 0.00397
+End of epoch 470, avg loss: 0.00393
+End of epoch 480, avg loss: 0.00383
+End of epoch 490, avg loss: 0.00379
+End of epoch 500, avg loss: 0.00373
+End of epoch 510, avg loss: 0.00363
+End of epoch 520, avg loss: 0.00368
+End of epoch 530, avg loss: 0.00352
+End of epoch 540, avg loss: 0.00351
+End of epoch 550, avg loss: 0.00347
+End of epoch 560, avg loss: 0.00337
+End of epoch 570, avg loss: 0.00350
+End of epoch 580, avg loss: 0.00328
+End of epoch 590, avg loss: 0.00345
+End of epoch 600, avg loss: 0.00321
+End of epoch 610, avg loss: 0.00326
+End of epoch 620, avg loss: 0.00317
+End of epoch 630, avg loss: 0.00312
+End of epoch 640, avg loss: 0.00332
+End of epoch 650, avg loss: 0.00307
+End of epoch 660, avg loss: 0.00304
+End of epoch 670, avg loss: 0.00316
+End of epoch 680, avg loss: 0.00307
+End of epoch 690, avg loss: 0.00297
+End of epoch 700, avg loss: 0.00295
+End of epoch 710, avg loss: 0.00298
+End of epoch 720, avg loss: 0.00297
+End of epoch 730, avg loss: 0.00291
+End of epoch 740, avg loss: 0.00287
+End of epoch 750, avg loss: 0.00285
+End of epoch 760, avg loss: 0.00285
+End of epoch 770, avg loss: 0.00283
+End of epoch 780, avg loss: 0.00281
+End of epoch 790, avg loss: 0.00278
+End of epoch 800, avg loss: 0.00276
+End of epoch 810, avg loss: 0.00274
+End of epoch 820, avg loss: 0.00272
+End of epoch 830, avg loss: 0.00271
+End of epoch 840, avg loss: 0.00269
+End of epoch 850, avg loss: 0.00267
+End of epoch 860, avg loss: 0.00265
+End of epoch 870, avg loss: 0.00264
+End of epoch 880, avg loss: 0.00262
+End of epoch 890, avg loss: 0.00260
+End of epoch 900, avg loss: 0.00259
+End of epoch 910, avg loss: 0.00257
+End of epoch 920, avg loss: 0.00256
+End of epoch 930, avg loss: 0.00254
+End of epoch 940, avg loss: 0.00253
+End of epoch 950, avg loss: 0.00252
+End of epoch 960, avg loss: 0.00250
+End of epoch 970, avg loss: 0.00249
+End of epoch 980, avg loss: 0.00248
+End of epoch 990, avg loss: 0.00246
+End of epoch 1000, avg loss: 0.00245
+End of epoch 1010, avg loss: 0.00244
+End of epoch 1020, avg loss: 0.00243
+End of epoch 1030, avg loss: 0.00242
+End of epoch 1040, avg loss: 0.00240
+End of epoch 1050, avg loss: 0.00239
+End of epoch 1060, avg loss: 0.00238
+End of epoch 1070, avg loss: 0.00237
+End of epoch 1080, avg loss: 0.00236
+End of epoch 1090, avg loss: 0.00235
+End of epoch 1100, avg loss: 0.00234
+End of epoch 1110, avg loss: 0.00233
+End of epoch 1120, avg loss: 0.00232
+End of epoch 1130, avg loss: 0.00231
+End of epoch 1140, avg loss: 0.00230
+End of epoch 1150, avg loss: 0.00229
+End of epoch 1160, avg loss: 0.00228
+End of epoch 1170, avg loss: 0.00227
+End of epoch 1180, avg loss: 0.00226
+End of epoch 1190, avg loss: 0.00225
+End of epoch 1200, avg loss: 0.00224
+End of epoch 1210, avg loss: 0.00223
+End of epoch 1220, avg loss: 0.00223
+End of epoch 1230, avg loss: 0.00222
+End of epoch 1240, avg loss: 0.00221
+End of epoch 1250, avg loss: 0.00220
+End of epoch 1260, avg loss: 0.00219
+End of epoch 1270, avg loss: 0.00219
+End of epoch 1280, avg loss: 0.00218
+End of epoch 1290, avg loss: 0.00217
+End of epoch 1300, avg loss: 0.00216
+End of epoch 1310, avg loss: 0.00215
+End of epoch 1320, avg loss: 0.00215
+End of epoch 1330, avg loss: 0.00214
+End of epoch 1340, avg loss: 0.00213
+End of epoch 1350, avg loss: 0.00213
+End of epoch 1360, avg loss: 0.00212
+End of epoch 1370, avg loss: 0.00211
+End of epoch 1380, avg loss: 0.00211
+End of epoch 1390, avg loss: 0.00210
+End of epoch 1400, avg loss: 0.00209
+End of epoch 1410, avg loss: 0.00209
+End of epoch 1420, avg loss: 0.00208
+End of epoch 1430, avg loss: 0.00208
+End of epoch 1440, avg loss: 0.00207
+End of epoch 1450, avg loss: 0.00206
+End of epoch 1460, avg loss: 0.00206
+End of epoch 1470, avg loss: 0.00205
+End of epoch 1480, avg loss: 0.00205
+End of epoch 1490, avg loss: 0.00204
+End of epoch 1500, avg loss: 0.00204
+End of epoch 1510, avg loss: 0.00203
+End of epoch 1520, avg loss: 0.00203
+End of epoch 1530, avg loss: 0.00202
+End of epoch 1540, avg loss: 0.00202
+End of epoch 1550, avg loss: 0.00201
+End of epoch 1560, avg loss: 0.00201
+End of epoch 1570, avg loss: 0.00200
+End of epoch 1580, avg loss: 0.00200
+End of epoch 1590, avg loss: 0.00199
+End of epoch 1600, avg loss: 0.00199
+End of epoch 1610, avg loss: 0.00199
+End of epoch 1620, avg loss: 0.00198
+End of epoch 1630, avg loss: 0.00198
+End of epoch 1640, avg loss: 0.00197
+End of epoch 1650, avg loss: 0.00197
+End of epoch 1660, avg loss: 0.00197
+End of epoch 1670, avg loss: 0.00196
+End of epoch 1680, avg loss: 0.00196
+End of epoch 1690, avg loss: 0.00195
+End of epoch 1700, avg loss: 0.00195
+End of epoch 1710, avg loss: 0.00195
+End of epoch 1720, avg loss: 0.00194
+End of epoch 1730, avg loss: 0.00194
+End of epoch 1740, avg loss: 0.00194
+End of epoch 1750, avg loss: 0.00193
+End of epoch 1760, avg loss: 0.00193
+End of epoch 1770, avg loss: 0.00192
+End of epoch 1780, avg loss: 0.00192
+End of epoch 1790, avg loss: 0.00192
+End of epoch 1800, avg loss: 0.00191
+End of epoch 1810, avg loss: 0.00191
+End of epoch 1820, avg loss: 0.00191
+End of epoch 1830, avg loss: 0.00191
+End of epoch 1840, avg loss: 0.00190
+End of epoch 1850, avg loss: 0.00190
+End of epoch 1860, avg loss: 0.00190
+End of epoch 1870, avg loss: 0.00189
+End of epoch 1880, avg loss: 0.00189
+End of epoch 1890, avg loss: 0.00189
+End of epoch 1900, avg loss: 0.00188
+End of epoch 1910, avg loss: 0.00188
+End of epoch 1920, avg loss: 0.00188
+End of epoch 1930, avg loss: 0.00188
+End of epoch 1940, avg loss: 0.00187
+End of epoch 1950, avg loss: 0.00187
+End of epoch 1960, avg loss: 0.00187
+End of epoch 1970, avg loss: 0.00187
+End of epoch 1980, avg loss: 0.00186
+End of epoch 1990, avg loss: 0.00186
+Remaining epochs: 98.505 s
+Last Epoch Loss: 0.0018575329
+0: ──RY(-0.369)──||─╭●──────────────||──RY(0.485)───||──RZ(0.652)──||──RY(-0.359)──||─╭●────── ···
+1: ──RY(0.884)───||─╰X─╭●───────────||──RY(-0.351)──||──RZ(0.652)──||──RY(-0.234)──||─╰X─╭●─── ···
+2: ──RY(0.103)───||────╰X─╭●────────||──RY(0.438)───||──RZ(0.652)──||──RY(-0.254)──||────╰X─╭● ···
+3: ──RY(0.954)───||───────╰X─╭●─╭X──||──RY(0.490)───||──RZ(0.652)──||──RY(0.574)───||───────╰X ···
+4: ──RY(-0.548)──||───────╭X─╰X─╰●──||──RY(0.684)───||──RZ(0.652)──||──RY(-0.007)──||───────╭X ···
+5: ──RY(0.583)───||────╭X─╰●────────||──RY(-0.856)──||──RZ(0.652)──||──RY(0.793)───||────╭X─╰● ···
+6: ──RY(0.233)───||─╭X─╰●───────────||──RY(-0.645)──||──RZ(0.652)──||──RY(0.289)───||─╭X─╰●─── ···
+7: ──RY(-0.028)──||─╰●──────────────||──RY(0.082)───||──RZ(0.652)──||──RY(0.677)───||─╰●────── ···
+
+0: ··· ────────||──RY(-0.517)──||──RZ(0.652)──||──RY(0.395)───||─╭●──────────────||──RY(-0.065) ···
+1: ··· ────────||──RY(-0.390)──||──RZ(0.652)──||──RY(-0.375)──||─╰X─╭●───────────||──RY(0.663)─ ···
+2: ··· ────────||──RY(0.324)───||──RZ(0.652)──||──RY(-0.258)──||────╰X─╭●────────||──RY(0.072)─ ···
+3: ··· ─╭●─╭X──||──RY(-0.402)──||──RZ(0.652)──||──RY(0.342)───||───────╰X─╭●─╭X──||──RY(0.734)─ ···
+4: ··· ─╰X─╰●──||──RY(0.348)───||──RZ(0.652)──||──RY(0.029)───||───────╭X─╰X─╰●──||──RY(-0.416) ···
+5: ··· ────────||──RY(0.089)───||──RZ(0.652)──||──RY(-0.334)──||────╭X─╰●────────||──RY(-0.408) ···
+6: ··· ────────||──RY(-0.151)──||──RZ(0.652)──||──RY(-0.446)──||─╭X─╰●───────────||──RY(0.053)─ ···
+7: ··· ────────||──RY(-0.269)──||──RZ(0.652)──||──RY(-0.435)──||─╰●──────────────||──RY(-0.058) ···
+
+0: ··· ──||──RZ(0.652)──||──RY(0.473)───||─╭●──────────────||──RY(0.012)───||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(0.226)───||─╰X─╭●───────────||──RY(0.289)───||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(-0.292)──||────╰X─╭●────────||──RY(0.141)───||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(0.761)───||───────╰X─╭●─╭X──||──RY(-0.587)──||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(-0.248)──||───────╭X─╰X─╰●──||──RY(0.113)───||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(-0.374)──||────╭X─╰●────────||──RY(0.619)───||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(0.390)───||─╭X─╰●───────────||──RY(0.013)───||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(0.028)───||─╰●──────────────||──RY(-0.031)──||──RZ(0.652)──|| ···
+
+0: ··· ──RY(0.179)───||─╭●──────────────||──RY(0.367)───||──RZ(0.652)──||──RY(-0.700)──||─╭●─── ···
+1: ··· ──RY(0.632)───||─╰X─╭●───────────||──RY(-0.327)──||──RZ(0.652)──||──RY(-0.271)──||─╰X─╭● ···
+2: ··· ──RY(0.178)───||────╰X─╭●────────||──RY(-0.296)──||──RZ(0.652)──||──RY(-0.450)──||────╰X ···
+3: ··· ──RY(-0.528)──||───────╰X─╭●─╭X──||──RY(-0.913)──||──RZ(0.652)──||──RY(-0.456)──||────── ···
+4: ··· ──RY(-0.230)──||───────╭X─╰X─╰●──||──RY(0.698)───||──RZ(0.652)──||──RY(1.420)───||────── ···
+5: ··· ──RY(0.386)───||────╭X─╰●────────||──RY(0.096)───||──RZ(0.652)──||──RY(-1.141)──||────╭X ···
+6: ··· ──RY(-0.728)──||─╭X─╰●───────────||──RY(-0.125)──||──RZ(0.652)──||──RY(0.270)───||─╭X─╰● ···
+7: ··· ──RY(0.455)───||─╰●──────────────||──RY(-0.693)──||──RZ(0.652)──||──RY(-0.455)──||─╰●─── ···
+
+0: ··· ───────────||──RY(0.242)───||──RZ(0.652)──||──RY(-0.018)──||─╭●──────────────|| ···
+1: ··· ───────────||──RY(0.202)───||──RZ(0.652)──||──RY(-0.429)──||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(0.455)───||──RZ(0.652)──||──RY(-0.482)──||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(-0.532)──||──RZ(0.652)──||──RY(0.000)───||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(-0.699)──||──RZ(0.652)──||──RY(0.505)───||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(-0.014)──||──RZ(0.652)──||──RY(-0.140)──||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(0.104)───||──RZ(0.652)──||──RY(0.688)───||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(-0.539)──||──RZ(0.652)──||──RY(-0.509)──||─╰●──────────────|| ···
+
+0: ··· ──RY(-0.705)──||──RZ(0.652)──||──RY(0.799)───||─╭●──────────────||──RY(-0.216)─┤  <Z>
+1: ··· ──RY(0.580)───||──RZ(0.652)──||──RY(0.629)───||─╰X─╭●───────────||──RY(0.207)──┤  <Z>
+2: ··· ──RY(0.191)───||──RZ(0.652)──||──RY(0.140)───||────╰X─╭●────────||──RY(-0.634)─┤  <Z>
+3: ··· ──RY(0.911)───||──RZ(0.652)──||──RY(0.498)───||───────╰X─╭●─╭X──||──RY(0.514)──┤  <Z>
+4: ··· ──RY(0.574)───||──RZ(0.652)──||──RY(-0.423)──||───────╭X─╰X─╰●──||──RY(-0.682)─┤  <Z>
+5: ··· ──RY(0.440)───||──RZ(0.652)──||──RY(-0.116)──||────╭X─╰●────────||──RY(-0.476)─┤  <Z>
+6: ··· ──RY(-0.496)──||──RZ(0.652)──||──RY(-0.261)──||─╭X─╰●───────────||──RY(0.666)──┤  <Z>
+7: ··· ──RY(0.202)───||──RZ(0.652)──||──RY(0.529)───||─╰●──────────────||──RY(-0.413)─┤  <Z>
+Iteration 8, seed 1858448855
+args.qubits=8
+args.layers=8
+args.seed=1858448855
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.19093
+First epoch: 103.211 s
+End of epoch 10, avg loss: 0.12529
+End of epoch 20, avg loss: 0.10357
+End of epoch 30, avg loss: 0.08063
+End of epoch 40, avg loss: 0.05560
+End of epoch 50, avg loss: 0.04319
+End of epoch 60, avg loss: 0.03439
+End of epoch 70, avg loss: 0.02864
+End of epoch 80, avg loss: 0.02371
+End of epoch 90, avg loss: 0.01946
+End of epoch 100, avg loss: 0.01584
+End of epoch 110, avg loss: 0.01310
+End of epoch 120, avg loss: 0.01110
+End of epoch 130, avg loss: 0.00960
+End of epoch 140, avg loss: 0.00841
+End of epoch 150, avg loss: 0.00747
+End of epoch 160, avg loss: 0.00671
+End of epoch 170, avg loss: 0.00611
+End of epoch 180, avg loss: 0.00564
+End of epoch 190, avg loss: 0.00528
+End of epoch 200, avg loss: 0.00524
+End of epoch 210, avg loss: 0.00483
+End of epoch 220, avg loss: 0.00470
+End of epoch 230, avg loss: 0.00452
+End of epoch 240, avg loss: 0.00435
+End of epoch 250, avg loss: 0.00430
+End of epoch 260, avg loss: 0.00414
+End of epoch 270, avg loss: 0.00414
+End of epoch 280, avg loss: 0.00396
+End of epoch 290, avg loss: 0.00384
+End of epoch 300, avg loss: 0.00373
+End of epoch 310, avg loss: 0.00368
+End of epoch 320, avg loss: 0.00387
+End of epoch 330, avg loss: 0.00356
+End of epoch 340, avg loss: 0.00345
+End of epoch 350, avg loss: 0.00351
+End of epoch 360, avg loss: 0.00352
+End of epoch 370, avg loss: 0.00329
+End of epoch 380, avg loss: 0.00329
+End of epoch 390, avg loss: 0.00337
+End of epoch 400, avg loss: 0.00314
+End of epoch 410, avg loss: 0.00339
+End of epoch 420, avg loss: 0.00307
+End of epoch 430, avg loss: 0.00303
+End of epoch 440, avg loss: 0.00336
+End of epoch 450, avg loss: 0.00298
+End of epoch 460, avg loss: 0.00293
+End of epoch 470, avg loss: 0.00291
+End of epoch 480, avg loss: 0.00292
+End of epoch 490, avg loss: 0.00293
+End of epoch 500, avg loss: 0.00294
+End of epoch 510, avg loss: 0.00294
+End of epoch 520, avg loss: 0.00291
+End of epoch 530, avg loss: 0.00288
+End of epoch 540, avg loss: 0.00284
+End of epoch 550, avg loss: 0.00280
+End of epoch 560, avg loss: 0.00277
+End of epoch 570, avg loss: 0.00274
+End of epoch 580, avg loss: 0.00271
+End of epoch 590, avg loss: 0.00268
+End of epoch 600, avg loss: 0.00266
+End of epoch 610, avg loss: 0.00264
+End of epoch 620, avg loss: 0.00262
+End of epoch 630, avg loss: 0.00260
+End of epoch 640, avg loss: 0.00258
+End of epoch 650, avg loss: 0.00257
+End of epoch 660, avg loss: 0.00255
+End of epoch 670, avg loss: 0.00253
+End of epoch 680, avg loss: 0.00251
+End of epoch 690, avg loss: 0.00250
+End of epoch 700, avg loss: 0.00248
+End of epoch 710, avg loss: 0.00247
+End of epoch 720, avg loss: 0.00245
+End of epoch 730, avg loss: 0.00243
+End of epoch 740, avg loss: 0.00242
+End of epoch 750, avg loss: 0.00240
+End of epoch 760, avg loss: 0.00239
+End of epoch 770, avg loss: 0.00238
+End of epoch 780, avg loss: 0.00236
+End of epoch 790, avg loss: 0.00235
+End of epoch 800, avg loss: 0.00234
+End of epoch 810, avg loss: 0.00232
+End of epoch 820, avg loss: 0.00231
+End of epoch 830, avg loss: 0.00230
+End of epoch 840, avg loss: 0.00229
+End of epoch 850, avg loss: 0.00227
+End of epoch 860, avg loss: 0.00226
+End of epoch 870, avg loss: 0.00225
+End of epoch 880, avg loss: 0.00224
+End of epoch 890, avg loss: 0.00223
+End of epoch 900, avg loss: 0.00222
+End of epoch 910, avg loss: 0.00221
+End of epoch 920, avg loss: 0.00220
+End of epoch 930, avg loss: 0.00219
+End of epoch 940, avg loss: 0.00218
+End of epoch 950, avg loss: 0.00217
+End of epoch 960, avg loss: 0.00216
+End of epoch 970, avg loss: 0.00215
+End of epoch 980, avg loss: 0.00214
+End of epoch 990, avg loss: 0.00213
+End of epoch 1000, avg loss: 0.00213
+End of epoch 1010, avg loss: 0.00212
+End of epoch 1020, avg loss: 0.00211
+End of epoch 1030, avg loss: 0.00210
+End of epoch 1040, avg loss: 0.00209
+End of epoch 1050, avg loss: 0.00208
+End of epoch 1060, avg loss: 0.00208
+End of epoch 1070, avg loss: 0.00207
+End of epoch 1080, avg loss: 0.00206
+End of epoch 1090, avg loss: 0.00206
+End of epoch 1100, avg loss: 0.00205
+End of epoch 1110, avg loss: 0.00204
+End of epoch 1120, avg loss: 0.00203
+End of epoch 1130, avg loss: 0.00203
+End of epoch 1140, avg loss: 0.00202
+End of epoch 1150, avg loss: 0.00201
+End of epoch 1160, avg loss: 0.00201
+End of epoch 1170, avg loss: 0.00200
+End of epoch 1180, avg loss: 0.00200
+End of epoch 1190, avg loss: 0.00199
+End of epoch 1200, avg loss: 0.00198
+End of epoch 1210, avg loss: 0.00198
+End of epoch 1220, avg loss: 0.00197
+End of epoch 1230, avg loss: 0.00197
+End of epoch 1240, avg loss: 0.00196
+End of epoch 1250, avg loss: 0.00196
+End of epoch 1260, avg loss: 0.00195
+End of epoch 1270, avg loss: 0.00195
+End of epoch 1280, avg loss: 0.00194
+End of epoch 1290, avg loss: 0.00194
+End of epoch 1300, avg loss: 0.00193
+End of epoch 1310, avg loss: 0.00193
+End of epoch 1320, avg loss: 0.00192
+End of epoch 1330, avg loss: 0.00192
+End of epoch 1340, avg loss: 0.00191
+End of epoch 1350, avg loss: 0.00191
+End of epoch 1360, avg loss: 0.00190
+End of epoch 1370, avg loss: 0.00190
+End of epoch 1380, avg loss: 0.00189
+End of epoch 1390, avg loss: 0.00189
+End of epoch 1400, avg loss: 0.00189
+End of epoch 1410, avg loss: 0.00188
+End of epoch 1420, avg loss: 0.00188
+End of epoch 1430, avg loss: 0.00187
+End of epoch 1440, avg loss: 0.00187
+End of epoch 1450, avg loss: 0.00186
+End of epoch 1460, avg loss: 0.00186
+End of epoch 1470, avg loss: 0.00186
+End of epoch 1480, avg loss: 0.00185
+End of epoch 1490, avg loss: 0.00185
+End of epoch 1500, avg loss: 0.00185
+End of epoch 1510, avg loss: 0.00184
+End of epoch 1520, avg loss: 0.00184
+End of epoch 1530, avg loss: 0.00183
+End of epoch 1540, avg loss: 0.00183
+End of epoch 1550, avg loss: 0.00183
+End of epoch 1560, avg loss: 0.00182
+End of epoch 1570, avg loss: 0.00182
+End of epoch 1580, avg loss: 0.00182
+End of epoch 1590, avg loss: 0.00181
+End of epoch 1600, avg loss: 0.00181
+End of epoch 1610, avg loss: 0.00181
+End of epoch 1620, avg loss: 0.00180
+End of epoch 1630, avg loss: 0.00180
+End of epoch 1640, avg loss: 0.00180
+End of epoch 1650, avg loss: 0.00179
+End of epoch 1660, avg loss: 0.00179
+End of epoch 1670, avg loss: 0.00179
+End of epoch 1680, avg loss: 0.00178
+End of epoch 1690, avg loss: 0.00178
+End of epoch 1700, avg loss: 0.00178
+End of epoch 1710, avg loss: 0.00177
+End of epoch 1720, avg loss: 0.00177
+End of epoch 1730, avg loss: 0.00177
+End of epoch 1740, avg loss: 0.00176
+End of epoch 1750, avg loss: 0.00176
+End of epoch 1760, avg loss: 0.00176
+End of epoch 1770, avg loss: 0.00175
+End of epoch 1780, avg loss: 0.00175
+End of epoch 1790, avg loss: 0.00175
+End of epoch 1800, avg loss: 0.00174
+End of epoch 1810, avg loss: 0.00174
+End of epoch 1820, avg loss: 0.00174
+End of epoch 1830, avg loss: 0.00174
+End of epoch 1840, avg loss: 0.00173
+End of epoch 1850, avg loss: 0.00173
+End of epoch 1860, avg loss: 0.00173
+End of epoch 1870, avg loss: 0.00172
+End of epoch 1880, avg loss: 0.00172
+End of epoch 1890, avg loss: 0.00172
+End of epoch 1900, avg loss: 0.00172
+End of epoch 1910, avg loss: 0.00171
+End of epoch 1920, avg loss: 0.00171
+End of epoch 1930, avg loss: 0.00171
+End of epoch 1940, avg loss: 0.00170
+End of epoch 1950, avg loss: 0.00170
+End of epoch 1960, avg loss: 0.00170
+End of epoch 1970, avg loss: 0.00170
+End of epoch 1980, avg loss: 0.00169
+End of epoch 1990, avg loss: 0.00169
+Remaining epochs: 96.782 s
+Last Epoch Loss: 0.0016881514
+0: ──RY(0.079)───||─╭●──────────────||──RY(-0.209)──||──RZ(0.652)──||──RY(0.178)───||─╭●────── ···
+1: ──RY(-0.388)──||─╰X─╭●───────────||──RY(-0.084)──||──RZ(0.652)──||──RY(-0.381)──||─╰X─╭●─── ···
+2: ──RY(0.301)───||────╰X─╭●────────||──RY(-0.320)──||──RZ(0.652)──||──RY(0.258)───||────╰X─╭● ···
+3: ──RY(0.725)───||───────╰X─╭●─╭X──||──RY(-0.324)──||──RZ(0.652)──||──RY(-0.520)──||───────╰X ···
+4: ──RY(-0.313)──||───────╭X─╰X─╰●──||──RY(0.312)───||──RZ(0.652)──||──RY(-0.746)──||───────╭X ···
+5: ──RY(0.229)───||────╭X─╰●────────||──RY(0.497)───||──RZ(0.652)──||──RY(0.080)───||────╭X─╰● ···
+6: ──RY(0.023)───||─╭X─╰●───────────||──RY(-0.377)──||──RZ(0.652)──||──RY(-0.369)──||─╭X─╰●─── ···
+7: ──RY(0.304)───||─╰●──────────────||──RY(0.538)───||──RZ(0.652)──||──RY(0.350)───||─╰●────── ···
+
+0: ··· ────────||──RY(0.026)───||──RZ(0.652)──||──RY(-0.226)──||─╭●──────────────||──RY(-0.230) ···
+1: ··· ────────||──RY(0.294)───||──RZ(0.652)──||──RY(-0.194)──||─╰X─╭●───────────||──RY(0.168)─ ···
+2: ··· ────────||──RY(-0.083)──||──RZ(0.652)──||──RY(0.206)───||────╰X─╭●────────||──RY(-0.374) ···
+3: ··· ─╭●─╭X──||──RY(0.172)───||──RZ(0.652)──||──RY(0.124)───||───────╰X─╭●─╭X──||──RY(-0.548) ···
+4: ··· ─╰X─╰●──||──RY(-0.523)──||──RZ(0.652)──||──RY(0.255)───||───────╭X─╰X─╰●──||──RY(0.529)─ ···
+5: ··· ────────||──RY(-0.251)──||──RZ(0.652)──||──RY(0.014)───||────╭X─╰●────────||──RY(-0.732) ···
+6: ··· ────────||──RY(-0.136)──||──RZ(0.652)──||──RY(0.331)───||─╭X─╰●───────────||──RY(0.097)─ ···
+7: ··· ────────||──RY(-0.524)──||──RZ(0.652)──||──RY(-0.371)──||─╰●──────────────||──RY(-0.434) ···
+
+0: ··· ──||──RZ(0.652)──||──RY(0.279)───||─╭●──────────────||──RY(0.497)───||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(0.540)───||─╰X─╭●───────────||──RY(-0.121)──||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(0.570)───||────╰X─╭●────────||──RY(0.149)───||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(-0.219)──||───────╰X─╭●─╭X──||──RY(0.239)───||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(0.302)───||───────╭X─╰X─╰●──||──RY(0.782)───||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(0.306)───||────╭X─╰●────────||──RY(0.406)───||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(-0.188)──||─╭X─╰●───────────||──RY(-0.342)──||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(0.175)───||─╰●──────────────||──RY(0.155)───||──RZ(0.652)──|| ···
+
+0: ··· ──RY(0.057)───||─╭●──────────────||──RY(-0.545)──||──RZ(0.652)──||──RY(0.549)───||─╭●─── ···
+1: ··· ──RY(-0.408)──||─╰X─╭●───────────||──RY(0.397)───||──RZ(0.652)──||──RY(0.224)───||─╰X─╭● ···
+2: ··· ──RY(0.323)───||────╰X─╭●────────||──RY(0.078)───||──RZ(0.652)──||──RY(-0.124)──||────╰X ···
+3: ··· ──RY(0.395)───||───────╰X─╭●─╭X──||──RY(-0.232)──||──RZ(0.652)──||──RY(-0.524)──||────── ···
+4: ··· ──RY(0.115)───||───────╭X─╰X─╰●──||──RY(0.365)───||──RZ(0.652)──||──RY(0.688)───||────── ···
+5: ··· ──RY(-0.625)──||────╭X─╰●────────||──RY(0.335)───||──RZ(0.652)──||──RY(1.136)───||────╭X ···
+6: ··· ──RY(-0.155)──||─╭X─╰●───────────||──RY(-0.253)──||──RZ(0.652)──||──RY(-0.497)──||─╭X─╰● ···
+7: ··· ──RY(0.671)───||─╰●──────────────||──RY(-0.655)──||──RZ(0.652)──||──RY(-0.499)──||─╰●─── ···
+
+0: ··· ───────────||──RY(-0.282)──||──RZ(0.652)──||──RY(0.729)───||─╭●──────────────|| ···
+1: ··· ───────────||──RY(0.675)───||──RZ(0.652)──||──RY(0.238)───||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(-0.278)──||──RZ(0.652)──||──RY(-0.227)──||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(0.705)───||──RZ(0.652)──||──RY(0.289)───||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(-0.033)──||──RZ(0.652)──||──RY(0.332)───||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(0.837)───||──RZ(0.652)──||──RY(-0.152)──||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(0.068)───||──RZ(0.652)──||──RY(0.665)───||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(0.533)───||──RZ(0.652)──||──RY(0.112)───||─╰●──────────────|| ···
+
+0: ··· ──RY(-0.289)──||──RZ(0.652)──||──RY(-0.554)──||─╭●──────────────||──RY(0.057)──┤  <Z>
+1: ··· ──RY(0.450)───||──RZ(0.652)──||──RY(-0.446)──||─╰X─╭●───────────||──RY(0.083)──┤  <Z>
+2: ··· ──RY(-0.144)──||──RZ(0.652)──||──RY(0.330)───||────╰X─╭●────────||──RY(-0.266)─┤  <Z>
+3: ··· ──RY(-1.159)──||──RZ(0.652)──||──RY(-0.960)──||───────╰X─╭●─╭X──||──RY(-0.922)─┤  <Z>
+4: ··· ──RY(-0.354)──||──RZ(0.652)──||──RY(0.174)───||───────╭X─╰X─╰●──||──RY(-0.431)─┤  <Z>
+5: ··· ──RY(0.590)───||──RZ(0.652)──||──RY(-0.698)──||────╭X─╰●────────||──RY(-0.667)─┤  <Z>
+6: ··· ──RY(-0.777)──||──RZ(0.652)──||──RY(-0.398)──||─╭X─╰●───────────||──RY(-0.629)─┤  <Z>
+7: ··· ──RY(0.347)───||──RZ(0.652)──||──RY(0.299)───||─╰●──────────────||──RY(-0.558)─┤  <Z>
+Iteration 9, seed 3463881757
+args.qubits=8
+args.layers=8
+args.seed=3463881757
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.47968
+First epoch: 100.549 s
+End of epoch 10, avg loss: 0.19004
+End of epoch 20, avg loss: 0.14557
+End of epoch 30, avg loss: 0.12351
+End of epoch 40, avg loss: 0.09649
+End of epoch 50, avg loss: 0.08130
+End of epoch 60, avg loss: 0.06890
+End of epoch 70, avg loss: 0.05884
+End of epoch 80, avg loss: 0.05218
+End of epoch 90, avg loss: 0.04647
+End of epoch 100, avg loss: 0.04120
+End of epoch 110, avg loss: 0.03650
+End of epoch 120, avg loss: 0.03236
+End of epoch 130, avg loss: 0.02889
+End of epoch 140, avg loss: 0.02602
+End of epoch 150, avg loss: 0.02354
+End of epoch 160, avg loss: 0.02135
+End of epoch 170, avg loss: 0.01943
+End of epoch 180, avg loss: 0.01777
+End of epoch 190, avg loss: 0.01637
+End of epoch 200, avg loss: 0.01518
+End of epoch 210, avg loss: 0.01415
+End of epoch 220, avg loss: 0.01324
+End of epoch 230, avg loss: 0.01241
+End of epoch 240, avg loss: 0.01166
+End of epoch 250, avg loss: 0.01097
+End of epoch 260, avg loss: 0.01035
+End of epoch 270, avg loss: 0.00978
+End of epoch 280, avg loss: 0.00928
+End of epoch 290, avg loss: 0.00882
+End of epoch 300, avg loss: 0.00841
+End of epoch 310, avg loss: 0.00804
+End of epoch 320, avg loss: 0.00770
+End of epoch 330, avg loss: 0.00738
+End of epoch 340, avg loss: 0.00709
+End of epoch 350, avg loss: 0.00681
+End of epoch 360, avg loss: 0.00655
+End of epoch 370, avg loss: 0.00630
+End of epoch 380, avg loss: 0.00607
+End of epoch 390, avg loss: 0.00584
+End of epoch 400, avg loss: 0.00563
+End of epoch 410, avg loss: 0.00543
+End of epoch 420, avg loss: 0.00527
+End of epoch 430, avg loss: 0.00519
+End of epoch 440, avg loss: 0.00497
+End of epoch 450, avg loss: 0.00485
+End of epoch 460, avg loss: 0.00468
+End of epoch 470, avg loss: 0.00458
+End of epoch 480, avg loss: 0.00456
+End of epoch 490, avg loss: 0.00436
+End of epoch 500, avg loss: 0.00429
+End of epoch 510, avg loss: 0.00418
+End of epoch 520, avg loss: 0.00410
+End of epoch 530, avg loss: 0.00410
+End of epoch 540, avg loss: 0.00396
+End of epoch 550, avg loss: 0.00392
+End of epoch 560, avg loss: 0.00399
+End of epoch 570, avg loss: 0.00375
+End of epoch 580, avg loss: 0.00399
+End of epoch 590, avg loss: 0.00363
+End of epoch 600, avg loss: 0.00374
+End of epoch 610, avg loss: 0.00352
+End of epoch 620, avg loss: 0.00380
+End of epoch 630, avg loss: 0.00342
+End of epoch 640, avg loss: 0.00344
+End of epoch 650, avg loss: 0.00377
+End of epoch 660, avg loss: 0.00343
+End of epoch 670, avg loss: 0.00331
+End of epoch 680, avg loss: 0.00325
+End of epoch 690, avg loss: 0.00322
+End of epoch 700, avg loss: 0.00320
+End of epoch 710, avg loss: 0.00318
+End of epoch 720, avg loss: 0.00316
+End of epoch 730, avg loss: 0.00314
+End of epoch 740, avg loss: 0.00311
+End of epoch 750, avg loss: 0.00308
+End of epoch 760, avg loss: 0.00304
+End of epoch 770, avg loss: 0.00301
+End of epoch 780, avg loss: 0.00298
+End of epoch 790, avg loss: 0.00294
+End of epoch 800, avg loss: 0.00291
+End of epoch 810, avg loss: 0.00288
+End of epoch 820, avg loss: 0.00285
+End of epoch 830, avg loss: 0.00283
+End of epoch 840, avg loss: 0.00280
+End of epoch 850, avg loss: 0.00277
+End of epoch 860, avg loss: 0.00275
+End of epoch 870, avg loss: 0.00272
+End of epoch 880, avg loss: 0.00270
+End of epoch 890, avg loss: 0.00268
+End of epoch 900, avg loss: 0.00266
+End of epoch 910, avg loss: 0.00263
+End of epoch 920, avg loss: 0.00261
+End of epoch 930, avg loss: 0.00259
+End of epoch 940, avg loss: 0.00257
+End of epoch 950, avg loss: 0.00255
+End of epoch 960, avg loss: 0.00253
+End of epoch 970, avg loss: 0.00251
+End of epoch 980, avg loss: 0.00250
+End of epoch 990, avg loss: 0.00248
+End of epoch 1000, avg loss: 0.00246
+End of epoch 1010, avg loss: 0.00245
+End of epoch 1020, avg loss: 0.00243
+End of epoch 1030, avg loss: 0.00241
+End of epoch 1040, avg loss: 0.00240
+End of epoch 1050, avg loss: 0.00238
+End of epoch 1060, avg loss: 0.00237
+End of epoch 1070, avg loss: 0.00235
+End of epoch 1080, avg loss: 0.00234
+End of epoch 1090, avg loss: 0.00233
+End of epoch 1100, avg loss: 0.00231
+End of epoch 1110, avg loss: 0.00230
+End of epoch 1120, avg loss: 0.00229
+End of epoch 1130, avg loss: 0.00227
+End of epoch 1140, avg loss: 0.00226
+End of epoch 1150, avg loss: 0.00225
+End of epoch 1160, avg loss: 0.00224
+End of epoch 1170, avg loss: 0.00223
+End of epoch 1180, avg loss: 0.00221
+End of epoch 1190, avg loss: 0.00220
+End of epoch 1200, avg loss: 0.00219
+End of epoch 1210, avg loss: 0.00218
+End of epoch 1220, avg loss: 0.00217
+End of epoch 1230, avg loss: 0.00216
+End of epoch 1240, avg loss: 0.00215
+End of epoch 1250, avg loss: 0.00214
+End of epoch 1260, avg loss: 0.00213
+End of epoch 1270, avg loss: 0.00212
+End of epoch 1280, avg loss: 0.00211
+End of epoch 1290, avg loss: 0.00210
+End of epoch 1300, avg loss: 0.00209
+End of epoch 1310, avg loss: 0.00208
+End of epoch 1320, avg loss: 0.00207
+End of epoch 1330, avg loss: 0.00206
+End of epoch 1340, avg loss: 0.00205
+End of epoch 1350, avg loss: 0.00205
+End of epoch 1360, avg loss: 0.00204
+End of epoch 1370, avg loss: 0.00203
+End of epoch 1380, avg loss: 0.00202
+End of epoch 1390, avg loss: 0.00201
+End of epoch 1400, avg loss: 0.00200
+End of epoch 1410, avg loss: 0.00200
+End of epoch 1420, avg loss: 0.00199
+End of epoch 1430, avg loss: 0.00198
+End of epoch 1440, avg loss: 0.00197
+End of epoch 1450, avg loss: 0.00196
+End of epoch 1460, avg loss: 0.00196
+End of epoch 1470, avg loss: 0.00195
+End of epoch 1480, avg loss: 0.00194
+End of epoch 1490, avg loss: 0.00194
+End of epoch 1500, avg loss: 0.00193
+End of epoch 1510, avg loss: 0.00192
+End of epoch 1520, avg loss: 0.00192
+End of epoch 1530, avg loss: 0.00191
+End of epoch 1540, avg loss: 0.00190
+End of epoch 1550, avg loss: 0.00190
+End of epoch 1560, avg loss: 0.00189
+End of epoch 1570, avg loss: 0.00188
+End of epoch 1580, avg loss: 0.00188
+End of epoch 1590, avg loss: 0.00187
+End of epoch 1600, avg loss: 0.00186
+End of epoch 1610, avg loss: 0.00186
+End of epoch 1620, avg loss: 0.00185
+End of epoch 1630, avg loss: 0.00185
+End of epoch 1640, avg loss: 0.00184
+End of epoch 1650, avg loss: 0.00184
+End of epoch 1660, avg loss: 0.00183
+End of epoch 1670, avg loss: 0.00182
+End of epoch 1680, avg loss: 0.00182
+End of epoch 1690, avg loss: 0.00181
+End of epoch 1700, avg loss: 0.00181
+End of epoch 1710, avg loss: 0.00180
+End of epoch 1720, avg loss: 0.00180
+End of epoch 1730, avg loss: 0.00179
+End of epoch 1740, avg loss: 0.00179
+End of epoch 1750, avg loss: 0.00178
+End of epoch 1760, avg loss: 0.00178
+End of epoch 1770, avg loss: 0.00177
+End of epoch 1780, avg loss: 0.00177
+End of epoch 1790, avg loss: 0.00176
+End of epoch 1800, avg loss: 0.00176
+End of epoch 1810, avg loss: 0.00176
+End of epoch 1820, avg loss: 0.00175
+End of epoch 1830, avg loss: 0.00175
+End of epoch 1840, avg loss: 0.00174
+End of epoch 1850, avg loss: 0.00174
+End of epoch 1860, avg loss: 0.00173
+End of epoch 1870, avg loss: 0.00173
+End of epoch 1880, avg loss: 0.00172
+End of epoch 1890, avg loss: 0.00172
+End of epoch 1900, avg loss: 0.00172
+End of epoch 1910, avg loss: 0.00171
+End of epoch 1920, avg loss: 0.00171
+End of epoch 1930, avg loss: 0.00171
+End of epoch 1940, avg loss: 0.00170
+End of epoch 1950, avg loss: 0.00170
+End of epoch 1960, avg loss: 0.00169
+End of epoch 1970, avg loss: 0.00169
+End of epoch 1980, avg loss: 0.00169
+End of epoch 1990, avg loss: 0.00168
+Remaining epochs: 97.003 s
+Last Epoch Loss: 0.001678994
+0: ──RY(0.330)───||─╭●──────────────||──RY(0.098)───||──RZ(0.652)──||──RY(0.322)───||─╭●────── ···
+1: ──RY(-0.363)──||─╰X─╭●───────────||──RY(0.056)───||──RZ(0.652)──||──RY(-0.796)──||─╰X─╭●─── ···
+2: ──RY(-0.271)──||────╰X─╭●────────||──RY(-0.482)──||──RZ(0.652)──||──RY(-0.553)──||────╰X─╭● ···
+3: ──RY(-0.253)──||───────╰X─╭●─╭X──||──RY(0.643)───||──RZ(0.652)──||──RY(-0.183)──||───────╰X ···
+4: ──RY(0.534)───||───────╭X─╰X─╰●──||──RY(-0.181)──||──RZ(0.652)──||──RY(0.529)───||───────╭X ···
+5: ──RY(0.167)───||────╭X─╰●────────||──RY(-0.417)──||──RZ(0.652)──||──RY(-0.584)──||────╭X─╰● ···
+6: ──RY(0.181)───||─╭X─╰●───────────||──RY(0.051)───||──RZ(0.652)──||──RY(0.278)───||─╭X─╰●─── ···
+7: ──RY(-0.158)──||─╰●──────────────||──RY(-0.393)──||──RZ(0.652)──||──RY(-0.091)──||─╰●────── ···
+
+0: ··· ────────||──RY(-0.817)──||──RZ(0.652)──||──RY(0.567)───||─╭●──────────────||──RY(0.557)─ ···
+1: ··· ────────||──RY(0.498)───||──RZ(0.652)──||──RY(-0.387)──||─╰X─╭●───────────||──RY(-0.684) ···
+2: ··· ────────||──RY(0.707)───||──RZ(0.652)──||──RY(0.055)───||────╰X─╭●────────||──RY(0.427)─ ···
+3: ··· ─╭●─╭X──||──RY(0.840)───||──RZ(0.652)──||──RY(-0.095)──||───────╰X─╭●─╭X──||──RY(0.311)─ ···
+4: ··· ─╰X─╰●──||──RY(-0.401)──||──RZ(0.652)──||──RY(0.145)───||───────╭X─╰X─╰●──||──RY(0.876)─ ···
+5: ··· ────────||──RY(0.660)───||──RZ(0.652)──||──RY(0.337)───||────╭X─╰●────────||──RY(-0.223) ···
+6: ··· ────────||──RY(0.547)───||──RZ(0.652)──||──RY(-0.078)──||─╭X─╰●───────────||──RY(-0.348) ···
+7: ··· ────────||──RY(0.575)───||──RZ(0.652)──||──RY(0.023)───||─╰●──────────────||──RY(-0.792) ···
+
+0: ··· ──||──RZ(0.652)──||──RY(-0.176)──||─╭●──────────────||──RY(-0.404)──||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(-0.774)──||─╰X─╭●───────────||──RY(-0.404)──||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(0.650)───||────╰X─╭●────────||──RY(0.250)───||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(-0.498)──||───────╰X─╭●─╭X──||──RY(0.371)───||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(-0.002)──||───────╭X─╰X─╰●──||──RY(0.499)───||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(1.031)───||────╭X─╰●────────||──RY(0.793)───||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(0.062)───||─╭X─╰●───────────||──RY(-0.015)──||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(0.688)───||─╰●──────────────||──RY(0.234)───||──RZ(0.652)──|| ···
+
+0: ··· ──RY(0.097)───||─╭●──────────────||──RY(-0.151)──||──RZ(0.652)──||──RY(-0.602)──||─╭●─── ···
+1: ··· ──RY(0.059)───||─╰X─╭●───────────||──RY(-0.050)──||──RZ(0.652)──||──RY(-0.102)──||─╰X─╭● ···
+2: ··· ──RY(0.406)───||────╰X─╭●────────||──RY(-0.066)──||──RZ(0.652)──||──RY(-0.493)──||────╰X ···
+3: ··· ──RY(-0.486)──||───────╰X─╭●─╭X──||──RY(0.236)───||──RZ(0.652)──||──RY(0.922)───||────── ···
+4: ··· ──RY(0.304)───||───────╭X─╰X─╰●──||──RY(-0.312)──||──RZ(0.652)──||──RY(-0.798)──||────── ···
+5: ··· ──RY(0.232)───||────╭X─╰●────────||──RY(-0.209)──||──RZ(0.652)──||──RY(-0.242)──||────╭X ···
+6: ··· ──RY(0.188)───||─╭X─╰●───────────||──RY(-0.569)──||──RZ(0.652)──||──RY(0.397)───||─╭X─╰● ···
+7: ··· ──RY(0.246)───||─╰●──────────────||──RY(0.457)───||──RZ(0.652)──||──RY(-0.486)──||─╰●─── ···
+
+0: ··· ───────────||──RY(0.110)───||──RZ(0.652)──||──RY(-0.461)──||─╭●──────────────|| ···
+1: ··· ───────────||──RY(0.273)───||──RZ(0.652)──||──RY(-0.518)──||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(0.083)───||──RZ(0.652)──||──RY(-0.070)──||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(0.135)───||──RZ(0.652)──||──RY(1.021)───||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(0.030)───||──RZ(0.652)──||──RY(0.048)───||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(-0.019)──||──RZ(0.652)──||──RY(0.463)───||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(0.409)───||──RZ(0.652)──||──RY(-0.383)──||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(-0.141)──||──RZ(0.652)──||──RY(-0.390)──||─╰●──────────────|| ···
+
+0: ··· ──RY(0.209)──||──RZ(0.652)──||──RY(-0.771)──||─╭●──────────────||──RY(-0.413)─┤  <Z>
+1: ··· ──RY(0.477)──||──RZ(0.652)──||──RY(0.444)───||─╰X─╭●───────────||──RY(0.769)──┤  <Z>
+2: ··· ──RY(0.023)──||──RZ(0.652)──||──RY(0.601)───||────╰X─╭●────────||──RY(-0.102)─┤  <Z>
+3: ··· ──RY(0.107)──||──RZ(0.652)──||──RY(0.353)───||───────╰X─╭●─╭X──||──RY(0.039)──┤  <Z>
+4: ··· ──RY(0.170)──||──RZ(0.652)──||──RY(0.202)───||───────╭X─╰X─╰●──||──RY(0.300)──┤  <Z>
+5: ··· ──RY(0.545)──||──RZ(0.652)──||──RY(-0.625)──||────╭X─╰●────────||──RY(-0.467)─┤  <Z>
+6: ··· ──RY(0.032)──||──RZ(0.652)──||──RY(-0.036)──||─╭X─╰●───────────||──RY(0.037)──┤  <Z>
+7: ··· ──RY(0.393)──||──RZ(0.652)──||──RY(-0.377)──||─╰●──────────────||──RY(0.542)──┤  <Z>
+Iteration 10, seed 1474576525
+args.qubits=8
+args.layers=8
+args.seed=1474576525
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.37866
+First epoch: 101.126 s
+End of epoch 10, avg loss: 0.14062
+End of epoch 20, avg loss: 0.13232
+End of epoch 30, avg loss: 0.10380
+End of epoch 40, avg loss: 0.08642
+End of epoch 50, avg loss: 0.06603
+End of epoch 60, avg loss: 0.05106
+End of epoch 70, avg loss: 0.04129
+End of epoch 80, avg loss: 0.03389
+End of epoch 90, avg loss: 0.02908
+End of epoch 100, avg loss: 0.02531
+End of epoch 110, avg loss: 0.02219
+End of epoch 120, avg loss: 0.01959
+End of epoch 130, avg loss: 0.01749
+End of epoch 140, avg loss: 0.01567
+End of epoch 150, avg loss: 0.01407
+End of epoch 160, avg loss: 0.01265
+End of epoch 170, avg loss: 0.01143
+End of epoch 180, avg loss: 0.01042
+End of epoch 190, avg loss: 0.00958
+End of epoch 200, avg loss: 0.00888
+End of epoch 210, avg loss: 0.00829
+End of epoch 220, avg loss: 0.00777
+End of epoch 230, avg loss: 0.00731
+End of epoch 240, avg loss: 0.00690
+End of epoch 250, avg loss: 0.00652
+End of epoch 260, avg loss: 0.00617
+End of epoch 270, avg loss: 0.00585
+End of epoch 280, avg loss: 0.00557
+End of epoch 290, avg loss: 0.00532
+End of epoch 300, avg loss: 0.00509
+End of epoch 310, avg loss: 0.00516
+End of epoch 320, avg loss: 0.00478
+End of epoch 330, avg loss: 0.00459
+End of epoch 340, avg loss: 0.00446
+End of epoch 350, avg loss: 0.00433
+End of epoch 360, avg loss: 0.00426
+End of epoch 370, avg loss: 0.00410
+End of epoch 380, avg loss: 0.00399
+End of epoch 390, avg loss: 0.00390
+End of epoch 400, avg loss: 0.00394
+End of epoch 410, avg loss: 0.00387
+End of epoch 420, avg loss: 0.00367
+End of epoch 430, avg loss: 0.00362
+End of epoch 440, avg loss: 0.00367
+End of epoch 450, avg loss: 0.00350
+End of epoch 460, avg loss: 0.00362
+End of epoch 470, avg loss: 0.00339
+End of epoch 480, avg loss: 0.00342
+End of epoch 490, avg loss: 0.00331
+End of epoch 500, avg loss: 0.00325
+End of epoch 510, avg loss: 0.00343
+End of epoch 520, avg loss: 0.00316
+End of epoch 530, avg loss: 0.00328
+End of epoch 540, avg loss: 0.00309
+End of epoch 550, avg loss: 0.00339
+End of epoch 560, avg loss: 0.00303
+End of epoch 570, avg loss: 0.00301
+End of epoch 580, avg loss: 0.00323
+End of epoch 590, avg loss: 0.00309
+End of epoch 600, avg loss: 0.00295
+End of epoch 610, avg loss: 0.00291
+End of epoch 620, avg loss: 0.00292
+End of epoch 630, avg loss: 0.00295
+End of epoch 640, avg loss: 0.00295
+End of epoch 650, avg loss: 0.00290
+End of epoch 660, avg loss: 0.00285
+End of epoch 670, avg loss: 0.00281
+End of epoch 680, avg loss: 0.00279
+End of epoch 690, avg loss: 0.00278
+End of epoch 700, avg loss: 0.00277
+End of epoch 710, avg loss: 0.00275
+End of epoch 720, avg loss: 0.00273
+End of epoch 730, avg loss: 0.00271
+End of epoch 740, avg loss: 0.00269
+End of epoch 750, avg loss: 0.00267
+End of epoch 760, avg loss: 0.00266
+End of epoch 770, avg loss: 0.00264
+End of epoch 780, avg loss: 0.00262
+End of epoch 790, avg loss: 0.00261
+End of epoch 800, avg loss: 0.00259
+End of epoch 810, avg loss: 0.00258
+End of epoch 820, avg loss: 0.00256
+End of epoch 830, avg loss: 0.00255
+End of epoch 840, avg loss: 0.00254
+End of epoch 850, avg loss: 0.00252
+End of epoch 860, avg loss: 0.00251
+End of epoch 870, avg loss: 0.00250
+End of epoch 880, avg loss: 0.00248
+End of epoch 890, avg loss: 0.00247
+End of epoch 900, avg loss: 0.00246
+End of epoch 910, avg loss: 0.00245
+End of epoch 920, avg loss: 0.00243
+End of epoch 930, avg loss: 0.00242
+End of epoch 940, avg loss: 0.00241
+End of epoch 950, avg loss: 0.00240
+End of epoch 960, avg loss: 0.00239
+End of epoch 970, avg loss: 0.00238
+End of epoch 980, avg loss: 0.00237
+End of epoch 990, avg loss: 0.00236
+End of epoch 1000, avg loss: 0.00235
+End of epoch 1010, avg loss: 0.00234
+End of epoch 1020, avg loss: 0.00233
+End of epoch 1030, avg loss: 0.00232
+End of epoch 1040, avg loss: 0.00231
+End of epoch 1050, avg loss: 0.00231
+End of epoch 1060, avg loss: 0.00230
+End of epoch 1070, avg loss: 0.00229
+End of epoch 1080, avg loss: 0.00228
+End of epoch 1090, avg loss: 0.00227
+End of epoch 1100, avg loss: 0.00226
+End of epoch 1110, avg loss: 0.00226
+End of epoch 1120, avg loss: 0.00225
+End of epoch 1130, avg loss: 0.00224
+End of epoch 1140, avg loss: 0.00223
+End of epoch 1150, avg loss: 0.00223
+End of epoch 1160, avg loss: 0.00222
+End of epoch 1170, avg loss: 0.00221
+End of epoch 1180, avg loss: 0.00221
+End of epoch 1190, avg loss: 0.00220
+End of epoch 1200, avg loss: 0.00219
+End of epoch 1210, avg loss: 0.00219
+End of epoch 1220, avg loss: 0.00218
+End of epoch 1230, avg loss: 0.00218
+End of epoch 1240, avg loss: 0.00217
+End of epoch 1250, avg loss: 0.00216
+End of epoch 1260, avg loss: 0.00216
+End of epoch 1270, avg loss: 0.00215
+End of epoch 1280, avg loss: 0.00215
+End of epoch 1290, avg loss: 0.00214
+End of epoch 1300, avg loss: 0.00214
+End of epoch 1310, avg loss: 0.00213
+End of epoch 1320, avg loss: 0.00212
+End of epoch 1330, avg loss: 0.00212
+End of epoch 1340, avg loss: 0.00211
+End of epoch 1350, avg loss: 0.00211
+End of epoch 1360, avg loss: 0.00210
+End of epoch 1370, avg loss: 0.00210
+End of epoch 1380, avg loss: 0.00209
+End of epoch 1390, avg loss: 0.00209
+End of epoch 1400, avg loss: 0.00208
+End of epoch 1410, avg loss: 0.00208
+End of epoch 1420, avg loss: 0.00208
+End of epoch 1430, avg loss: 0.00207
+End of epoch 1440, avg loss: 0.00207
+End of epoch 1450, avg loss: 0.00206
+End of epoch 1460, avg loss: 0.00206
+End of epoch 1470, avg loss: 0.00205
+End of epoch 1480, avg loss: 0.00205
+End of epoch 1490, avg loss: 0.00204
+End of epoch 1500, avg loss: 0.00204
+End of epoch 1510, avg loss: 0.00204
+End of epoch 1520, avg loss: 0.00203
+End of epoch 1530, avg loss: 0.00203
+End of epoch 1540, avg loss: 0.00202
+End of epoch 1550, avg loss: 0.00202
+End of epoch 1560, avg loss: 0.00201
+End of epoch 1570, avg loss: 0.00201
+End of epoch 1580, avg loss: 0.00201
+End of epoch 1590, avg loss: 0.00200
+End of epoch 1600, avg loss: 0.00200
+End of epoch 1610, avg loss: 0.00199
+End of epoch 1620, avg loss: 0.00199
+End of epoch 1630, avg loss: 0.00199
+End of epoch 1640, avg loss: 0.00198
+End of epoch 1650, avg loss: 0.00198
+End of epoch 1660, avg loss: 0.00198
+End of epoch 1670, avg loss: 0.00197
+End of epoch 1680, avg loss: 0.00197
+End of epoch 1690, avg loss: 0.00196
+End of epoch 1700, avg loss: 0.00196
+End of epoch 1710, avg loss: 0.00196
+End of epoch 1720, avg loss: 0.00195
+End of epoch 1730, avg loss: 0.00195
+End of epoch 1740, avg loss: 0.00195
+End of epoch 1750, avg loss: 0.00194
+End of epoch 1760, avg loss: 0.00194
+End of epoch 1770, avg loss: 0.00194
+End of epoch 1780, avg loss: 0.00193
+End of epoch 1790, avg loss: 0.00193
+End of epoch 1800, avg loss: 0.00193
+End of epoch 1810, avg loss: 0.00192
+End of epoch 1820, avg loss: 0.00192
+End of epoch 1830, avg loss: 0.00192
+End of epoch 1840, avg loss: 0.00191
+End of epoch 1850, avg loss: 0.00191
+End of epoch 1860, avg loss: 0.00190
+End of epoch 1870, avg loss: 0.00190
+End of epoch 1880, avg loss: 0.00190
+End of epoch 1890, avg loss: 0.00189
+End of epoch 1900, avg loss: 0.00189
+End of epoch 1910, avg loss: 0.00189
+End of epoch 1920, avg loss: 0.00188
+End of epoch 1930, avg loss: 0.00188
+End of epoch 1940, avg loss: 0.00188
+End of epoch 1950, avg loss: 0.00187
+End of epoch 1960, avg loss: 0.00187
+End of epoch 1970, avg loss: 0.00187
+End of epoch 1980, avg loss: 0.00187
+End of epoch 1990, avg loss: 0.00186
+Remaining epochs: 97.041 s
+Last Epoch Loss: 0.0018588849
+0: ──RY(0.028)───||─╭●──────────────||──RY(0.236)───||──RZ(0.652)──||──RY(0.217)───||─╭●────── ···
+1: ──RY(0.799)───||─╰X─╭●───────────||──RY(-0.146)──||──RZ(0.652)──||──RY(-0.315)──||─╰X─╭●─── ···
+2: ──RY(0.658)───||────╰X─╭●────────||──RY(-0.395)──||──RZ(0.652)──||──RY(-0.738)──||────╰X─╭● ···
+3: ──RY(-0.454)──||───────╰X─╭●─╭X──||──RY(0.027)───||──RZ(0.652)──||──RY(-0.782)──||───────╰X ···
+4: ──RY(0.185)───||───────╭X─╰X─╰●──||──RY(-0.350)──||──RZ(0.652)──||──RY(-0.087)──||───────╭X ···
+5: ──RY(-0.309)──||────╭X─╰●────────||──RY(-0.152)──||──RZ(0.652)──||──RY(-0.152)──||────╭X─╰● ···
+6: ──RY(-0.378)──||─╭X─╰●───────────||──RY(-0.171)──||──RZ(0.652)──||──RY(-0.311)──||─╭X─╰●─── ···
+7: ──RY(0.283)───||─╰●──────────────||──RY(-0.265)──||──RZ(0.652)──||──RY(-0.676)──||─╰●────── ···
+
+0: ··· ────────||──RY(-0.411)──||──RZ(0.652)──||──RY(0.494)───||─╭●──────────────||──RY(0.468)─ ···
+1: ··· ────────||──RY(-0.293)──||──RZ(0.652)──||──RY(0.837)───||─╰X─╭●───────────||──RY(-0.307) ···
+2: ··· ────────||──RY(-0.678)──||──RZ(0.652)──||──RY(-0.825)──||────╰X─╭●────────||──RY(-0.231) ···
+3: ··· ─╭●─╭X──||──RY(-0.089)──||──RZ(0.652)──||──RY(0.157)───||───────╰X─╭●─╭X──||──RY(0.302)─ ···
+4: ··· ─╰X─╰●──||──RY(-0.060)──||──RZ(0.652)──||──RY(-0.594)──||───────╭X─╰X─╰●──||──RY(-0.274) ···
+5: ··· ────────||──RY(0.153)───||──RZ(0.652)──||──RY(-0.777)──||────╭X─╰●────────||──RY(-0.890) ···
+6: ··· ────────||──RY(0.549)───||──RZ(0.652)──||──RY(0.719)───||─╭X─╰●───────────||──RY(-0.150) ···
+7: ··· ────────||──RY(-0.745)──||──RZ(0.652)──||──RY(-0.550)──||─╰●──────────────||──RY(0.374)─ ···
+
+0: ··· ──||──RZ(0.652)──||──RY(-0.741)──||─╭●──────────────||──RY(0.505)───||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(0.600)───||─╰X─╭●───────────||──RY(0.044)───||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(-0.046)──||────╰X─╭●────────||──RY(0.198)───||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(0.024)───||───────╰X─╭●─╭X──||──RY(-0.440)──||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(-0.238)──||───────╭X─╰X─╰●──||──RY(-0.442)──||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(-0.584)──||────╭X─╰●────────||──RY(0.588)───||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(-0.795)──||─╭X─╰●───────────||──RY(0.114)───||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(-0.024)──||─╰●──────────────||──RY(-0.502)──||──RZ(0.652)──|| ···
+
+0: ··· ──RY(0.185)───||─╭●──────────────||──RY(-0.520)──||──RZ(0.652)──||──RY(0.482)───||─╭●─── ···
+1: ··· ──RY(-0.342)──||─╰X─╭●───────────||──RY(-0.617)──||──RZ(0.652)──||──RY(-0.559)──||─╰X─╭● ···
+2: ··· ──RY(-0.262)──||────╰X─╭●────────||──RY(0.079)───||──RZ(0.652)──||──RY(-0.502)──||────╰X ···
+3: ··· ──RY(-0.373)──||───────╰X─╭●─╭X──||──RY(-0.060)──||──RZ(0.652)──||──RY(0.006)───||────── ···
+4: ··· ──RY(0.544)───||───────╭X─╰X─╰●──||──RY(-0.104)──||──RZ(0.652)──||──RY(-0.394)──||────── ···
+5: ··· ──RY(0.663)───||────╭X─╰●────────||──RY(0.221)───||──RZ(0.652)──||──RY(-0.821)──||────╭X ···
+6: ··· ──RY(1.074)───||─╭X─╰●───────────||──RY(-0.262)──||──RZ(0.652)──||──RY(-0.441)──||─╭X─╰● ···
+7: ··· ──RY(-0.651)──||─╰●──────────────||──RY(-0.697)──||──RZ(0.652)──||──RY(0.643)───||─╰●─── ···
+
+0: ··· ───────────||──RY(-0.406)──||──RZ(0.652)──||──RY(0.277)───||─╭●──────────────|| ···
+1: ··· ───────────||──RY(-0.845)──||──RZ(0.652)──||──RY(0.100)───||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(-0.106)──||──RZ(0.652)──||──RY(-0.380)──||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(-0.166)──||──RZ(0.652)──||──RY(-0.046)──||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(0.122)───||──RZ(0.652)──||──RY(0.267)───||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(-0.714)──||──RZ(0.652)──||──RY(-0.433)──||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(0.303)───||──RZ(0.652)──||──RY(0.601)───||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(0.053)───||──RZ(0.652)──||──RY(-0.671)──||─╰●──────────────|| ···
+
+0: ··· ──RY(0.580)───||──RZ(0.652)──||──RY(-0.168)──||─╭●──────────────||──RY(0.218)──┤  <Z>
+1: ··· ──RY(0.424)───||──RZ(0.652)──||──RY(-0.461)──||─╰X─╭●───────────||──RY(-0.107)─┤  <Z>
+2: ··· ──RY(0.535)───||──RZ(0.652)──||──RY(0.062)───||────╰X─╭●────────||──RY(0.210)──┤  <Z>
+3: ··· ──RY(0.724)───||──RZ(0.652)──||──RY(-0.832)──||───────╰X─╭●─╭X──||──RY(-0.975)─┤  <Z>
+4: ··· ──RY(0.474)───||──RZ(0.652)──||──RY(0.856)───||───────╭X─╰X─╰●──||──RY(-0.131)─┤  <Z>
+5: ··· ──RY(-0.278)──||──RZ(0.652)──||──RY(-0.522)──||────╭X─╰●────────||──RY(0.422)──┤  <Z>
+6: ··· ──RY(-0.335)──||──RZ(0.652)──||──RY(-0.009)──||─╭X─╰●───────────||──RY(0.199)──┤  <Z>
+7: ··· ──RY(-0.238)──||──RZ(0.652)──||──RY(-0.039)──||─╰●──────────────||──RY(0.362)──┤  <Z>
+Iteration 11, seed 3994142495
+args.qubits=8
+args.layers=8
+args.seed=3994142495
+args.epochs=2000
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+Diff method selected: backprop
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=13 for 8 grid points
+qnn_block_shape=(2, 8), num_blocks=8
+a_val=np.float64(0.19645990185196058), a_val*jnp.pi=np.float64(0.6171969843830911)
+Begin training loop...
+End of epoch 0, avg loss: 0.36048
+First epoch: 102.867 s
+End of epoch 10, avg loss: 0.11966
+End of epoch 20, avg loss: 0.12129
+End of epoch 30, avg loss: 0.09647
+End of epoch 40, avg loss: 0.08733
+End of epoch 50, avg loss: 0.07533
+End of epoch 60, avg loss: 0.06465
+End of epoch 70, avg loss: 0.05443
+End of epoch 80, avg loss: 0.04535
+End of epoch 90, avg loss: 0.03823
+End of epoch 100, avg loss: 0.03265
+End of epoch 110, avg loss: 0.02778
+End of epoch 120, avg loss: 0.02358
+End of epoch 130, avg loss: 0.01997
+End of epoch 140, avg loss: 0.01701
+End of epoch 150, avg loss: 0.01477
+End of epoch 160, avg loss: 0.01309
+End of epoch 170, avg loss: 0.01178
+End of epoch 180, avg loss: 0.01077
+End of epoch 190, avg loss: 0.00996
+End of epoch 200, avg loss: 0.00930
+End of epoch 210, avg loss: 0.00874
+End of epoch 220, avg loss: 0.00827
+End of epoch 230, avg loss: 0.00786
+End of epoch 240, avg loss: 0.00751
+End of epoch 250, avg loss: 0.00720
+End of epoch 260, avg loss: 0.00692
+End of epoch 270, avg loss: 0.00666
+End of epoch 280, avg loss: 0.00642
+End of epoch 290, avg loss: 0.00619
+End of epoch 300, avg loss: 0.00598
+End of epoch 310, avg loss: 0.00577
+End of epoch 320, avg loss: 0.00558
+End of epoch 330, avg loss: 0.00540
+End of epoch 340, avg loss: 0.00526
+End of epoch 350, avg loss: 0.00510
+End of epoch 360, avg loss: 0.00496
+End of epoch 370, avg loss: 0.00485
+End of epoch 380, avg loss: 0.00474
+End of epoch 390, avg loss: 0.00464
+End of epoch 400, avg loss: 0.00455
+End of epoch 410, avg loss: 0.00458
+End of epoch 420, avg loss: 0.00444
+End of epoch 430, avg loss: 0.00435
+End of epoch 440, avg loss: 0.00424
+End of epoch 450, avg loss: 0.00430
+End of epoch 460, avg loss: 0.00416
+End of epoch 470, avg loss: 0.00405
+End of epoch 480, avg loss: 0.00405
+End of epoch 490, avg loss: 0.00394
+End of epoch 500, avg loss: 0.00407
+End of epoch 510, avg loss: 0.00393
+End of epoch 520, avg loss: 0.00381
+End of epoch 530, avg loss: 0.00378
+End of epoch 540, avg loss: 0.00371
+End of epoch 550, avg loss: 0.00393
+End of epoch 560, avg loss: 0.00374
+End of epoch 570, avg loss: 0.00360
+End of epoch 580, avg loss: 0.00362
+End of epoch 590, avg loss: 0.00352
+End of epoch 600, avg loss: 0.00358
+End of epoch 610, avg loss: 0.00347
+End of epoch 620, avg loss: 0.00344
+End of epoch 630, avg loss: 0.00361
+End of epoch 640, avg loss: 0.00337
+End of epoch 650, avg loss: 0.00360
+End of epoch 660, avg loss: 0.00331
+End of epoch 670, avg loss: 0.00351
+End of epoch 680, avg loss: 0.00326
+End of epoch 690, avg loss: 0.00342
+End of epoch 700, avg loss: 0.00320
+End of epoch 710, avg loss: 0.00349
+End of epoch 720, avg loss: 0.00316
+End of epoch 730, avg loss: 0.00318
+End of epoch 740, avg loss: 0.00340
+End of epoch 750, avg loss: 0.00320
+End of epoch 760, avg loss: 0.00310
+End of epoch 770, avg loss: 0.00309
+End of epoch 780, avg loss: 0.00313
+End of epoch 790, avg loss: 0.00315
+End of epoch 800, avg loss: 0.00309
+End of epoch 810, avg loss: 0.00304
+End of epoch 820, avg loss: 0.00302
+End of epoch 830, avg loss: 0.00301
+End of epoch 840, avg loss: 0.00301
+End of epoch 850, avg loss: 0.00299
+End of epoch 860, avg loss: 0.00296
+End of epoch 870, avg loss: 0.00294
+End of epoch 880, avg loss: 0.00292
+End of epoch 890, avg loss: 0.00290
+End of epoch 900, avg loss: 0.00289
+End of epoch 910, avg loss: 0.00287
+End of epoch 920, avg loss: 0.00285
+End of epoch 930, avg loss: 0.00283
+End of epoch 940, avg loss: 0.00282
+End of epoch 950, avg loss: 0.00280
+End of epoch 960, avg loss: 0.00278
+End of epoch 970, avg loss: 0.00277
+End of epoch 980, avg loss: 0.00275
+End of epoch 990, avg loss: 0.00274
+End of epoch 1000, avg loss: 0.00272
+End of epoch 1010, avg loss: 0.00271
+End of epoch 1020, avg loss: 0.00269
+End of epoch 1030, avg loss: 0.00268
+End of epoch 1040, avg loss: 0.00266
+End of epoch 1050, avg loss: 0.00265
+End of epoch 1060, avg loss: 0.00263
+End of epoch 1070, avg loss: 0.00262
+End of epoch 1080, avg loss: 0.00260
+End of epoch 1090, avg loss: 0.00259
+End of epoch 1100, avg loss: 0.00257
+End of epoch 1110, avg loss: 0.00256
+End of epoch 1120, avg loss: 0.00254
+End of epoch 1130, avg loss: 0.00253
+End of epoch 1140, avg loss: 0.00252
+End of epoch 1150, avg loss: 0.00250
+End of epoch 1160, avg loss: 0.00249
+End of epoch 1170, avg loss: 0.00248
+End of epoch 1180, avg loss: 0.00246
+End of epoch 1190, avg loss: 0.00245
+End of epoch 1200, avg loss: 0.00244
+End of epoch 1210, avg loss: 0.00243
+End of epoch 1220, avg loss: 0.00241
+End of epoch 1230, avg loss: 0.00240
+End of epoch 1240, avg loss: 0.00239
+End of epoch 1250, avg loss: 0.00238
+End of epoch 1260, avg loss: 0.00236
+End of epoch 1270, avg loss: 0.00235
+End of epoch 1280, avg loss: 0.00234
+End of epoch 1290, avg loss: 0.00233
+End of epoch 1300, avg loss: 0.00232
+End of epoch 1310, avg loss: 0.00231
+End of epoch 1320, avg loss: 0.00230
+End of epoch 1330, avg loss: 0.00228
+End of epoch 1340, avg loss: 0.00227
+End of epoch 1350, avg loss: 0.00226
+End of epoch 1360, avg loss: 0.00225
+End of epoch 1370, avg loss: 0.00224
+End of epoch 1380, avg loss: 0.00223
+End of epoch 1390, avg loss: 0.00222
+End of epoch 1400, avg loss: 0.00221
+End of epoch 1410, avg loss: 0.00220
+End of epoch 1420, avg loss: 0.00219
+End of epoch 1430, avg loss: 0.00218
+End of epoch 1440, avg loss: 0.00217
+End of epoch 1450, avg loss: 0.00216
+End of epoch 1460, avg loss: 0.00215
+End of epoch 1470, avg loss: 0.00214
+End of epoch 1480, avg loss: 0.00213
+End of epoch 1490, avg loss: 0.00213
+End of epoch 1500, avg loss: 0.00212
+End of epoch 1510, avg loss: 0.00211
+End of epoch 1520, avg loss: 0.00210
+End of epoch 1530, avg loss: 0.00209
+End of epoch 1540, avg loss: 0.00208
+End of epoch 1550, avg loss: 0.00207
+End of epoch 1560, avg loss: 0.00207
+End of epoch 1570, avg loss: 0.00206
+End of epoch 1580, avg loss: 0.00205
+End of epoch 1590, avg loss: 0.00204
+End of epoch 1600, avg loss: 0.00203
+End of epoch 1610, avg loss: 0.00203
+End of epoch 1620, avg loss: 0.00202
+End of epoch 1630, avg loss: 0.00201
+End of epoch 1640, avg loss: 0.00200
+End of epoch 1650, avg loss: 0.00200
+End of epoch 1660, avg loss: 0.00199
+End of epoch 1670, avg loss: 0.00198
+End of epoch 1680, avg loss: 0.00198
+End of epoch 1690, avg loss: 0.00197
+End of epoch 1700, avg loss: 0.00196
+End of epoch 1710, avg loss: 0.00196
+End of epoch 1720, avg loss: 0.00195
+End of epoch 1730, avg loss: 0.00194
+End of epoch 1740, avg loss: 0.00194
+End of epoch 1750, avg loss: 0.00193
+End of epoch 1760, avg loss: 0.00192
+End of epoch 1770, avg loss: 0.00192
+End of epoch 1780, avg loss: 0.00191
+End of epoch 1790, avg loss: 0.00191
+End of epoch 1800, avg loss: 0.00190
+End of epoch 1810, avg loss: 0.00189
+End of epoch 1820, avg loss: 0.00189
+End of epoch 1830, avg loss: 0.00188
+End of epoch 1840, avg loss: 0.00188
+End of epoch 1850, avg loss: 0.00187
+End of epoch 1860, avg loss: 0.00187
+End of epoch 1870, avg loss: 0.00186
+End of epoch 1880, avg loss: 0.00186
+End of epoch 1890, avg loss: 0.00185
+End of epoch 1900, avg loss: 0.00185
+End of epoch 1910, avg loss: 0.00184
+End of epoch 1920, avg loss: 0.00184
+End of epoch 1930, avg loss: 0.00183
+End of epoch 1940, avg loss: 0.00183
+End of epoch 1950, avg loss: 0.00182
+End of epoch 1960, avg loss: 0.00182
+End of epoch 1970, avg loss: 0.00181
+End of epoch 1980, avg loss: 0.00181
+End of epoch 1990, avg loss: 0.00180
+Remaining epochs: 96.727 s
+Last Epoch Loss: 0.0017980953
+0: ──RY(0.028)───||─╭●──────────────||──RY(0.191)───||──RZ(0.652)──||──RY(-0.057)──||─╭●────── ···
+1: ──RY(-0.095)──||─╰X─╭●───────────||──RY(0.651)───||──RZ(0.652)──||──RY(-0.382)──||─╰X─╭●─── ···
+2: ──RY(0.442)───||────╰X─╭●────────||──RY(-0.679)──||──RZ(0.652)──||──RY(0.023)───||────╰X─╭● ···
+3: ──RY(0.112)───||───────╰X─╭●─╭X──||──RY(-0.649)──||──RZ(0.652)──||──RY(-0.924)──||───────╰X ···
+4: ──RY(-0.410)──||───────╭X─╰X─╰●──||──RY(-0.179)──||──RZ(0.652)──||──RY(0.378)───||───────╭X ···
+5: ──RY(0.443)───||────╭X─╰●────────||──RY(-0.536)──||──RZ(0.652)──||──RY(-0.353)──||────╭X─╰● ···
+6: ──RY(0.631)───||─╭X─╰●───────────||──RY(-0.272)──||──RZ(0.652)──||──RY(-0.176)──||─╭X─╰●─── ···
+7: ──RY(-0.489)──||─╰●──────────────||──RY(0.794)───||──RZ(0.652)──||──RY(-0.620)──||─╰●────── ···
+
+0: ··· ────────||──RY(0.207)───||──RZ(0.652)──||──RY(0.358)───||─╭●──────────────||──RY(-0.304) ···
+1: ··· ────────||──RY(-0.126)──||──RZ(0.652)──||──RY(1.177)───||─╰X─╭●───────────||──RY(0.063)─ ···
+2: ··· ────────||──RY(0.276)───||──RZ(0.652)──||──RY(-0.073)──||────╰X─╭●────────||──RY(-0.326) ···
+3: ··· ─╭●─╭X──||──RY(-0.893)──||──RZ(0.652)──||──RY(0.102)───||───────╰X─╭●─╭X──||──RY(0.088)─ ···
+4: ··· ─╰X─╰●──||──RY(-0.383)──||──RZ(0.652)──||──RY(0.457)───||───────╭X─╰X─╰●──||──RY(-0.284) ···
+5: ··· ────────||──RY(0.215)───||──RZ(0.652)──||──RY(-0.500)──||────╭X─╰●────────||──RY(-0.749) ···
+6: ··· ────────||──RY(0.086)───||──RZ(0.652)──||──RY(0.341)───||─╭X─╰●───────────||──RY(-0.445) ···
+7: ··· ────────||──RY(0.766)───||──RZ(0.652)──||──RY(0.755)───||─╰●──────────────||──RY(-0.802) ···
+
+0: ··· ──||──RZ(0.652)──||──RY(0.440)───||─╭●──────────────||──RY(-0.515)──||──RZ(0.652)──|| ···
+1: ··· ──||──RZ(0.652)──||──RY(-0.222)──||─╰X─╭●───────────||──RY(-0.205)──||──RZ(0.652)──|| ···
+2: ··· ──||──RZ(0.652)──||──RY(-0.494)──||────╰X─╭●────────||──RY(0.340)───||──RZ(0.652)──|| ···
+3: ··· ──||──RZ(0.652)──||──RY(-0.563)──||───────╰X─╭●─╭X──||──RY(0.503)───||──RZ(0.652)──|| ···
+4: ··· ──||──RZ(0.652)──||──RY(0.150)───||───────╭X─╰X─╰●──||──RY(-0.009)──||──RZ(0.652)──|| ···
+5: ··· ──||──RZ(0.652)──||──RY(-0.282)──||────╭X─╰●────────||──RY(0.341)───||──RZ(0.652)──|| ···
+6: ··· ──||──RZ(0.652)──||──RY(0.550)───||─╭X─╰●───────────||──RY(-0.350)──||──RZ(0.652)──|| ···
+7: ··· ──||──RZ(0.652)──||──RY(-0.424)──||─╰●──────────────||──RY(-0.165)──||──RZ(0.652)──|| ···
+
+0: ··· ──RY(0.096)───||─╭●──────────────||──RY(-0.068)──||──RZ(0.652)──||──RY(-0.585)──||─╭●─── ···
+1: ··· ──RY(0.059)───||─╰X─╭●───────────||──RY(0.526)───||──RZ(0.652)──||──RY(0.324)───||─╰X─╭● ···
+2: ··· ──RY(-0.764)──||────╰X─╭●────────||──RY(-0.680)──||──RZ(0.652)──||──RY(0.694)───||────╰X ···
+3: ··· ──RY(-0.063)──||───────╰X─╭●─╭X──||──RY(-0.044)──||──RZ(0.652)──||──RY(0.713)───||────── ···
+4: ··· ──RY(-0.268)──||───────╭X─╰X─╰●──||──RY(-0.135)──||──RZ(0.652)──||──RY(-0.633)──||────── ···
+5: ··· ──RY(0.236)───||────╭X─╰●────────||──RY(0.521)───||──RZ(0.652)──||──RY(-0.425)──||────╭X ···
+6: ··· ──RY(0.095)───||─╭X─╰●───────────||──RY(0.539)───||──RZ(0.652)──||──RY(0.070)───||─╭X─╰● ···
+7: ··· ──RY(0.124)───||─╰●──────────────||──RY(0.466)───||──RZ(0.652)──||──RY(0.318)───||─╰●─── ···
+
+0: ··· ───────────||──RY(0.653)───||──RZ(0.652)──||──RY(-0.247)──||─╭●──────────────|| ···
+1: ··· ───────────||──RY(-0.580)──||──RZ(0.652)──||──RY(-0.437)──||─╰X─╭●───────────|| ···
+2: ··· ─╭●────────||──RY(0.481)───||──RZ(0.652)──||──RY(0.576)───||────╰X─╭●────────|| ···
+3: ··· ─╰X─╭●─╭X──||──RY(-0.237)──||──RZ(0.652)──||──RY(-0.389)──||───────╰X─╭●─╭X──|| ···
+4: ··· ─╭X─╰X─╰●──||──RY(-0.184)──||──RZ(0.652)──||──RY(-0.515)──||───────╭X─╰X─╰●──|| ···
+5: ··· ─╰●────────||──RY(-0.264)──||──RZ(0.652)──||──RY(-0.054)──||────╭X─╰●────────|| ···
+6: ··· ───────────||──RY(0.008)───||──RZ(0.652)──||──RY(-0.995)──||─╭X─╰●───────────|| ···
+7: ··· ───────────||──RY(-0.641)──||──RZ(0.652)──||──RY(-0.396)──||─╰●──────────────|| ···
+
+0: ··· ──RY(-0.558)──||──RZ(0.652)──||──RY(0.729)───||─╭●──────────────||──RY(0.448)──┤  <Z>
+1: ··· ──RY(-0.465)──||──RZ(0.652)──||──RY(0.441)───||─╰X─╭●───────────||──RY(-0.829)─┤  <Z>
+2: ··· ──RY(0.154)───||──RZ(0.652)──||──RY(0.389)───||────╰X─╭●────────||──RY(0.578)──┤  <Z>
+3: ··· ──RY(-0.036)──||──RZ(0.652)──||──RY(-0.272)──||───────╰X─╭●─╭X──||──RY(0.983)──┤  <Z>
+4: ··· ──RY(-0.233)──||──RZ(0.652)──||──RY(-0.758)──||───────╭X─╰X─╰●──||──RY(0.248)──┤  <Z>
+5: ··· ──RY(-0.091)──||──RZ(0.652)──||──RY(0.500)───||────╭X─╰●────────||──RY(-0.426)─┤  <Z>
+6: ··· ──RY(0.180)───||──RZ(0.652)──||──RY(-0.128)──||─╭X─╰●───────────||──RY(-0.702)─┤  <Z>
+7: ··· ──RY(0.099)───||──RZ(0.652)──||──RY(0.031)───||─╰●──────────────||──RY(0.201)──┤  <Z>
+==============================================================================
+                                JOB STATISTICS                                
+==============================================================================
+
+           JobId: 24474130
+      SubmitTime: 2026-10-29T00:44:58
+         EndTime: 2026-10-29T06:45:14
+         RunTime: 00:43:15
+       AllocTRES: cpu=1,mem=10G,node=1,billing=1
+       Partition: smp
+        NodeList: smp-n232
+         Command: /ihome/pgivi/jow243/code/qml4pde/QMLruns/slurm_ad.sh
+
+==============================================================================
+ For more information use the command:
+   - `sacct -M smp -j 24474130 -S 2026-10-29T00:44:58 -E 2026-10-29T06:45:14`
+
+ To control the output of the above command:
+   - Add `--format=<field1,field2,etc>` with fields of interest
+   - See the list of all possible fields by running: `sacct --helpformat`
+==============================================================================

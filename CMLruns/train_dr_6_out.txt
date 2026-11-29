@@ -1,0 +1,2438 @@
+Qubit index is 2
+Layer index is 0
+Current qubit is 12
+Current layer is 4
+Path to Python env: /ihome/pgivi/jow243/.conda/envs/mlenv/bin/python
+Iteration 0, seed 2550915199
+args.grid=12
+args.layers=4
+args.seed=2550915199
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.19654
+End of epoch 100, avg loss: 0.12952
+End of epoch 200, avg loss: 0.08968
+End of epoch 300, avg loss: 0.06328
+End of epoch 400, avg loss: 0.05881
+End of epoch 500, avg loss: 0.02348
+End of epoch 600, avg loss: 0.02158
+End of epoch 700, avg loss: 0.01963
+End of epoch 800, avg loss: 0.01898
+End of epoch 900, avg loss: 0.01849
+End of epoch 1000, avg loss: 0.01830
+End of epoch 1100, avg loss: 0.01796
+End of epoch 1200, avg loss: 0.01775
+End of epoch 1300, avg loss: 0.01757
+End of epoch 1400, avg loss: 0.01750
+End of epoch 1500, avg loss: 0.01739
+End of epoch 1600, avg loss: 0.01732
+End of epoch 1700, avg loss: 0.01720
+End of epoch 1800, avg loss: 0.01722
+End of epoch 1900, avg loss: 0.01729
+End of epoch 2000, avg loss: 0.01702
+End of epoch 2100, avg loss: 0.01697
+End of epoch 2200, avg loss: 0.01691
+End of epoch 2300, avg loss: 0.01694
+End of epoch 2400, avg loss: 0.01681
+End of epoch 2500, avg loss: 0.01688
+End of epoch 2600, avg loss: 0.01681
+End of epoch 2700, avg loss: 0.01689
+End of epoch 2800, avg loss: 0.01673
+End of epoch 2900, avg loss: 0.01676
+Last Epoch Loss: 0.016724158
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=2550915199
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.31301
+End of epoch 100, avg loss: 0.13154
+End of epoch 200, avg loss: 0.09322
+End of epoch 300, avg loss: 0.06112
+End of epoch 400, avg loss: 0.02488
+End of epoch 500, avg loss: 0.02050
+End of epoch 600, avg loss: 0.01772
+End of epoch 700, avg loss: 0.01711
+End of epoch 800, avg loss: 0.01667
+End of epoch 900, avg loss: 0.01637
+End of epoch 1000, avg loss: 0.01610
+End of epoch 1100, avg loss: 0.01588
+End of epoch 1200, avg loss: 0.01582
+End of epoch 1300, avg loss: 0.01548
+End of epoch 1400, avg loss: 0.01515
+End of epoch 1500, avg loss: 0.01517
+End of epoch 1600, avg loss: 0.01479
+End of epoch 1700, avg loss: 0.01391
+End of epoch 1800, avg loss: 0.01323
+End of epoch 1900, avg loss: 0.01260
+End of epoch 2000, avg loss: 0.01224
+End of epoch 2100, avg loss: 0.01201
+End of epoch 2200, avg loss: 0.01201
+End of epoch 2300, avg loss: 0.01188
+End of epoch 2400, avg loss: 0.01182
+End of epoch 2500, avg loss: 0.01156
+End of epoch 2600, avg loss: 0.01148
+End of epoch 2700, avg loss: 0.01132
+End of epoch 2800, avg loss: 0.01144
+End of epoch 2900, avg loss: 0.01116
+Last Epoch Loss: 0.011234599
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+Iteration 1, seed 4226235457
+args.grid=12
+args.layers=4
+args.seed=4226235457
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.24565
+End of epoch 100, avg loss: 0.12911
+End of epoch 200, avg loss: 0.08801
+End of epoch 300, avg loss: 0.03527
+End of epoch 400, avg loss: 0.02203
+End of epoch 500, avg loss: 0.02072
+End of epoch 600, avg loss: 0.02035
+End of epoch 700, avg loss: 0.01944
+End of epoch 800, avg loss: 0.01937
+End of epoch 900, avg loss: 0.01813
+End of epoch 1000, avg loss: 0.01837
+End of epoch 1100, avg loss: 0.01705
+End of epoch 1200, avg loss: 0.01717
+End of epoch 1300, avg loss: 0.01663
+End of epoch 1400, avg loss: 0.01638
+End of epoch 1500, avg loss: 0.01619
+End of epoch 1600, avg loss: 0.01604
+End of epoch 1700, avg loss: 0.01599
+End of epoch 1800, avg loss: 0.01579
+End of epoch 1900, avg loss: 0.01564
+End of epoch 2000, avg loss: 0.01547
+End of epoch 2100, avg loss: 0.01553
+End of epoch 2200, avg loss: 0.01473
+End of epoch 2300, avg loss: 0.01497
+End of epoch 2400, avg loss: 0.01465
+End of epoch 2500, avg loss: 0.01453
+End of epoch 2600, avg loss: 0.01403
+End of epoch 2700, avg loss: 0.01408
+End of epoch 2800, avg loss: 0.01385
+End of epoch 2900, avg loss: 0.01390
+Last Epoch Loss: 0.013704746
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=4226235457
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.28968
+End of epoch 100, avg loss: 0.11730
+End of epoch 200, avg loss: 0.08542
+End of epoch 300, avg loss: 0.03589
+End of epoch 400, avg loss: 0.02151
+End of epoch 500, avg loss: 0.01947
+End of epoch 600, avg loss: 0.01772
+End of epoch 700, avg loss: 0.01682
+End of epoch 800, avg loss: 0.01660
+End of epoch 900, avg loss: 0.01587
+End of epoch 1000, avg loss: 0.01582
+End of epoch 1100, avg loss: 0.01563
+End of epoch 1200, avg loss: 0.01542
+End of epoch 1300, avg loss: 0.01547
+End of epoch 1400, avg loss: 0.01535
+End of epoch 1500, avg loss: 0.01500
+End of epoch 1600, avg loss: 0.01471
+End of epoch 1700, avg loss: 0.01362
+End of epoch 1800, avg loss: 0.01292
+End of epoch 1900, avg loss: 0.01274
+End of epoch 2000, avg loss: 0.01238
+End of epoch 2100, avg loss: 0.01236
+End of epoch 2200, avg loss: 0.01179
+End of epoch 2300, avg loss: 0.01132
+End of epoch 2400, avg loss: 0.01124
+End of epoch 2500, avg loss: 0.01111
+End of epoch 2600, avg loss: 0.01091
+End of epoch 2700, avg loss: 0.01052
+End of epoch 2800, avg loss: 0.00985
+End of epoch 2900, avg loss: 0.00969
+Last Epoch Loss: 0.009274697
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+Iteration 2, seed 2256780430
+args.grid=12
+args.layers=4
+args.seed=2256780430
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.22290
+End of epoch 100, avg loss: 0.15402
+End of epoch 200, avg loss: 0.12251
+End of epoch 300, avg loss: 0.09736
+End of epoch 400, avg loss: 0.06411
+End of epoch 500, avg loss: 0.06157
+End of epoch 600, avg loss: 0.06003
+End of epoch 700, avg loss: 0.03173
+End of epoch 800, avg loss: 0.02482
+End of epoch 900, avg loss: 0.02350
+End of epoch 1000, avg loss: 0.02301
+End of epoch 1100, avg loss: 0.02241
+End of epoch 1200, avg loss: 0.02209
+End of epoch 1300, avg loss: 0.02186
+End of epoch 1400, avg loss: 0.02160
+End of epoch 1500, avg loss: 0.02125
+End of epoch 1600, avg loss: 0.02120
+End of epoch 1700, avg loss: 0.02095
+End of epoch 1800, avg loss: 0.02083
+End of epoch 1900, avg loss: 0.02067
+End of epoch 2000, avg loss: 0.02059
+End of epoch 2100, avg loss: 0.02076
+End of epoch 2200, avg loss: 0.02028
+End of epoch 2300, avg loss: 0.02019
+End of epoch 2400, avg loss: 0.01994
+End of epoch 2500, avg loss: 0.01988
+End of epoch 2600, avg loss: 0.01959
+End of epoch 2700, avg loss: 0.01937
+End of epoch 2800, avg loss: 0.01933
+End of epoch 2900, avg loss: 0.01917
+Last Epoch Loss: 0.019104043
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=2256780430
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.24035
+End of epoch 100, avg loss: 0.11064
+End of epoch 200, avg loss: 0.07700
+End of epoch 300, avg loss: 0.06328
+End of epoch 400, avg loss: 0.02766
+End of epoch 500, avg loss: 0.02079
+End of epoch 600, avg loss: 0.01764
+End of epoch 700, avg loss: 0.01698
+End of epoch 800, avg loss: 0.01645
+End of epoch 900, avg loss: 0.01601
+End of epoch 1000, avg loss: 0.01570
+End of epoch 1100, avg loss: 0.01615
+End of epoch 1200, avg loss: 0.01546
+End of epoch 1300, avg loss: 0.01562
+End of epoch 1400, avg loss: 0.01505
+End of epoch 1500, avg loss: 0.01513
+End of epoch 1600, avg loss: 0.01490
+End of epoch 1700, avg loss: 0.01456
+End of epoch 1800, avg loss: 0.01464
+End of epoch 1900, avg loss: 0.01368
+End of epoch 2000, avg loss: 0.01333
+End of epoch 2100, avg loss: 0.01270
+End of epoch 2200, avg loss: 0.01227
+End of epoch 2300, avg loss: 0.01223
+End of epoch 2400, avg loss: 0.01197
+End of epoch 2500, avg loss: 0.01166
+End of epoch 2600, avg loss: 0.01143
+End of epoch 2700, avg loss: 0.01144
+End of epoch 2800, avg loss: 0.01114
+End of epoch 2900, avg loss: 0.01105
+Last Epoch Loss: 0.010767612
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+Iteration 3, seed 3177509348
+args.grid=12
+args.layers=4
+args.seed=3177509348
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.19662
+End of epoch 100, avg loss: 0.13039
+End of epoch 200, avg loss: 0.08758
+End of epoch 300, avg loss: 0.05911
+End of epoch 400, avg loss: 0.02795
+End of epoch 500, avg loss: 0.02394
+End of epoch 600, avg loss: 0.02335
+End of epoch 700, avg loss: 0.02122
+End of epoch 800, avg loss: 0.02096
+End of epoch 900, avg loss: 0.02039
+End of epoch 1000, avg loss: 0.01987
+End of epoch 1100, avg loss: 0.01983
+End of epoch 1200, avg loss: 0.01972
+End of epoch 1300, avg loss: 0.01959
+End of epoch 1400, avg loss: 0.01929
+End of epoch 1500, avg loss: 0.01923
+End of epoch 1600, avg loss: 0.01950
+End of epoch 1700, avg loss: 0.01933
+End of epoch 1800, avg loss: 0.01915
+End of epoch 1900, avg loss: 0.01917
+End of epoch 2000, avg loss: 0.01928
+End of epoch 2100, avg loss: 0.01943
+End of epoch 2200, avg loss: 0.01940
+End of epoch 2300, avg loss: 0.01918
+End of epoch 2400, avg loss: 0.01903
+End of epoch 2500, avg loss: 0.01898
+End of epoch 2600, avg loss: 0.01897
+End of epoch 2700, avg loss: 0.01886
+End of epoch 2800, avg loss: 0.01873
+End of epoch 2900, avg loss: 0.01854
+Last Epoch Loss: 0.018396517
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=3177509348
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.21685
+End of epoch 100, avg loss: 0.10996
+End of epoch 200, avg loss: 0.07058
+End of epoch 300, avg loss: 0.03431
+End of epoch 400, avg loss: 0.02223
+End of epoch 500, avg loss: 0.01837
+End of epoch 600, avg loss: 0.01728
+End of epoch 700, avg loss: 0.01644
+End of epoch 800, avg loss: 0.01611
+End of epoch 900, avg loss: 0.01582
+End of epoch 1000, avg loss: 0.01585
+End of epoch 1100, avg loss: 0.01551
+End of epoch 1200, avg loss: 0.01542
+End of epoch 1300, avg loss: 0.01531
+End of epoch 1400, avg loss: 0.01518
+End of epoch 1500, avg loss: 0.01537
+End of epoch 1600, avg loss: 0.01498
+End of epoch 1700, avg loss: 0.01440
+End of epoch 1800, avg loss: 0.01444
+End of epoch 1900, avg loss: 0.01306
+End of epoch 2000, avg loss: 0.01218
+End of epoch 2100, avg loss: 0.01193
+End of epoch 2200, avg loss: 0.01187
+End of epoch 2300, avg loss: 0.01156
+End of epoch 2400, avg loss: 0.01141
+End of epoch 2500, avg loss: 0.01132
+End of epoch 2600, avg loss: 0.01077
+End of epoch 2700, avg loss: 0.01058
+End of epoch 2800, avg loss: 0.01007
+End of epoch 2900, avg loss: 0.00978
+Last Epoch Loss: 0.0095857475
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+Iteration 4, seed 2374617572
+args.grid=12
+args.layers=4
+args.seed=2374617572
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.21315
+End of epoch 100, avg loss: 0.14143
+End of epoch 200, avg loss: 0.08922
+End of epoch 300, avg loss: 0.06073
+End of epoch 400, avg loss: 0.03713
+End of epoch 500, avg loss: 0.02515
+End of epoch 600, avg loss: 0.02132
+End of epoch 700, avg loss: 0.02041
+End of epoch 800, avg loss: 0.01976
+End of epoch 900, avg loss: 0.01929
+End of epoch 1000, avg loss: 0.01889
+End of epoch 1100, avg loss: 0.01850
+End of epoch 1200, avg loss: 0.01827
+End of epoch 1300, avg loss: 0.01802
+End of epoch 1400, avg loss: 0.01802
+End of epoch 1500, avg loss: 0.01799
+End of epoch 1600, avg loss: 0.01778
+End of epoch 1700, avg loss: 0.01753
+End of epoch 1800, avg loss: 0.01710
+End of epoch 1900, avg loss: 0.01721
+End of epoch 2000, avg loss: 0.01738
+End of epoch 2100, avg loss: 0.01715
+End of epoch 2200, avg loss: 0.01714
+End of epoch 2300, avg loss: 0.01669
+End of epoch 2400, avg loss: 0.01655
+End of epoch 2500, avg loss: 0.01655
+End of epoch 2600, avg loss: 0.01683
+End of epoch 2700, avg loss: 0.01672
+End of epoch 2800, avg loss: 0.01633
+End of epoch 2900, avg loss: 0.01631
+Last Epoch Loss: 0.015805354
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=2374617572
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.19102
+End of epoch 100, avg loss: 0.10994
+End of epoch 200, avg loss: 0.05847
+End of epoch 300, avg loss: 0.02869
+End of epoch 400, avg loss: 0.02147
+End of epoch 500, avg loss: 0.01857
+End of epoch 600, avg loss: 0.01699
+End of epoch 700, avg loss: 0.01659
+End of epoch 800, avg loss: 0.01643
+End of epoch 900, avg loss: 0.01637
+End of epoch 1000, avg loss: 0.01603
+End of epoch 1100, avg loss: 0.01601
+End of epoch 1200, avg loss: 0.01578
+End of epoch 1300, avg loss: 0.01552
+End of epoch 1400, avg loss: 0.01542
+End of epoch 1500, avg loss: 0.01516
+End of epoch 1600, avg loss: 0.01509
+End of epoch 1700, avg loss: 0.01527
+End of epoch 1800, avg loss: 0.01501
+End of epoch 1900, avg loss: 0.01395
+End of epoch 2000, avg loss: 0.01341
+End of epoch 2100, avg loss: 0.01313
+End of epoch 2200, avg loss: 0.01295
+End of epoch 2300, avg loss: 0.01243
+End of epoch 2400, avg loss: 0.01238
+End of epoch 2500, avg loss: 0.01237
+End of epoch 2600, avg loss: 0.01177
+End of epoch 2700, avg loss: 0.01184
+End of epoch 2800, avg loss: 0.01142
+End of epoch 2900, avg loss: 0.01114
+Last Epoch Loss: 0.011008433
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+Iteration 5, seed 1327373028
+args.grid=12
+args.layers=4
+args.seed=1327373028
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.23537
+End of epoch 100, avg loss: 0.14421
+End of epoch 200, avg loss: 0.09184
+End of epoch 300, avg loss: 0.06152
+End of epoch 400, avg loss: 0.03361
+End of epoch 500, avg loss: 0.02054
+End of epoch 600, avg loss: 0.01907
+End of epoch 700, avg loss: 0.01821
+End of epoch 800, avg loss: 0.01780
+End of epoch 900, avg loss: 0.01738
+End of epoch 1000, avg loss: 0.01695
+End of epoch 1100, avg loss: 0.01688
+End of epoch 1200, avg loss: 0.01691
+End of epoch 1300, avg loss: 0.01697
+End of epoch 1400, avg loss: 0.01663
+End of epoch 1500, avg loss: 0.01678
+End of epoch 1600, avg loss: 0.01688
+End of epoch 1700, avg loss: 0.01681
+End of epoch 1800, avg loss: 0.01665
+End of epoch 1900, avg loss: 0.01648
+End of epoch 2000, avg loss: 0.01647
+End of epoch 2100, avg loss: 0.01629
+End of epoch 2200, avg loss: 0.01623
+End of epoch 2300, avg loss: 0.01621
+End of epoch 2400, avg loss: 0.01607
+End of epoch 2500, avg loss: 0.01595
+End of epoch 2600, avg loss: 0.01571
+End of epoch 2700, avg loss: 0.01569
+End of epoch 2800, avg loss: 0.01554
+End of epoch 2900, avg loss: 0.01536
+Last Epoch Loss: 0.015403616
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=1327373028
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.29974
+End of epoch 100, avg loss: 0.11324
+End of epoch 200, avg loss: 0.10502
+End of epoch 300, avg loss: 0.07410
+End of epoch 400, avg loss: 0.05144
+End of epoch 500, avg loss: 0.02424
+End of epoch 600, avg loss: 0.02027
+End of epoch 700, avg loss: 0.01908
+End of epoch 800, avg loss: 0.01774
+End of epoch 900, avg loss: 0.01661
+End of epoch 1000, avg loss: 0.01623
+End of epoch 1100, avg loss: 0.01579
+End of epoch 1200, avg loss: 0.01564
+End of epoch 1300, avg loss: 0.01574
+End of epoch 1400, avg loss: 0.01534
+End of epoch 1500, avg loss: 0.01557
+End of epoch 1600, avg loss: 0.01496
+End of epoch 1700, avg loss: 0.01503
+End of epoch 1800, avg loss: 0.01466
+End of epoch 1900, avg loss: 0.01424
+End of epoch 2000, avg loss: 0.01370
+End of epoch 2100, avg loss: 0.01303
+End of epoch 2200, avg loss: 0.01281
+End of epoch 2300, avg loss: 0.01213
+End of epoch 2400, avg loss: 0.01194
+End of epoch 2500, avg loss: 0.01165
+End of epoch 2600, avg loss: 0.01156
+End of epoch 2700, avg loss: 0.01140
+End of epoch 2800, avg loss: 0.01132
+End of epoch 2900, avg loss: 0.01104
+Last Epoch Loss: 0.011124142
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+Iteration 6, seed 2839927667
+args.grid=12
+args.layers=4
+args.seed=2839927667
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.19466
+End of epoch 100, avg loss: 0.15008
+End of epoch 200, avg loss: 0.12281
+End of epoch 300, avg loss: 0.09316
+End of epoch 400, avg loss: 0.06358
+End of epoch 500, avg loss: 0.06160
+End of epoch 600, avg loss: 0.05761
+End of epoch 700, avg loss: 0.05727
+End of epoch 800, avg loss: 0.05714
+End of epoch 900, avg loss: 0.05817
+End of epoch 1000, avg loss: 0.05718
+End of epoch 1100, avg loss: 0.05697
+End of epoch 1200, avg loss: 0.05683
+End of epoch 1300, avg loss: 0.05683
+End of epoch 1400, avg loss: 0.05686
+End of epoch 1500, avg loss: 0.05663
+End of epoch 1600, avg loss: 0.05677
+End of epoch 1700, avg loss: 0.05665
+End of epoch 1800, avg loss: 0.05654
+End of epoch 1900, avg loss: 0.05676
+End of epoch 2000, avg loss: 0.05659
+End of epoch 2100, avg loss: 0.05649
+End of epoch 2200, avg loss: 0.05646
+End of epoch 2300, avg loss: 0.05644
+End of epoch 2400, avg loss: 0.05686
+End of epoch 2500, avg loss: 0.05658
+End of epoch 2600, avg loss: 0.05648
+End of epoch 2700, avg loss: 0.05628
+End of epoch 2800, avg loss: 0.05633
+End of epoch 2900, avg loss: 0.05615
+Last Epoch Loss: 0.055971477
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=2839927667
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.19223
+End of epoch 100, avg loss: 0.11889
+End of epoch 200, avg loss: 0.10628
+End of epoch 300, avg loss: 0.07005
+End of epoch 400, avg loss: 0.02748
+End of epoch 500, avg loss: 0.02232
+End of epoch 600, avg loss: 0.01922
+End of epoch 700, avg loss: 0.01823
+End of epoch 800, avg loss: 0.01678
+End of epoch 900, avg loss: 0.01665
+End of epoch 1000, avg loss: 0.01613
+End of epoch 1100, avg loss: 0.01589
+End of epoch 1200, avg loss: 0.01565
+End of epoch 1300, avg loss: 0.01562
+End of epoch 1400, avg loss: 0.01553
+End of epoch 1500, avg loss: 0.01518
+End of epoch 1600, avg loss: 0.01501
+End of epoch 1700, avg loss: 0.01490
+End of epoch 1800, avg loss: 0.01453
+End of epoch 1900, avg loss: 0.01383
+End of epoch 2000, avg loss: 0.01337
+End of epoch 2100, avg loss: 0.01291
+End of epoch 2200, avg loss: 0.01280
+End of epoch 2300, avg loss: 0.01227
+End of epoch 2400, avg loss: 0.01222
+End of epoch 2500, avg loss: 0.01222
+End of epoch 2600, avg loss: 0.01188
+End of epoch 2700, avg loss: 0.01194
+End of epoch 2800, avg loss: 0.01164
+End of epoch 2900, avg loss: 0.01164
+Last Epoch Loss: 0.011475985
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+Iteration 7, seed 705639710
+args.grid=12
+args.layers=4
+args.seed=705639710
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.21610
+End of epoch 100, avg loss: 0.13340
+End of epoch 200, avg loss: 0.11482
+End of epoch 300, avg loss: 0.07505
+End of epoch 400, avg loss: 0.04307
+End of epoch 500, avg loss: 0.02197
+End of epoch 600, avg loss: 0.02124
+End of epoch 700, avg loss: 0.01942
+End of epoch 800, avg loss: 0.01895
+End of epoch 900, avg loss: 0.01821
+End of epoch 1000, avg loss: 0.01814
+End of epoch 1100, avg loss: 0.01765
+End of epoch 1200, avg loss: 0.01763
+End of epoch 1300, avg loss: 0.01756
+End of epoch 1400, avg loss: 0.01740
+End of epoch 1500, avg loss: 0.01731
+End of epoch 1600, avg loss: 0.01711
+End of epoch 1700, avg loss: 0.01735
+End of epoch 1800, avg loss: 0.01724
+End of epoch 1900, avg loss: 0.01697
+End of epoch 2000, avg loss: 0.01701
+End of epoch 2100, avg loss: 0.01678
+End of epoch 2200, avg loss: 0.01687
+End of epoch 2300, avg loss: 0.01641
+End of epoch 2400, avg loss: 0.01630
+End of epoch 2500, avg loss: 0.01622
+End of epoch 2600, avg loss: 0.01607
+End of epoch 2700, avg loss: 0.01580
+End of epoch 2800, avg loss: 0.01593
+End of epoch 2900, avg loss: 0.01602
+Last Epoch Loss: 0.01566684
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=705639710
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.30608
+End of epoch 100, avg loss: 0.13544
+End of epoch 200, avg loss: 0.09974
+End of epoch 300, avg loss: 0.07047
+End of epoch 400, avg loss: 0.02939
+End of epoch 500, avg loss: 0.01954
+End of epoch 600, avg loss: 0.01778
+End of epoch 700, avg loss: 0.01732
+End of epoch 800, avg loss: 0.01679
+End of epoch 900, avg loss: 0.01654
+End of epoch 1000, avg loss: 0.01642
+End of epoch 1100, avg loss: 0.01574
+End of epoch 1200, avg loss: 0.01616
+End of epoch 1300, avg loss: 0.01607
+End of epoch 1400, avg loss: 0.01562
+End of epoch 1500, avg loss: 0.01562
+End of epoch 1600, avg loss: 0.01558
+End of epoch 1700, avg loss: 0.01529
+End of epoch 1800, avg loss: 0.01539
+End of epoch 1900, avg loss: 0.01488
+End of epoch 2000, avg loss: 0.01436
+End of epoch 2100, avg loss: 0.01304
+End of epoch 2200, avg loss: 0.01264
+End of epoch 2300, avg loss: 0.01249
+End of epoch 2400, avg loss: 0.01210
+End of epoch 2500, avg loss: 0.01174
+End of epoch 2600, avg loss: 0.01141
+End of epoch 2700, avg loss: 0.01144
+End of epoch 2800, avg loss: 0.01122
+End of epoch 2900, avg loss: 0.01121
+Last Epoch Loss: 0.010739676
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+Iteration 8, seed 1858448855
+args.grid=12
+args.layers=4
+args.seed=1858448855
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.21318
+End of epoch 100, avg loss: 0.12872
+End of epoch 200, avg loss: 0.09729
+End of epoch 300, avg loss: 0.06338
+End of epoch 400, avg loss: 0.05928
+End of epoch 500, avg loss: 0.02774
+End of epoch 600, avg loss: 0.02210
+End of epoch 700, avg loss: 0.02110
+End of epoch 800, avg loss: 0.02029
+End of epoch 900, avg loss: 0.02006
+End of epoch 1000, avg loss: 0.01975
+End of epoch 1100, avg loss: 0.01954
+End of epoch 1200, avg loss: 0.01954
+End of epoch 1300, avg loss: 0.01936
+End of epoch 1400, avg loss: 0.01913
+End of epoch 1500, avg loss: 0.01894
+End of epoch 1600, avg loss: 0.01875
+End of epoch 1700, avg loss: 0.01863
+End of epoch 1800, avg loss: 0.01857
+End of epoch 1900, avg loss: 0.01842
+End of epoch 2000, avg loss: 0.01840
+End of epoch 2100, avg loss: 0.01856
+End of epoch 2200, avg loss: 0.01842
+End of epoch 2300, avg loss: 0.01831
+End of epoch 2400, avg loss: 0.01831
+End of epoch 2500, avg loss: 0.01827
+End of epoch 2600, avg loss: 0.01827
+End of epoch 2700, avg loss: 0.01822
+End of epoch 2800, avg loss: 0.01824
+End of epoch 2900, avg loss: 0.01820
+Last Epoch Loss: 0.018196572
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=1858448855
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.19779
+End of epoch 100, avg loss: 0.11120
+End of epoch 200, avg loss: 0.10137
+End of epoch 300, avg loss: 0.07201
+End of epoch 400, avg loss: 0.02747
+End of epoch 500, avg loss: 0.02045
+End of epoch 600, avg loss: 0.01806
+End of epoch 700, avg loss: 0.01821
+End of epoch 800, avg loss: 0.01645
+End of epoch 900, avg loss: 0.01611
+End of epoch 1000, avg loss: 0.01572
+End of epoch 1100, avg loss: 0.01577
+End of epoch 1200, avg loss: 0.01527
+End of epoch 1300, avg loss: 0.01485
+End of epoch 1400, avg loss: 0.01443
+End of epoch 1500, avg loss: 0.01347
+End of epoch 1600, avg loss: 0.01273
+End of epoch 1700, avg loss: 0.01265
+End of epoch 1800, avg loss: 0.01234
+End of epoch 1900, avg loss: 0.01185
+End of epoch 2000, avg loss: 0.01191
+End of epoch 2100, avg loss: 0.01168
+End of epoch 2200, avg loss: 0.01153
+End of epoch 2300, avg loss: 0.01124
+End of epoch 2400, avg loss: 0.01133
+End of epoch 2500, avg loss: 0.01107
+End of epoch 2600, avg loss: 0.01078
+End of epoch 2700, avg loss: 0.01062
+End of epoch 2800, avg loss: 0.01043
+End of epoch 2900, avg loss: 0.01010
+Last Epoch Loss: 0.009818852
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+Iteration 9, seed 3463881757
+args.grid=12
+args.layers=4
+args.seed=3463881757
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.19993
+End of epoch 100, avg loss: 0.10270
+End of epoch 200, avg loss: 0.09119
+End of epoch 300, avg loss: 0.07356
+End of epoch 400, avg loss: 0.06139
+End of epoch 500, avg loss: 0.02932
+End of epoch 600, avg loss: 0.02240
+End of epoch 700, avg loss: 0.02073
+End of epoch 800, avg loss: 0.01993
+End of epoch 900, avg loss: 0.02014
+End of epoch 1000, avg loss: 0.01964
+End of epoch 1100, avg loss: 0.01898
+End of epoch 1200, avg loss: 0.01932
+End of epoch 1300, avg loss: 0.01907
+End of epoch 1400, avg loss: 0.01852
+End of epoch 1500, avg loss: 0.01848
+End of epoch 1600, avg loss: 0.01886
+End of epoch 1700, avg loss: 0.01867
+End of epoch 1800, avg loss: 0.01851
+End of epoch 1900, avg loss: 0.01838
+End of epoch 2000, avg loss: 0.01843
+End of epoch 2100, avg loss: 0.01838
+End of epoch 2200, avg loss: 0.01826
+End of epoch 2300, avg loss: 0.01808
+End of epoch 2400, avg loss: 0.01853
+End of epoch 2500, avg loss: 0.01830
+End of epoch 2600, avg loss: 0.01810
+End of epoch 2700, avg loss: 0.01828
+End of epoch 2800, avg loss: 0.01834
+End of epoch 2900, avg loss: 0.01782
+Last Epoch Loss: 0.018077578
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=3463881757
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.22009
+End of epoch 100, avg loss: 0.12566
+End of epoch 200, avg loss: 0.07100
+End of epoch 300, avg loss: 0.06208
+End of epoch 400, avg loss: 0.02290
+End of epoch 500, avg loss: 0.01839
+End of epoch 600, avg loss: 0.01737
+End of epoch 700, avg loss: 0.01671
+End of epoch 800, avg loss: 0.01665
+End of epoch 900, avg loss: 0.01680
+End of epoch 1000, avg loss: 0.01597
+End of epoch 1100, avg loss: 0.01602
+End of epoch 1200, avg loss: 0.01523
+End of epoch 1300, avg loss: 0.01531
+End of epoch 1400, avg loss: 0.01540
+End of epoch 1500, avg loss: 0.01482
+End of epoch 1600, avg loss: 0.01399
+End of epoch 1700, avg loss: 0.01379
+End of epoch 1800, avg loss: 0.01292
+End of epoch 1900, avg loss: 0.01252
+End of epoch 2000, avg loss: 0.01244
+End of epoch 2100, avg loss: 0.01209
+End of epoch 2200, avg loss: 0.01200
+End of epoch 2300, avg loss: 0.01187
+End of epoch 2400, avg loss: 0.01178
+End of epoch 2500, avg loss: 0.01146
+End of epoch 2600, avg loss: 0.01141
+End of epoch 2700, avg loss: 0.01133
+End of epoch 2800, avg loss: 0.01136
+End of epoch 2900, avg loss: 0.01143
+Last Epoch Loss: 0.011089855
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+Iteration 10, seed 1474576525
+args.grid=12
+args.layers=4
+args.seed=1474576525
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.19387
+End of epoch 100, avg loss: 0.12402
+End of epoch 200, avg loss: 0.09193
+End of epoch 300, avg loss: 0.08874
+End of epoch 400, avg loss: 0.06158
+End of epoch 500, avg loss: 0.06003
+End of epoch 600, avg loss: 0.05780
+End of epoch 700, avg loss: 0.02851
+End of epoch 800, avg loss: 0.02299
+End of epoch 900, avg loss: 0.02251
+End of epoch 1000, avg loss: 0.02223
+End of epoch 1100, avg loss: 0.02270
+End of epoch 1200, avg loss: 0.02182
+End of epoch 1300, avg loss: 0.02189
+End of epoch 1400, avg loss: 0.02169
+End of epoch 1500, avg loss: 0.02143
+End of epoch 1600, avg loss: 0.02144
+End of epoch 1700, avg loss: 0.02157
+End of epoch 1800, avg loss: 0.02195
+End of epoch 1900, avg loss: 0.02165
+End of epoch 2000, avg loss: 0.02152
+End of epoch 2100, avg loss: 0.02113
+End of epoch 2200, avg loss: 0.02108
+End of epoch 2300, avg loss: 0.02158
+End of epoch 2400, avg loss: 0.02126
+End of epoch 2500, avg loss: 0.02153
+End of epoch 2600, avg loss: 0.02118
+End of epoch 2700, avg loss: 0.02093
+End of epoch 2800, avg loss: 0.02095
+End of epoch 2900, avg loss: 0.02111
+Last Epoch Loss: 0.02096364
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=1474576525
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.27429
+End of epoch 100, avg loss: 0.13546
+End of epoch 200, avg loss: 0.10817
+End of epoch 300, avg loss: 0.07059
+End of epoch 400, avg loss: 0.03576
+End of epoch 500, avg loss: 0.01767
+End of epoch 600, avg loss: 0.01651
+End of epoch 700, avg loss: 0.01597
+End of epoch 800, avg loss: 0.01578
+End of epoch 900, avg loss: 0.01555
+End of epoch 1000, avg loss: 0.01572
+End of epoch 1100, avg loss: 0.01531
+End of epoch 1200, avg loss: 0.01540
+End of epoch 1300, avg loss: 0.01503
+End of epoch 1400, avg loss: 0.01514
+End of epoch 1500, avg loss: 0.01466
+End of epoch 1600, avg loss: 0.01412
+End of epoch 1700, avg loss: 0.01337
+End of epoch 1800, avg loss: 0.01264
+End of epoch 1900, avg loss: 0.01228
+End of epoch 2000, avg loss: 0.01214
+End of epoch 2100, avg loss: 0.01192
+End of epoch 2200, avg loss: 0.01182
+End of epoch 2300, avg loss: 0.01188
+End of epoch 2400, avg loss: 0.01173
+End of epoch 2500, avg loss: 0.01132
+End of epoch 2600, avg loss: 0.01123
+End of epoch 2700, avg loss: 0.01095
+End of epoch 2800, avg loss: 0.01031
+End of epoch 2900, avg loss: 0.01010
+Last Epoch Loss: 0.009598084
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+Iteration 11, seed 3994142495
+args.grid=12
+args.layers=4
+args.seed=3994142495
+args.epochs=3000
+args.alpha=0.005
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.19401
+End of epoch 100, avg loss: 0.15407
+End of epoch 200, avg loss: 0.09756
+End of epoch 300, avg loss: 0.06731
+End of epoch 400, avg loss: 0.06190
+End of epoch 500, avg loss: 0.05958
+End of epoch 600, avg loss: 0.02736
+End of epoch 700, avg loss: 0.02157
+End of epoch 800, avg loss: 0.02047
+End of epoch 900, avg loss: 0.01984
+End of epoch 1000, avg loss: 0.01893
+End of epoch 1100, avg loss: 0.01873
+End of epoch 1200, avg loss: 0.01816
+End of epoch 1300, avg loss: 0.01795
+End of epoch 1400, avg loss: 0.01751
+End of epoch 1500, avg loss: 0.01726
+End of epoch 1600, avg loss: 0.01710
+End of epoch 1700, avg loss: 0.01702
+End of epoch 1800, avg loss: 0.01685
+End of epoch 1900, avg loss: 0.01663
+End of epoch 2000, avg loss: 0.01658
+End of epoch 2100, avg loss: 0.01652
+End of epoch 2200, avg loss: 0.01649
+End of epoch 2300, avg loss: 0.01640
+End of epoch 2400, avg loss: 0.01637
+End of epoch 2500, avg loss: 0.01626
+End of epoch 2600, avg loss: 0.01619
+End of epoch 2700, avg loss: 0.01625
+End of epoch 2800, avg loss: 0.01609
+End of epoch 2900, avg loss: 0.01606
+Last Epoch Loss: 0.016043434
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+args.grid=12
+args.layers=4
+args.seed=3994142495
+args.epochs=3000
+args.alpha=0.005
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+End of epoch 0, avg loss: 0.20540
+End of epoch 100, avg loss: 0.13114
+End of epoch 200, avg loss: 0.06806
+End of epoch 300, avg loss: 0.02908
+End of epoch 400, avg loss: 0.02238
+End of epoch 500, avg loss: 0.01884
+End of epoch 600, avg loss: 0.01729
+End of epoch 700, avg loss: 0.01671
+End of epoch 800, avg loss: 0.01666
+End of epoch 900, avg loss: 0.01636
+End of epoch 1000, avg loss: 0.01638
+End of epoch 1100, avg loss: 0.01609
+End of epoch 1200, avg loss: 0.01555
+End of epoch 1300, avg loss: 0.01557
+End of epoch 1400, avg loss: 0.01562
+End of epoch 1500, avg loss: 0.01524
+End of epoch 1600, avg loss: 0.01542
+End of epoch 1700, avg loss: 0.01524
+End of epoch 1800, avg loss: 0.01517
+End of epoch 1900, avg loss: 0.01471
+End of epoch 2000, avg loss: 0.01419
+End of epoch 2100, avg loss: 0.01386
+End of epoch 2200, avg loss: 0.01337
+End of epoch 2300, avg loss: 0.01316
+End of epoch 2400, avg loss: 0.01279
+End of epoch 2500, avg loss: 0.01248
+End of epoch 2600, avg loss: 0.01210
+End of epoch 2700, avg loss: 0.01199
+End of epoch 2800, avg loss: 0.01176
+End of epoch 2900, avg loss: 0.01153
+Last Epoch Loss: 0.01139531
+branch network output
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+trunk network output
+Linear(
+  weight=f32[12,1],
+  bias=f32[12],
+  in_features=1,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+Linear(
+  weight=f32[12,12],
+  bias=f32[12],
+  in_features=12,
+  out_features=12,
+  use_bias=True
+)
+num_params_branch: 624
+num_params_trunk: 492
+total num params: 1116
+==============================================================================
+                                JOB STATISTICS                                
+==============================================================================
+
+           JobId: 24802142
+      SubmitTime: 2026-11-24T23:49:16
+         EndTime: 2026-11-25T00:22:03
+         RunTime: 00:02:45
+       AllocTRES: cpu=1,mem=10G,node=1,billing=1
+       Partition: smp
+        NodeList: smp-n225
+         Command: /ihome/pgivi/jow243/code/qml4pde/CMLruns/slurm_dr.sh
+
+==============================================================================
+ For more information use the command:
+   - `sacct -M smp -j 24802142 -S 2026-11-24T23:49:16 -E 2026-11-25T00:22:03`
+
+ To control the output of the above command:
+   - Add `--format=<field1,field2,etc>` with fields of interest
+   - See the list of all possible fields by running: `sacct --helpformat`
+==============================================================================

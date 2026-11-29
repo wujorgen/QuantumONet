@@ -1,0 +1,108 @@
+2026-10-29 00:47:28.837515: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 00:51:36.284435: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 6m7.447039374s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 01:02:23.795990: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 01:06:21.180290: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 5m57.38440951s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 01:17:09.582898: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 01:22:10.148481: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 7m0.565698415s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 01:33:00.899776: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 01:36:58.228401: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 5m57.328749894s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 01:47:51.386652: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 01:50:28.076260: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 4m36.689728207s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 02:01:17.929818: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 02:03:17.509709: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 3m59.580007122s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 02:14:07.363744: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 02:16:26.239443: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 4m18.875808652s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 02:27:13.471307: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 02:29:19.254359: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 4m5.78316981s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 02:40:02.517253: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 02:40:53.501507: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 2m50.984358333s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 02:51:37.125179: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 02:52:39.605621: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 3m2.480552379s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 03:03:23.601747: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 03:04:29.268282: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 3m5.666645355s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 03:15:13.040795: E external/xla/xla/service/slow_operation_alarm.cc:65] 
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+2026-10-29 03:16:11.151454: E external/xla/xla/service/slow_operation_alarm.cc:133] The operation took 2m58.110759617s
+
+********************************
+[Compiling module jit_update_step] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************

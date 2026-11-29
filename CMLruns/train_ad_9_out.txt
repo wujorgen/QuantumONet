@@ -1,0 +1,4238 @@
+Qubit index is 1
+Layer index is 4
+Current qubit is 10
+Current layer is 8
+Path to Python env: /ihome/pgivi/jow243/.conda/envs/mlenv/bin/python
+Iteration 0, seed 2550915199
+args.grid=10
+args.layers=8
+args.seed=2550915199
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.13202
+End of epoch 100, avg loss: 0.02631
+End of epoch 200, avg loss: 0.01846
+End of epoch 300, avg loss: 0.01842
+End of epoch 400, avg loss: 0.01847
+End of epoch 500, avg loss: 0.01853
+End of epoch 600, avg loss: 0.01845
+End of epoch 700, avg loss: 0.01857
+End of epoch 800, avg loss: 0.01753
+End of epoch 900, avg loss: 0.00806
+End of epoch 1000, avg loss: 0.00602
+End of epoch 1100, avg loss: 0.00583
+End of epoch 1200, avg loss: 0.00519
+End of epoch 1300, avg loss: 0.00512
+End of epoch 1400, avg loss: 0.00504
+End of epoch 1500, avg loss: 0.00489
+End of epoch 1600, avg loss: 0.00499
+End of epoch 1700, avg loss: 0.00497
+End of epoch 1800, avg loss: 0.00490
+End of epoch 1900, avg loss: 0.00482
+Last Epoch Loss: 0.004841125
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=2550915199
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.23236
+End of epoch 100, avg loss: 0.02298
+End of epoch 200, avg loss: 0.01914
+End of epoch 300, avg loss: 0.01785
+End of epoch 400, avg loss: 0.01470
+End of epoch 500, avg loss: 0.00938
+End of epoch 600, avg loss: 0.00794
+End of epoch 700, avg loss: 0.00726
+End of epoch 800, avg loss: 0.00676
+End of epoch 900, avg loss: 0.00651
+End of epoch 1000, avg loss: 0.00644
+End of epoch 1100, avg loss: 0.00626
+End of epoch 1200, avg loss: 0.00633
+End of epoch 1300, avg loss: 0.00608
+End of epoch 1400, avg loss: 0.00600
+End of epoch 1500, avg loss: 0.00594
+End of epoch 1600, avg loss: 0.00587
+End of epoch 1700, avg loss: 0.00586
+End of epoch 1800, avg loss: 0.00605
+End of epoch 1900, avg loss: 0.00581
+Last Epoch Loss: 0.0060578096
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+Iteration 1, seed 4226235457
+args.grid=10
+args.layers=8
+args.seed=4226235457
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.13946
+End of epoch 100, avg loss: 0.05126
+End of epoch 200, avg loss: 0.01868
+End of epoch 300, avg loss: 0.01917
+End of epoch 400, avg loss: 0.01867
+End of epoch 500, avg loss: 0.01838
+End of epoch 600, avg loss: 0.01830
+End of epoch 700, avg loss: 0.01377
+End of epoch 800, avg loss: 0.00713
+End of epoch 900, avg loss: 0.00691
+End of epoch 1000, avg loss: 0.00567
+End of epoch 1100, avg loss: 0.00539
+End of epoch 1200, avg loss: 0.00518
+End of epoch 1300, avg loss: 0.00507
+End of epoch 1400, avg loss: 0.00504
+End of epoch 1500, avg loss: 0.00493
+End of epoch 1600, avg loss: 0.00495
+End of epoch 1700, avg loss: 0.00497
+End of epoch 1800, avg loss: 0.00493
+End of epoch 1900, avg loss: 0.00487
+Last Epoch Loss: 0.0047765365
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=4226235457
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.12607
+End of epoch 100, avg loss: 0.02114
+End of epoch 200, avg loss: 0.01995
+End of epoch 300, avg loss: 0.01597
+End of epoch 400, avg loss: 0.01289
+End of epoch 500, avg loss: 0.00876
+End of epoch 600, avg loss: 0.00871
+End of epoch 700, avg loss: 0.00730
+End of epoch 800, avg loss: 0.00666
+End of epoch 900, avg loss: 0.00607
+End of epoch 1000, avg loss: 0.00583
+End of epoch 1100, avg loss: 0.00558
+End of epoch 1200, avg loss: 0.00547
+End of epoch 1300, avg loss: 0.00538
+End of epoch 1400, avg loss: 0.00533
+End of epoch 1500, avg loss: 0.00541
+End of epoch 1600, avg loss: 0.00527
+End of epoch 1700, avg loss: 0.00520
+End of epoch 1800, avg loss: 0.00510
+End of epoch 1900, avg loss: 0.00500
+Last Epoch Loss: 0.004731365
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+Iteration 2, seed 2256780430
+args.grid=10
+args.layers=8
+args.seed=2256780430
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.12115
+End of epoch 100, avg loss: 0.02659
+End of epoch 200, avg loss: 0.02027
+End of epoch 300, avg loss: 0.01854
+End of epoch 400, avg loss: 0.01832
+End of epoch 500, avg loss: 0.01763
+End of epoch 600, avg loss: 0.01933
+End of epoch 700, avg loss: 0.01165
+End of epoch 800, avg loss: 0.00866
+End of epoch 900, avg loss: 0.00722
+End of epoch 1000, avg loss: 0.00641
+End of epoch 1100, avg loss: 0.00449
+End of epoch 1200, avg loss: 0.00448
+End of epoch 1300, avg loss: 0.00467
+End of epoch 1400, avg loss: 0.00473
+End of epoch 1500, avg loss: 0.00474
+End of epoch 1600, avg loss: 0.00483
+End of epoch 1700, avg loss: 0.00483
+End of epoch 1800, avg loss: 0.00490
+End of epoch 1900, avg loss: 0.00486
+Last Epoch Loss: 0.0048631653
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=2256780430
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.19191
+End of epoch 100, avg loss: 0.02076
+End of epoch 200, avg loss: 0.01688
+End of epoch 300, avg loss: 0.01541
+End of epoch 400, avg loss: 0.00926
+End of epoch 500, avg loss: 0.00827
+End of epoch 600, avg loss: 0.00805
+End of epoch 700, avg loss: 0.00788
+End of epoch 800, avg loss: 0.00764
+End of epoch 900, avg loss: 0.00744
+End of epoch 1000, avg loss: 0.00712
+End of epoch 1100, avg loss: 0.00690
+End of epoch 1200, avg loss: 0.00673
+End of epoch 1300, avg loss: 0.00660
+End of epoch 1400, avg loss: 0.00640
+End of epoch 1500, avg loss: 0.00594
+End of epoch 1600, avg loss: 0.00590
+End of epoch 1700, avg loss: 0.00553
+End of epoch 1800, avg loss: 0.00559
+End of epoch 1900, avg loss: 0.00558
+Last Epoch Loss: 0.0055480152
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+Iteration 3, seed 3177509348
+args.grid=10
+args.layers=8
+args.seed=3177509348
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.12609
+End of epoch 100, avg loss: 0.06558
+End of epoch 200, avg loss: 0.06552
+End of epoch 300, avg loss: 0.06574
+End of epoch 400, avg loss: 0.06550
+End of epoch 500, avg loss: 0.06550
+End of epoch 600, avg loss: 0.06550
+End of epoch 700, avg loss: 0.06550
+End of epoch 800, avg loss: 0.06550
+End of epoch 900, avg loss: 0.06550
+End of epoch 1000, avg loss: 0.06550
+End of epoch 1100, avg loss: 0.06550
+End of epoch 1200, avg loss: 0.06550
+End of epoch 1300, avg loss: 0.06550
+End of epoch 1400, avg loss: 0.06550
+End of epoch 1500, avg loss: 0.06550
+End of epoch 1600, avg loss: 0.06550
+End of epoch 1700, avg loss: 0.06550
+End of epoch 1800, avg loss: 0.06550
+End of epoch 1900, avg loss: 0.06550
+Last Epoch Loss: 0.065521955
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=3177509348
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.12291
+End of epoch 100, avg loss: 0.02173
+End of epoch 200, avg loss: 0.01498
+End of epoch 300, avg loss: 0.01218
+End of epoch 400, avg loss: 0.00733
+End of epoch 500, avg loss: 0.00750
+End of epoch 600, avg loss: 0.00717
+End of epoch 700, avg loss: 0.00656
+End of epoch 800, avg loss: 0.00653
+End of epoch 900, avg loss: 0.00639
+End of epoch 1000, avg loss: 0.00625
+End of epoch 1100, avg loss: 0.00601
+End of epoch 1200, avg loss: 0.00585
+End of epoch 1300, avg loss: 0.00571
+End of epoch 1400, avg loss: 0.00576
+End of epoch 1500, avg loss: 0.00570
+End of epoch 1600, avg loss: 0.00558
+End of epoch 1700, avg loss: 0.00553
+End of epoch 1800, avg loss: 0.00549
+End of epoch 1900, avg loss: 0.00549
+Last Epoch Loss: 0.005410313
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+Iteration 4, seed 2374617572
+args.grid=10
+args.layers=8
+args.seed=2374617572
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.14032
+End of epoch 100, avg loss: 0.06561
+End of epoch 200, avg loss: 0.01902
+End of epoch 300, avg loss: 0.01837
+End of epoch 400, avg loss: 0.01831
+End of epoch 500, avg loss: 0.01816
+End of epoch 600, avg loss: 0.01532
+End of epoch 700, avg loss: 0.00782
+End of epoch 800, avg loss: 0.00628
+End of epoch 900, avg loss: 0.00590
+End of epoch 1000, avg loss: 0.00548
+End of epoch 1100, avg loss: 0.00524
+End of epoch 1200, avg loss: 0.00500
+End of epoch 1300, avg loss: 0.00506
+End of epoch 1400, avg loss: 0.00498
+End of epoch 1500, avg loss: 0.00496
+End of epoch 1600, avg loss: 0.00496
+End of epoch 1700, avg loss: 0.00495
+End of epoch 1800, avg loss: 0.00492
+End of epoch 1900, avg loss: 0.00483
+Last Epoch Loss: 0.0049412725
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=2374617572
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.14910
+End of epoch 100, avg loss: 0.02087
+End of epoch 200, avg loss: 0.01948
+End of epoch 300, avg loss: 0.01909
+End of epoch 400, avg loss: 0.01604
+End of epoch 500, avg loss: 0.01449
+End of epoch 600, avg loss: 0.01073
+End of epoch 700, avg loss: 0.00841
+End of epoch 800, avg loss: 0.00781
+End of epoch 900, avg loss: 0.00823
+End of epoch 1000, avg loss: 0.00759
+End of epoch 1100, avg loss: 0.00772
+End of epoch 1200, avg loss: 0.00734
+End of epoch 1300, avg loss: 0.00736
+End of epoch 1400, avg loss: 0.00725
+End of epoch 1500, avg loss: 0.00706
+End of epoch 1600, avg loss: 0.00695
+End of epoch 1700, avg loss: 0.00830
+End of epoch 1800, avg loss: 0.00713
+End of epoch 1900, avg loss: 0.00665
+Last Epoch Loss: 0.006693287
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+Iteration 5, seed 1327373028
+args.grid=10
+args.layers=8
+args.seed=1327373028
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.20190
+End of epoch 100, avg loss: 0.06527
+End of epoch 200, avg loss: 0.01860
+End of epoch 300, avg loss: 0.01851
+End of epoch 400, avg loss: 0.01847
+End of epoch 500, avg loss: 0.01867
+End of epoch 600, avg loss: 0.01849
+End of epoch 700, avg loss: 0.01836
+End of epoch 800, avg loss: 0.01849
+End of epoch 900, avg loss: 0.01830
+End of epoch 1000, avg loss: 0.01781
+End of epoch 1100, avg loss: 0.00852
+End of epoch 1200, avg loss: 0.00591
+End of epoch 1300, avg loss: 0.00493
+End of epoch 1400, avg loss: 0.00481
+End of epoch 1500, avg loss: 0.00495
+End of epoch 1600, avg loss: 0.00492
+End of epoch 1700, avg loss: 0.00482
+End of epoch 1800, avg loss: 0.00474
+End of epoch 1900, avg loss: 0.00476
+Last Epoch Loss: 0.0047499062
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=1327373028
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.28239
+End of epoch 100, avg loss: 0.02202
+End of epoch 200, avg loss: 0.01638
+End of epoch 300, avg loss: 0.01611
+End of epoch 400, avg loss: 0.01316
+End of epoch 500, avg loss: 0.00904
+End of epoch 600, avg loss: 0.00723
+End of epoch 700, avg loss: 0.00807
+End of epoch 800, avg loss: 0.00793
+End of epoch 900, avg loss: 0.00775
+End of epoch 1000, avg loss: 0.00741
+End of epoch 1100, avg loss: 0.00732
+End of epoch 1200, avg loss: 0.00758
+End of epoch 1300, avg loss: 0.00707
+End of epoch 1400, avg loss: 0.00699
+End of epoch 1500, avg loss: 0.00717
+End of epoch 1600, avg loss: 0.00645
+End of epoch 1700, avg loss: 0.00701
+End of epoch 1800, avg loss: 0.00654
+End of epoch 1900, avg loss: 0.00649
+Last Epoch Loss: 0.0064547965
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+Iteration 6, seed 2839927667
+args.grid=10
+args.layers=8
+args.seed=2839927667
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.14232
+End of epoch 100, avg loss: 0.03946
+End of epoch 200, avg loss: 0.01860
+End of epoch 300, avg loss: 0.01849
+End of epoch 400, avg loss: 0.01842
+End of epoch 500, avg loss: 0.01837
+End of epoch 600, avg loss: 0.01858
+End of epoch 700, avg loss: 0.01846
+End of epoch 800, avg loss: 0.01861
+End of epoch 900, avg loss: 0.01850
+End of epoch 1000, avg loss: 0.01841
+End of epoch 1100, avg loss: 0.01821
+End of epoch 1200, avg loss: 0.01645
+End of epoch 1300, avg loss: 0.00769
+End of epoch 1400, avg loss: 0.00680
+End of epoch 1500, avg loss: 0.00593
+End of epoch 1600, avg loss: 0.00551
+End of epoch 1700, avg loss: 0.00522
+End of epoch 1800, avg loss: 0.00510
+End of epoch 1900, avg loss: 0.00504
+Last Epoch Loss: 0.004950743
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=2839927667
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.23590
+End of epoch 100, avg loss: 0.02217
+End of epoch 200, avg loss: 0.01794
+End of epoch 300, avg loss: 0.01515
+End of epoch 400, avg loss: 0.01501
+End of epoch 500, avg loss: 0.00742
+End of epoch 600, avg loss: 0.00698
+End of epoch 700, avg loss: 0.00708
+End of epoch 800, avg loss: 0.00707
+End of epoch 900, avg loss: 0.00679
+End of epoch 1000, avg loss: 0.00669
+End of epoch 1100, avg loss: 0.00655
+End of epoch 1200, avg loss: 0.00645
+End of epoch 1300, avg loss: 0.00637
+End of epoch 1400, avg loss: 0.00628
+End of epoch 1500, avg loss: 0.00617
+End of epoch 1600, avg loss: 0.00624
+End of epoch 1700, avg loss: 0.00611
+End of epoch 1800, avg loss: 0.00604
+End of epoch 1900, avg loss: 0.00601
+Last Epoch Loss: 0.0057170102
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+Iteration 7, seed 705639710
+args.grid=10
+args.layers=8
+args.seed=705639710
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.15736
+End of epoch 100, avg loss: 0.06540
+End of epoch 200, avg loss: 0.01863
+End of epoch 300, avg loss: 0.01875
+End of epoch 400, avg loss: 0.01847
+End of epoch 500, avg loss: 0.01845
+End of epoch 600, avg loss: 0.01894
+End of epoch 700, avg loss: 0.01843
+End of epoch 800, avg loss: 0.01849
+End of epoch 900, avg loss: 0.01842
+End of epoch 1000, avg loss: 0.01839
+End of epoch 1100, avg loss: 0.01839
+End of epoch 1200, avg loss: 0.01859
+End of epoch 1300, avg loss: 0.01843
+End of epoch 1400, avg loss: 0.01839
+End of epoch 1500, avg loss: 0.01841
+End of epoch 1600, avg loss: 0.01855
+End of epoch 1700, avg loss: 0.01860
+End of epoch 1800, avg loss: 0.01831
+End of epoch 1900, avg loss: 0.01481
+Last Epoch Loss: 0.00872714
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=705639710
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.17129
+End of epoch 100, avg loss: 0.02313
+End of epoch 200, avg loss: 0.01905
+End of epoch 300, avg loss: 0.01544
+End of epoch 400, avg loss: 0.01045
+End of epoch 500, avg loss: 0.00920
+End of epoch 600, avg loss: 0.00879
+End of epoch 700, avg loss: 0.00822
+End of epoch 800, avg loss: 0.00775
+End of epoch 900, avg loss: 0.00757
+End of epoch 1000, avg loss: 0.00749
+End of epoch 1100, avg loss: 0.00738
+End of epoch 1200, avg loss: 0.00746
+End of epoch 1300, avg loss: 0.00730
+End of epoch 1400, avg loss: 0.00755
+End of epoch 1500, avg loss: 0.00709
+End of epoch 1600, avg loss: 0.00675
+End of epoch 1700, avg loss: 0.00666
+End of epoch 1800, avg loss: 0.00674
+End of epoch 1900, avg loss: 0.00644
+Last Epoch Loss: 0.0062121465
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+Iteration 8, seed 1858448855
+args.grid=10
+args.layers=8
+args.seed=1858448855
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.13263
+End of epoch 100, avg loss: 0.02734
+End of epoch 200, avg loss: 0.01910
+End of epoch 300, avg loss: 0.01847
+End of epoch 400, avg loss: 0.01841
+End of epoch 500, avg loss: 0.01840
+End of epoch 600, avg loss: 0.01840
+End of epoch 700, avg loss: 0.01845
+End of epoch 800, avg loss: 0.01835
+End of epoch 900, avg loss: 0.01854
+End of epoch 1000, avg loss: 0.01846
+End of epoch 1100, avg loss: 0.01840
+End of epoch 1200, avg loss: 0.01833
+End of epoch 1300, avg loss: 0.01848
+End of epoch 1400, avg loss: 0.01832
+End of epoch 1500, avg loss: 0.01847
+End of epoch 1600, avg loss: 0.01830
+End of epoch 1700, avg loss: 0.01862
+End of epoch 1800, avg loss: 0.01831
+End of epoch 1900, avg loss: 0.01834
+Last Epoch Loss: 0.018619616
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=1858448855
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.12404
+End of epoch 100, avg loss: 0.01953
+End of epoch 200, avg loss: 0.01519
+End of epoch 300, avg loss: 0.01284
+End of epoch 400, avg loss: 0.00870
+End of epoch 500, avg loss: 0.00860
+End of epoch 600, avg loss: 0.00829
+End of epoch 700, avg loss: 0.00786
+End of epoch 800, avg loss: 0.00751
+End of epoch 900, avg loss: 0.00752
+End of epoch 1000, avg loss: 0.00704
+End of epoch 1100, avg loss: 0.00697
+End of epoch 1200, avg loss: 0.00681
+End of epoch 1300, avg loss: 0.00661
+End of epoch 1400, avg loss: 0.00642
+End of epoch 1500, avg loss: 0.00624
+End of epoch 1600, avg loss: 0.00612
+End of epoch 1700, avg loss: 0.00593
+End of epoch 1800, avg loss: 0.00578
+End of epoch 1900, avg loss: 0.00589
+Last Epoch Loss: 0.005523654
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+Iteration 9, seed 3463881757
+args.grid=10
+args.layers=8
+args.seed=3463881757
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.12194
+End of epoch 100, avg loss: 0.01871
+End of epoch 200, avg loss: 0.01841
+End of epoch 300, avg loss: 0.01840
+End of epoch 400, avg loss: 0.01870
+End of epoch 500, avg loss: 0.01647
+End of epoch 600, avg loss: 0.00859
+End of epoch 700, avg loss: 0.00632
+End of epoch 800, avg loss: 0.00601
+End of epoch 900, avg loss: 0.00536
+End of epoch 1000, avg loss: 0.00502
+End of epoch 1100, avg loss: 0.00516
+End of epoch 1200, avg loss: 0.00493
+End of epoch 1300, avg loss: 0.00500
+End of epoch 1400, avg loss: 0.00501
+End of epoch 1500, avg loss: 0.00510
+End of epoch 1600, avg loss: 0.00519
+End of epoch 1700, avg loss: 0.00486
+End of epoch 1800, avg loss: 0.00493
+End of epoch 1900, avg loss: 0.00487
+Last Epoch Loss: 0.005022716
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=3463881757
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.12528
+End of epoch 100, avg loss: 0.02125
+End of epoch 200, avg loss: 0.01698
+End of epoch 300, avg loss: 0.01549
+End of epoch 400, avg loss: 0.01179
+End of epoch 500, avg loss: 0.01267
+End of epoch 600, avg loss: 0.00885
+End of epoch 700, avg loss: 0.00855
+End of epoch 800, avg loss: 0.00813
+End of epoch 900, avg loss: 0.00788
+End of epoch 1000, avg loss: 0.00861
+End of epoch 1100, avg loss: 0.00750
+End of epoch 1200, avg loss: 0.00720
+End of epoch 1300, avg loss: 0.00700
+End of epoch 1400, avg loss: 0.00699
+End of epoch 1500, avg loss: 0.00735
+End of epoch 1600, avg loss: 0.00674
+End of epoch 1700, avg loss: 0.00686
+End of epoch 1800, avg loss: 0.00679
+End of epoch 1900, avg loss: 0.00670
+Last Epoch Loss: 0.0065589393
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+Iteration 10, seed 1474576525
+args.grid=10
+args.layers=8
+args.seed=1474576525
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.14429
+End of epoch 100, avg loss: 0.04784
+End of epoch 200, avg loss: 0.01862
+End of epoch 300, avg loss: 0.01845
+End of epoch 400, avg loss: 0.01841
+End of epoch 500, avg loss: 0.01857
+End of epoch 600, avg loss: 0.01836
+End of epoch 700, avg loss: 0.01838
+End of epoch 800, avg loss: 0.01831
+End of epoch 900, avg loss: 0.01829
+End of epoch 1000, avg loss: 0.01826
+End of epoch 1100, avg loss: 0.01804
+End of epoch 1200, avg loss: 0.01502
+End of epoch 1300, avg loss: 0.00659
+End of epoch 1400, avg loss: 0.00548
+End of epoch 1500, avg loss: 0.00514
+End of epoch 1600, avg loss: 0.00499
+End of epoch 1700, avg loss: 0.00495
+End of epoch 1800, avg loss: 0.00488
+End of epoch 1900, avg loss: 0.00491
+Last Epoch Loss: 0.004888565
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=1474576525
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.16060
+End of epoch 100, avg loss: 0.02295
+End of epoch 200, avg loss: 0.01620
+End of epoch 300, avg loss: 0.01468
+End of epoch 400, avg loss: 0.00979
+End of epoch 500, avg loss: 0.00800
+End of epoch 600, avg loss: 0.00697
+End of epoch 700, avg loss: 0.00667
+End of epoch 800, avg loss: 0.00647
+End of epoch 900, avg loss: 0.00638
+End of epoch 1000, avg loss: 0.00614
+End of epoch 1100, avg loss: 0.00632
+End of epoch 1200, avg loss: 0.00591
+End of epoch 1300, avg loss: 0.00596
+End of epoch 1400, avg loss: 0.00606
+End of epoch 1500, avg loss: 0.00591
+End of epoch 1600, avg loss: 0.00590
+End of epoch 1700, avg loss: 0.00571
+End of epoch 1800, avg loss: 0.00573
+End of epoch 1900, avg loss: 0.00569
+Last Epoch Loss: 0.0055671027
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+Iteration 11, seed 3994142495
+args.grid=10
+args.layers=8
+args.seed=3994142495
+args.epochs=2000
+args.activation='relu'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.13746
+End of epoch 100, avg loss: 0.04198
+End of epoch 200, avg loss: 0.01913
+End of epoch 300, avg loss: 0.01844
+End of epoch 400, avg loss: 0.01839
+End of epoch 500, avg loss: 0.01840
+End of epoch 600, avg loss: 0.01836
+End of epoch 700, avg loss: 0.01833
+End of epoch 800, avg loss: 0.01832
+End of epoch 900, avg loss: 0.01834
+End of epoch 1000, avg loss: 0.01847
+End of epoch 1100, avg loss: 0.01824
+End of epoch 1200, avg loss: 0.01383
+End of epoch 1300, avg loss: 0.00627
+End of epoch 1400, avg loss: 0.00554
+End of epoch 1500, avg loss: 0.00502
+End of epoch 1600, avg loss: 0.00492
+End of epoch 1700, avg loss: 0.00498
+End of epoch 1800, avg loss: 0.00488
+End of epoch 1900, avg loss: 0.00486
+Last Epoch Loss: 0.00482026
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function relu>,
+    final_activation=<wrapped function relu>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+args.grid=10
+args.layers=8
+args.seed=3994142495
+args.epochs=2000
+args.activation='tanh'
+JAX devices: [CpuDevice(id=0)]
+Device count: 1
+branch_inputs_train_raw.min()=np.float64(-2.4785161301929635), branch_inputs_train_raw.max()=np.float64(4.369518876719058), branch_inputs_test_raw.min()=np.float64(-3.432647090939022), branch_inputs_test_raw.max()=np.float64(3.1771153552982474)
+outputs_train_raw.min()=np.float64(-2.230463631112823), outputs_train_raw.max()=np.float64(3.1049099939635263), outputs_test_raw.min()=np.float64(-2.5534973363975477), outputs_test_raw.max()=np.float64(2.524607745776465)
+branch_inputs_train.shape=(150, 100), trunk_inputs_train.shape=(100, 1), outputs_train.shape=(150, 100)
+branch_inputs_test.shape=(1000, 100), trunk_inputs_test.shape=(100, 1), outputs_test.shape=(1000, 100)
+DOWNSAMPLE=10 for 10 grid points
+End of epoch 0, avg loss: 0.13092
+End of epoch 100, avg loss: 0.02294
+End of epoch 200, avg loss: 0.01502
+End of epoch 300, avg loss: 0.01368
+End of epoch 400, avg loss: 0.00879
+End of epoch 500, avg loss: 0.00807
+End of epoch 600, avg loss: 0.00776
+End of epoch 700, avg loss: 0.00784
+End of epoch 800, avg loss: 0.00785
+End of epoch 900, avg loss: 0.00753
+End of epoch 1000, avg loss: 0.00785
+End of epoch 1100, avg loss: 0.00707
+End of epoch 1200, avg loss: 0.00750
+End of epoch 1300, avg loss: 0.00811
+End of epoch 1400, avg loss: 0.00707
+End of epoch 1500, avg loss: 0.00751
+End of epoch 1600, avg loss: 0.00687
+End of epoch 1700, avg loss: 0.00681
+End of epoch 1800, avg loss: 0.00676
+End of epoch 1900, avg loss: 0.00660
+Last Epoch Loss: 0.006278852
+DeepONet1D(
+  branch_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<function <lambda>>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=10,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  trunk_net=MLP(
+    layers=(
+      Linear(
+        weight=f32[10,1],
+        bias=f32[10],
+        in_features=1,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      ),
+      Linear(
+        weight=f32[10,10],
+        bias=f32[10],
+        in_features=10,
+        out_features=10,
+        use_bias=True
+      )
+    ),
+    activation=<wrapped function tanh>,
+    final_activation=<wrapped function tanh>,
+    use_bias=True,
+    use_final_bias=True,
+    in_size=1,
+    out_size=10,
+    width_size=10,
+    depth=7
+  ),
+  bias=f32[1]
+)
+num_params_branch: 880
+num_params_trunk: 790
+total num params: 1670
+==============================================================================
+                                JOB STATISTICS                                
+==============================================================================
+
+           JobId: 24802055
+      SubmitTime: 2026-11-24T23:42:55
+         EndTime: 2026-11-24T23:44:36
+         RunTime: 00:01:40
+       AllocTRES: cpu=1,mem=10G,node=1,billing=1
+       Partition: smp
+        NodeList: smp-n225
+         Command: /ihome/pgivi/jow243/code/qml4pde/CMLruns/slurm_ad.sh
+
+==============================================================================
+ For more information use the command:
+   - `sacct -M smp -j 24802055 -S 2026-11-24T23:42:55 -E 2026-11-24T23:44:36`
+
+ To control the output of the above command:
+   - Add `--format=<field1,field2,etc>` with fields of interest
+   - See the list of all possible fields by running: `sacct --helpformat`
+==============================================================================
